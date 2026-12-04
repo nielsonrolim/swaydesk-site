@@ -11,7 +11,7 @@ page. `waybar` is only for the bar, as swaydesk-<name>; `unit` needs a start tha
 needs a start; start_text (what to do when there's nothing to add to the Sway config) replaces start, in every
 language or none. `features` (the page's feature list) is a non-empty list of non-empty strings, only on a page, in
 every language or none, with the same number of items in each. `crop = true` shows the page's own image, assets/images/components/<id>.webp, which must
-exist (on a card without a page, as a thumbnail in the list); `more_shots` (at most four names of files in that folder, only on a page) adds thumbnails, each with a
+exist (on a card without a page, as a thumbnail in the list); `more_shots` (at most six names of files in that folder, only on a page) adds thumbnails, each with a
 `more_alts` text in every language, and the main image's `shot_caption` in every language. Each [groups.<group>] is a known group with a text in every language. A
 missing, unreadable or malformed file is an error, never a pass.
 """
@@ -27,7 +27,7 @@ PAGE_NOTES = ("note", "start_note", "start_text", "arch_note", "waybar_note")
 SNIPPETS = "include /usr/share/swaydesk/sway/config.d/"
 ICONS = "layouts/_partials/icon.html"
 CROPS = "assets/images/components"
-MAX_MORE = 4
+MAX_MORE = 6
 
 
 def text(value):

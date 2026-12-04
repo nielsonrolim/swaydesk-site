@@ -10,7 +10,7 @@
 <article class="component component--page">
 <h2 class="component__name">{{ partial "icon.html" $c.icon }} {{ $c.name }}</h2>
 {{- /* The page's own crop (crop = true: images/components/<id>.webp), else the gallery's shot. With more_shots,
-       every image, the main one first, is an equal thumbnail with its caption, in one row; a thumbnail wider than
+       every image, the main one first, is an equal thumbnail with its caption, in a grid that wraps; a thumbnail wider than
        720px is a resized JPEG (the deploy's standard Hugo can read WebP but not write it), the link opens the original */}}
 {{- $main := "" }}
 {{- if $c.crop }}{{ $main = printf "images/components/%s.webp" $c.id }}{{ else if $c.shot }}{{ $main = printf "images/shots/%s.webp" $c.shot }}{{ end }}

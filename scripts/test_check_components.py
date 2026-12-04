@@ -260,10 +260,10 @@ class CheckComponentsTests(unittest.TestCase):
             with self.subTest(shots=shots):
                 self.assert_fails_with(self.more(shots=shots), "dock: more_shots must be a non-empty list of names")
 
-    def test_at_most_four_more_shots(self):
-        names = ", ".join(['"dock-menu"'] * 5)
-        alts = [f'[{", ".join(["{0}"] * 5)}]'.format('"A."')] * 3
-        self.assert_fails_with(self.more(shots=f"[{names}]", alts=alts), "dock: more_shots has 5 items, at most 4")
+    def test_at_most_six_more_shots(self):
+        names = ", ".join(['"dock-menu"'] * 7)
+        alts = [f'[{", ".join(["{0}"] * 7)}]'.format('"A."')] * 3
+        self.assert_fails_with(self.more(shots=f"[{names}]", alts=alts), "dock: more_shots has 7 items, at most 6")
 
     def test_more_alts_must_match_more_shots_in_every_language(self):
         self.assert_fails_with(self.more(alts=['["Menu.", "Drag."]', '["Menu."]', '["Menú.", "Arrastre."]']),
