@@ -1670,7 +1670,7 @@ group = "apps"
 icon = "sliders"
 shot = "settings"
 crop = true
-more_shots = ["settings-keyboard", "settings-default-apps", "settings-region"]
+more_shots = ["settings-keyboard", "settings-default-apps", "settings-region", "settings-displays", "settings-mouse", "settings-about"]
 bin = "swaydesk-settings"
 src = "rust/settings"
 tech = "rust"
@@ -1687,6 +1687,9 @@ start = ""
     "O painel Teclado, com dois layouts na ordem em que o Super+Espaço os troca",
     "O painel Apps padrão, com o navegador, o e-mail e os visualizadores de cada tipo de arquivo",
     "O painel Região, com o idioma, a cidade da previsão do tempo e o país dos feriados",
+    "O painel Telas, com a posição, a resolução, a taxa de atualização, a escala e a rotação",
+    "O painel Mouse e touchpad, com a velocidade, a rolagem natural e o modo canhoto",
+    "O painel Sobre, com as versões e o hardware, e o botão que copia essas informações",
   ]
   shot_caption = "O painel Desktop: os componentes da sessão e os módulos da barra"
   features = [
@@ -1712,6 +1715,9 @@ start = ""
     "The Keyboard panel, with two layouts in the order Super+Space switches them",
     "The Default apps panel, with the browser, mail and the viewers for each kind of file",
     "The Region panel, with the language, the weather city and the holidays country",
+    "The Displays panel, with the arrangement, resolution, refresh rate, scale and rotation",
+    "The Mouse and touchpad panel, with the speed, natural scrolling and left-handed mode",
+    "The About panel, with the versions and hardware, and the button that copies them",
   ]
   shot_caption = "The Desktop panel: the session's components and the bar's modules"
   features = [
@@ -1737,6 +1743,9 @@ start = ""
     "El panel Teclado, con dos distribuciones en el orden en que Super+Espacio las alterna",
     "El panel Aplicaciones predeterminadas, con el navegador, el correo y los visores de cada tipo de archivo",
     "El panel Región, con el idioma, la ciudad del tiempo y el país de los festivos",
+    "El panel Pantallas, con la disposición, la resolución, la frecuencia de actualización, la escala y la rotación",
+    "El panel Ratón y panel táctil, con la velocidad, el desplazamiento natural y el modo zurdo",
+    "El panel Acerca de, con las versiones y el hardware, y el botón que copia esos datos",
   ]
   shot_caption = "El panel Escritorio: los componentes de la sesión y los módulos de la barra"
   features = [
