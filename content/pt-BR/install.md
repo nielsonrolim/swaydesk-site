@@ -112,18 +112,18 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instale o Swaydesk. Se você já tem o `jack2`, o pacman pergunta se pode trocá-lo pelo `pipewire-jack`, o JACK do PipeWire, que o Swaydesk usa: responda s." >}}
-sudo pacman -Syu swaydesk-desktop
+{{< step text="Instale o Swaydesk junto com o `pipewire-jack`, o JACK do PipeWire. Se você já tem o `jack2` e quer ficar com ele, tire o `pipewire-jack` do comando: o Swaydesk funciona com ele." >}}
+sudo pacman -Syu swaydesk-desktop pipewire-jack
 {{< /step >}}
 {{< /steps >}}
-{{< oneline text="Os mesmos passos, encadeados: se a chave baixada não tiver a impressão digital certa, nada é adicionado nem instalado." >}}
+{{< oneline text="Os mesmos passos, encadeados: se a chave baixada não tiver a impressão digital certa, nada é adicionado nem instalado. Com o `jack2` instalado, tire o `pipewire-jack` da última linha para ficar com ele." >}}
 curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/x86_64/home_nielsonrolim_Arch.key -o ~/swaydesk.key &&
 gpg --show-keys --with-colons ~/swaydesk.key | grep -E '^(pub|sub|fpr):' | cut -d: -f1,10 | tr '\n' ' ' | grep -qx 'pub: fpr:71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 ' &&
 sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key &&
 printf '\n[home_nielsonrolim_Arch]\nServer = https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/$arch\n' | sudo tee -a /etc/pacman.conf >/dev/null &&
-sudo pacman -Syu swaydesk-desktop
+sudo pacman -Syu swaydesk-desktop pipewire-jack
 {{< /oneline >}}
 <p class="distro__note">No Arch, o aviso de atualizações do Swaydesk cuida dos repositórios, do AUR, dos apps Flatpak e do firmware, e por isso a parte de atualizações da loja vem desativada. <a href="/pt-br/guide/config/#atualizações-no-arch">Como mudar isso</a>.</p>
 {{< /distro >}}

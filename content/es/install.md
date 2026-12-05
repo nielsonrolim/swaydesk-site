@@ -112,18 +112,18 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instala Swaydesk. Si ya tienes `jack2`, pacman pregunta si quieres reemplazarlo por `pipewire-jack`, el JACK de PipeWire, que es el que usa Swaydesk: responde y." >}}
-sudo pacman -Syu swaydesk-desktop
+{{< step text="Instala Swaydesk junto con `pipewire-jack`, el JACK de PipeWire. Si ya tienes `jack2` y quieres conservarlo, quita `pipewire-jack` del comando: Swaydesk funciona con él." >}}
+sudo pacman -Syu swaydesk-desktop pipewire-jack
 {{< /step >}}
 {{< /steps >}}
-{{< oneline text="Los mismos pasos, encadenados: si la clave descargada no tiene la huella digital correcta, no se agrega ni se instala nada." >}}
+{{< oneline text="Los mismos pasos, encadenados: si la clave descargada no tiene la huella digital correcta, no se agrega ni se instala nada. Con `jack2` instalado, quita `pipewire-jack` de la última línea para conservarlo." >}}
 curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/x86_64/home_nielsonrolim_Arch.key -o ~/swaydesk.key &&
 gpg --show-keys --with-colons ~/swaydesk.key | grep -E '^(pub|sub|fpr):' | cut -d: -f1,10 | tr '\n' ' ' | grep -qx 'pub: fpr:71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 ' &&
 sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key &&
 printf '\n[home_nielsonrolim_Arch]\nServer = https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/$arch\n' | sudo tee -a /etc/pacman.conf >/dev/null &&
-sudo pacman -Syu swaydesk-desktop
+sudo pacman -Syu swaydesk-desktop pipewire-jack
 {{< /oneline >}}
 <p class="distro__note">En Arch, el aviso de actualizaciones de Swaydesk se encarga de los repositorios, el AUR, las aplicaciones Flatpak y el firmware, por eso la parte de actualizaciones de la tienda viene desactivada. <a href="/es/guide/config/#actualizaciones-en-arch">Cómo cambiarlo</a>.</p>
 {{< /distro >}}
