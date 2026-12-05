@@ -75,7 +75,7 @@ cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
 echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
 ```
 
-Then log out and back in. If `~/.config/autostart/blueman.desktop` already exists, only add the `NotShowIn=KDE;` line. The Swaydesk session doesn't change: it starts blueman on its own.
+It takes effect at your next KDE login. To remove the icon right away, run `systemctl --user daemon-reload` and `systemctl --user stop app-blueman@autostart.service`. If `~/.config/autostart/blueman.desktop` already exists, only add the `NotShowIn=KDE;` line. The Swaydesk session doesn't change: it starts blueman on its own.
 
 ### An app asked for an administrator password and nothing showed up
 
