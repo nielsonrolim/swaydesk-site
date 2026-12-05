@@ -112,18 +112,18 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instala Swaydesk junto con `pipewire-jack`, el JACK de PipeWire. Si ya tienes `jack2` y quieres conservarlo, quita `pipewire-jack` del comando: Swaydesk funciona con él." >}}
-sudo pacman -Syu swaydesk-desktop pipewire-jack
+{{< step text="Instala Swaydesk junto con dos partes de PipeWire. `pipewire-jack`: Waybar y el grabador de pantalla necesitan una biblioteca JACK, y esta lleva JACK por PipeWire; si ya usas `jack2`, consérvalo y quita este del comando. `pipewire-pulse`: la ventana de audio, la grabación de pantalla con sonido y la mayoría de las aplicaciones hablan PulseAudio, y este lo lleva por PipeWire; si usas el propio PulseAudio, quita este." >}}
+sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /step >}}
 {{< /steps >}}
-{{< oneline text="Los mismos pasos, encadenados: si la clave descargada no tiene la huella digital correcta, no se agrega ni se instala nada. Con `jack2` instalado, quita `pipewire-jack` de la última línea para conservarlo." >}}
+{{< oneline text="Los mismos pasos, encadenados: si la clave descargada no tiene la huella digital correcta, no se agrega ni se instala nada. En la última línea, quita `pipewire-jack` si usas `jack2`, y `pipewire-pulse` si usas PulseAudio." >}}
 curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/x86_64/home_nielsonrolim_Arch.key -o ~/swaydesk.key &&
 gpg --show-keys --with-colons ~/swaydesk.key | grep -E '^(pub|sub|fpr):' | cut -d: -f1,10 | tr '\n' ' ' | grep -qx 'pub: fpr:71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 ' &&
 sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key &&
 printf '\n[home_nielsonrolim_Arch]\nServer = https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/$arch\n' | sudo tee -a /etc/pacman.conf >/dev/null &&
-sudo pacman -Syu swaydesk-desktop pipewire-jack
+sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /oneline >}}
 <p class="distro__note">En Arch, el aviso de actualizaciones de Swaydesk se encarga de los repositorios, el AUR, las aplicaciones Flatpak y el firmware, por eso la parte de actualizaciones de la tienda viene desactivada. <a href="/es/guide/config/#actualizaciones-en-arch">Cómo cambiarlo</a>.</p>
 {{< /distro >}}
