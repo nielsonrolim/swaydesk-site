@@ -67,7 +67,7 @@ blueman shows the pairing code. Install the `blueman` package and log in again.
 
 ### KDE shows two Bluetooth icons {#kde-two-bluetooth-icons}
 
-Swaydesk installs blueman, and blueman's autostart also applies in KDE, which already has its own Bluetooth. KDE's **Autostart** settings page only lists your user's files, so it can't be turned off there. In KDE, open a terminal and run:
+Swaydesk's session package brings blueman, and blueman's autostart also applies in KDE, which already has its own Bluetooth. KDE's **Autostart** settings page only lists your user's files, so it can't be turned off there. In KDE, open a terminal and run:
 
 ```
 mkdir -p ~/.config/autostart

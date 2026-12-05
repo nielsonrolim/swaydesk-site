@@ -67,7 +67,7 @@ blueman muestra el código de vinculación. Instala el paquete `blueman` y vuelv
 
 ### KDE muestra dos iconos de Bluetooth {#kde-dos-iconos-bluetooth}
 
-Swaydesk instala blueman, y el inicio automático de blueman también vale en KDE, que ya tiene su propio Bluetooth. La página **Inicio automático** de KDE solo muestra los archivos de tu usuario, así que no se puede desactivar desde allí. En KDE, abre una terminal y ejecuta:
+El paquete de sesión de Swaydesk trae blueman, y el inicio automático de blueman también vale en KDE, que ya tiene su propio Bluetooth. La página **Inicio automático** de KDE solo muestra los archivos de tu usuario, así que no se puede desactivar desde allí. En KDE, abre una terminal y ejecuta:
 
 ```
 mkdir -p ~/.config/autostart
