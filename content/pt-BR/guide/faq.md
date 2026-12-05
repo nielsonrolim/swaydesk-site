@@ -67,7 +67,7 @@ O código de pareamento é mostrado pelo blueman. Instale o pacote `blueman` e e
 
 ### O KDE mostra dois ícones de Bluetooth {#kde-dois-icones-bluetooth}
 
-Até a 0.2.0.1, o pacote de sessão do Swaydesk trazia o blueman, e o início automático dele também valia no KDE, que já tem o próprio Bluetooth. **Desde a 0.2.0.2, o blueman não abre sozinho no KDE** quando o Bluetooth do KDE está instalado: atualize (`apt upgrade` ou `pacman -Syu`) e entre de novo no KDE.
+Até a 0.2.0.1, o pacote de sessão do Swaydesk trazia o blueman, e o início automático dele também valia no KDE, que já tem o próprio Bluetooth. **Desde a 0.2.0.2, o blueman não abre sozinho no KDE** quando o Bluetooth do KDE está instalado: atualize (`sudo apt upgrade` ou `sudo pacman -Syu`) e entre de novo no KDE.
 
 Para ter o blueman de volta no KDE, copie a entrada dele para o seu usuário e entre de novo:
 

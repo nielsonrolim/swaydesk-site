@@ -67,7 +67,7 @@ blueman shows the pairing code. Install the `blueman` package and log in again.
 
 ### KDE shows two Bluetooth icons {#kde-two-bluetooth-icons}
 
-Up to 0.2.0.1, Swaydesk's session package brought blueman, and blueman's autostart also applied in KDE, which already has its own Bluetooth. **Since 0.2.0.2, blueman no longer starts by itself in KDE** when KDE's Bluetooth is installed: update (`apt upgrade` or `pacman -Syu`) and log in to KDE again.
+Up to 0.2.0.1, Swaydesk's session package brought blueman, and blueman's autostart also applied in KDE, which already has its own Bluetooth. **Since 0.2.0.2, blueman no longer starts by itself in KDE** when KDE's Bluetooth is installed: update (`sudo apt upgrade` or `sudo pacman -Syu`) and log in to KDE again.
 
 To get blueman back in KDE, copy its entry to your user and log in again:
 

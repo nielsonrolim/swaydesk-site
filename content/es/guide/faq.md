@@ -67,7 +67,7 @@ blueman muestra el código de vinculación. Instala el paquete `blueman` y vuelv
 
 ### KDE muestra dos iconos de Bluetooth {#kde-dos-iconos-bluetooth}
 
-Hasta la 0.2.0.1, el paquete de sesión de Swaydesk traía blueman, y su inicio automático también valía en KDE, que ya tiene su propio Bluetooth. **Desde la 0.2.0.2, blueman ya no se abre solo en KDE** cuando el Bluetooth de KDE está instalado: actualiza (`apt upgrade` o `pacman -Syu`) e inicia sesión de nuevo en KDE.
+Hasta la 0.2.0.1, el paquete de sesión de Swaydesk traía blueman, y su inicio automático también valía en KDE, que ya tiene su propio Bluetooth. **Desde la 0.2.0.2, blueman ya no se abre solo en KDE** cuando el Bluetooth de KDE está instalado: actualiza (`sudo apt upgrade` o `sudo pacman -Syu`) e inicia sesión de nuevo en KDE.
 
 Para recuperar blueman en KDE, copia su entrada a tu usuario e inicia sesión de nuevo:
 
