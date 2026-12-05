@@ -67,15 +67,16 @@ blueman shows the pairing code. Install the `blueman` package and log in again.
 
 ### KDE shows two Bluetooth icons {#kde-two-bluetooth-icons}
 
-Swaydesk's session package brings blueman, and blueman's autostart also applies in KDE, which already has its own Bluetooth. KDE's **Autostart** settings page only lists your user's files, so it can't be turned off there. In KDE, open a terminal and run:
+Up to 0.2.0.1, Swaydesk's session package brought blueman, and blueman's autostart also applied in KDE, which already has its own Bluetooth. **Since 0.2.0.2, blueman no longer starts by itself in KDE** when KDE's Bluetooth is installed: update (`apt upgrade` or `pacman -Syu`) and log in to KDE again.
+
+To get blueman back in KDE, copy its entry to your user and log in again:
 
 ```
 mkdir -p ~/.config/autostart
 cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
-echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
 ```
 
-It takes effect at your next KDE login. To remove the icon right away, run `systemctl --user daemon-reload` and `systemctl --user stop app-blueman@autostart.service`. If `~/.config/autostart/blueman.desktop` already exists, only add the `NotShowIn=KDE;` line. The Swaydesk session doesn't change: it starts blueman on its own.
+If you used the old workaround, the `~/.config/autostart/blueman.desktop` with the `NotShowIn=KDE;` line can stay or be deleted: the icon stays out of KDE either way. To get blueman back, delete that line. The Swaydesk session doesn't change: it starts blueman on its own. In GNOME nothing changes, because GNOME starts autostart entries itself and the fix doesn't reach them.
 
 ### An app asked for an administrator password and nothing showed up
 
