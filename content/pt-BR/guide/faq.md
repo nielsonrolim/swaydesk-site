@@ -67,15 +67,16 @@ O código de pareamento é mostrado pelo blueman. Instale o pacote `blueman` e e
 
 ### O KDE mostra dois ícones de Bluetooth {#kde-dois-icones-bluetooth}
 
-O pacote de sessão do Swaydesk traz o blueman, e o início automático dele também vale no KDE, que já tem o próprio Bluetooth. A tela **Inicialização automática** do KDE só lista os arquivos do seu usuário, então não dá para desligá-lo por ela. No KDE, abra um terminal e rode:
+Até a 0.2.0.1, o pacote de sessão do Swaydesk trazia o blueman, e o início automático dele também valia no KDE, que já tem o próprio Bluetooth. **Desde a 0.2.0.2, o blueman não abre sozinho no KDE** quando o Bluetooth do KDE está instalado: atualize (`sudo apt upgrade` ou `sudo pacman -Syu`) e entre de novo no KDE.
+
+Para ter o blueman de volta no KDE, copie a entrada dele para o seu usuário e entre de novo:
 
 ```
 mkdir -p ~/.config/autostart
 cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
-echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
 ```
 
-A mudança vale a partir do próximo login no KDE. Para tirar o ícone já, rode `systemctl --user daemon-reload` e `systemctl --user stop app-blueman@autostart.service`. Se o arquivo `~/.config/autostart/blueman.desktop` já existe, acrescente só a linha `NotShowIn=KDE;`. A sessão do Swaydesk não muda: ela abre o blueman por conta própria.
+Se você usou o contorno antigo, o `~/.config/autostart/blueman.desktop` com a linha `NotShowIn=KDE;` pode ficar ou ser apagado: o ícone continua fora do KDE nos dois casos. Para ter o blueman de volta, apague essa linha. A sessão do Swaydesk não muda: ela abre o blueman por conta própria. No GNOME, nada muda, porque ele abre as entradas de início automático por conta própria, e o ajuste não as alcança.
 
 ### Um app pediu senha de administrador e nada apareceu
 
