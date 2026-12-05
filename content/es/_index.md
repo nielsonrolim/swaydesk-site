@@ -57,5 +57,5 @@ install:
   cards:
     - {tab: debian, name: "Debian", sub: "13 / testing", cmd: "sudo apt install swaydesk-desktop"}
     - {tab: ubuntu, name: "Ubuntu · Mint", sub: "26.04 / Mint 27", cmd: "sudo apt install swaydesk-desktop"}
-    - {tab: arch, name: "Arch Linux", sub: "rolling", cmd: "sudo pacman -Syu swaydesk-desktop"}
+    - {tab: arch, name: "Arch Linux", sub: "rolling", cmd: "sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse"}
 ---
