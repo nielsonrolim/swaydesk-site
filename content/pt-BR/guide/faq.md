@@ -65,6 +65,18 @@ Com o iwd, a senha de uma rede nova é digitada no popup de rede, que precisa fi
 
 O código de pareamento é mostrado pelo blueman. Instale o pacote `blueman` e entre de novo na sessão.
 
+### O KDE mostra dois ícones de Bluetooth {#kde-dois-icones-bluetooth}
+
+O pacote de sessão do Swaydesk traz o blueman, e o início automático dele também vale no KDE, que já tem o próprio Bluetooth. A tela **Inicialização automática** do KDE só lista os arquivos do seu usuário, então não dá para desligá-lo por ela. No KDE, abra um terminal e rode:
+
+```
+mkdir -p ~/.config/autostart
+cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
+echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
+```
+
+A mudança vale a partir do próximo login no KDE. Para tirar o ícone já, rode `systemctl --user daemon-reload` e `systemctl --user stop app-blueman@autostart.service`. Se o arquivo `~/.config/autostart/blueman.desktop` já existe, acrescente só a linha `NotShowIn=KDE;`. A sessão do Swaydesk não muda: ela abre o blueman por conta própria.
+
 ### Um app pediu senha de administrador e nada apareceu
 
 Falta um agente de polkit, e a sessão avisa com uma notificação. Instale o `mate-polkit` e entre de novo na sessão.

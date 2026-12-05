@@ -65,6 +65,18 @@ With iwd, you type the password of a new network in the network popup, which has
 
 blueman shows the pairing code. Install the `blueman` package and log in again.
 
+### KDE shows two Bluetooth icons {#kde-two-bluetooth-icons}
+
+Swaydesk's session package brings blueman, and blueman's autostart also applies in KDE, which already has its own Bluetooth. KDE's **Autostart** settings page only lists your user's files, so it can't be turned off there. In KDE, open a terminal and run:
+
+```
+mkdir -p ~/.config/autostart
+cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
+echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
+```
+
+It takes effect at your next KDE login. To remove the icon right away, run `systemctl --user daemon-reload` and `systemctl --user stop app-blueman@autostart.service`. If `~/.config/autostart/blueman.desktop` already exists, only add the `NotShowIn=KDE;` line. The Swaydesk session doesn't change: it starts blueman on its own.
+
 ### An app asked for an administrator password and nothing showed up
 
 A polkit agent is missing, and the session tells you so with a notification. Install `mate-polkit` and log in again.
