@@ -65,6 +65,18 @@ Con iwd, la contraseña de una red nueva se escribe en la ventana emergente de r
 
 blueman muestra el código de vinculación. Instala el paquete `blueman` y vuelve a iniciar sesión.
 
+### KDE muestra dos iconos de Bluetooth {#kde-dos-iconos-bluetooth}
+
+Swaydesk instala blueman, y el inicio automático de blueman también vale en KDE, que ya tiene su propio Bluetooth. La página **Inicio automático** de KDE solo muestra los archivos de tu usuario, así que no se puede desactivar desde allí. En KDE, abre una terminal y ejecuta:
+
+```
+mkdir -p ~/.config/autostart
+cp /etc/xdg/autostart/blueman.desktop ~/.config/autostart/
+echo 'NotShowIn=KDE;' >> ~/.config/autostart/blueman.desktop
+```
+
+Después cierra la sesión y vuelve a entrar. Si `~/.config/autostart/blueman.desktop` ya existe, añade solo la línea `NotShowIn=KDE;`. La sesión de Swaydesk no cambia: abre blueman por su cuenta.
+
 ### Una aplicación pidió una contraseña de administrador y no apareció nada
 
 Falta un agente de polkit, y la sesión te lo avisa con una notificación. Instala `mate-polkit` y vuelve a iniciar sesión.
