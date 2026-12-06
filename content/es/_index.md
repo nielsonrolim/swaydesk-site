@@ -11,7 +11,7 @@ hero:
   lead: "Barra, dock, cuadrícula de aplicaciones, notificaciones, inicio de sesión y pantalla de bloqueo, escritos en Rust y GTK 4. Ligero, rápido y todo con el teclado cuando quieras."
   install: "Instalar"
   watch: "Verlo en acción"
-  distros: "Debian 13 · Ubuntu 26.04 · Linux Mint 27 · Arch Linux"
+  distros: "Debian 13 · Ubuntu 26.04 · Linux Mint 27 · Arch Linux · CachyOS"
   independent: "Proyecto independiente, sin afiliación ni respaldo del proyecto Sway."
   alt: "Escritorio de Swaydesk en Debian 13: terminal, gestor de archivos y editor lado a lado, la barra arriba y la dock abajo"
   caption_dark: "Debian 13 · Sway 1.10 · tema oscuro"

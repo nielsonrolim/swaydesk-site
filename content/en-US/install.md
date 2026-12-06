@@ -6,7 +6,7 @@ description: How to install Swaydesk from the packages, on Debian 13 and testing
 ---
 The packages come from a repository on the [Open Build Service](https://build.opensuse.org/), signed with the project's key. The desktop you already have stays on the login screen, and updates come with your usual `apt upgrade` or `pacman -Syu`.
 
-You need Debian 13 or testing, Ubuntu 26.04, Linux Mint 27 or Arch Linux, 64-bit (x86_64), and an Intel, AMD or NVIDIA graphics card with a Wayland driver. Pick your distribution and run one step at a time:
+You need Debian 13 or testing, Ubuntu 26.04, Linux Mint 27 or Arch Linux (CachyOS is tested too), 64-bit (x86_64), and an Intel, AMD or NVIDIA graphics card with a Wayland driver. Pick your distribution and run one step at a time:
 
 {{< distros >}}
 {{< distro id="debian" name="Debian 13" >}}
@@ -96,6 +96,7 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Rolling release: Swaydesk is tested on it at every release, but updates to the distribution itself may need fixes afterwards.</p>
+<p class="distro__note">CachyOS is tested too, with these same steps. It comes with <code>jack2</code>: leave <code>pipewire-jack</code> out of the command, and your <code>jack2</code> stays; pacman asks nothing about it.</p>
 {{< steps >}}
 {{< step text="Add the repository to the end of `/etc/pacman.conf` (only once)." >}}
 printf '\n[home_nielsonrolim_Arch]\nServer = https://download.opensuse.org/repositories/home:/nielsonrolim/Arch/$arch\n' | sudo tee -a /etc/pacman.conf >/dev/null

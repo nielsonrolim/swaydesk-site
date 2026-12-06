@@ -11,7 +11,7 @@ hero:
   lead: "Bar, dock, app grid, notifications, login and lock screen, written in Rust and GTK 4. Light, fast and all from the keyboard when you want."
   install: "Install"
   watch: "See it in action"
-  distros: "Debian 13 · Ubuntu 26.04 · Linux Mint 27 · Arch Linux"
+  distros: "Debian 13 · Ubuntu 26.04 · Linux Mint 27 · Arch Linux · CachyOS"
   independent: "An independent project, not affiliated with, or endorsed by, the Sway project."
   alt: "The Swaydesk desktop on Debian 13: terminal, file manager and editor side by side, the bar on top and the dock at the bottom"
   caption_dark: "Debian 13 · Sway 1.10 · dark theme"
