@@ -8,6 +8,8 @@ Swaydesk comes with six shortcut profiles: **Swaydesk** (the default, inspired b
 
 **Choosing a profile:** in the **Help** (`Super`+`F1`), the drop-down at the top, next to the search field, shows the profile in use. Pick another and it applies at once, without logging out; the Help then shows the new shortcuts. Choosing dwm asks first, because its modifier is Alt. From a terminal, set `shortcuts = "i3"` (or `swaydesk`, `sway`, `hyprland`, `niri`, `dwm`) in `~/.config/swaydesk/config.toml` and reload Sway with `swaymsg reload` or the profile's reload key, or log in again.
 
+{{< shot "shortcut-profile" "The shortcut profile list in Settings → Desktop, with Sway among the six" >}}
+
 The tables below come from the same files and descriptions the **Help** app (`Super`+`F1`) shows.
 
 {{< profiles >}}

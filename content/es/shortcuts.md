@@ -8,6 +8,8 @@ Swaydesk viene con seis perfiles de atajos: **Swaydesk** (el predeterminado, ins
 
 **Elegir un perfil:** en la **Ayuda** (`Super`+`F1`), la lista desplegable de arriba, junto al campo de búsqueda, muestra el perfil en uso. Elige otro y se aplica al instante, sin cerrar la sesión; la Ayuda pasa a mostrar los atajos nuevos. Elegir dwm pide confirmación antes, porque su modificador es Alt. Desde una terminal, pon `shortcuts = "i3"` (o `swaydesk`, `sway`, `hyprland`, `niri`, `dwm`) en `~/.config/swaydesk/config.toml` y recarga Sway con `swaymsg reload` o con la tecla de recargar del perfil, o vuelve a iniciar sesión.
 
+{{< shot "shortcut-profile" "La lista de perfiles de atajos en Configuración → Escritorio, con Sway entre los seis" >}}
+
 Las tablas de abajo salen de los mismos archivos y descripciones que muestra la aplicación **Ayuda** (`Super`+`F1`).
 
 {{< profiles >}}
