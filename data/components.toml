@@ -184,6 +184,7 @@ waybar = "swaydesk-audio"
   [components.pt-br]
   name = "Áudio"
   more_alts = ["O aviso na seção Entrada: o microfone está desligado pelo perfil da placa, com o botão Ligar"]
+  shot_caption = "O popup, com a saída e a entrada e os dispositivos de cada uma"
   text = "Volume e mudo da saída e do microfone, e a escolha de cada dispositivo."
   features = [
     "*Saída* e *Entrada* têm cada uma um controle deslizante com a porcentagem e um botão *Mudo*.",
@@ -202,6 +203,7 @@ waybar = "swaydesk-audio"
   [components.en-us]
   name = "Audio"
   more_alts = ["The notice in the Input section: the microphone is turned off by the card profile, with the Turn on button"]
+  shot_caption = "The popup, with the output and the input and each one's devices"
   text = "Volume and mute for the output and the microphone, and which device each one uses."
   features = [
     "*Output* and *Input* each have a slider with the percentage and a *Mute* button.",
@@ -220,6 +222,7 @@ waybar = "swaydesk-audio"
   [components.es]
   name = "Audio"
   more_alts = ["El aviso en la sección Entrada: el micrófono está desactivado por el perfil de la tarjeta, con el botón Activar"]
+  shot_caption = "El popup, con la salida y la entrada y los dispositivos de cada una"
   text = "Volumen y silencio de la salida y del micrófono, y qué dispositivo usa cada uno."
   features = [
     "*Salida* y *Entrada* tienen cada una un control deslizante con el porcentaje y un botón *Silenciar*.",
@@ -1794,6 +1797,7 @@ start = ""
   [components.pt-br]
   name = "Tema do Desktop"
   more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
+  shot_caption = "O app Tema, com os temas, a prévia, o estilo, os ícones e a cor de destaque"
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
     "Os temas vêm agrupados por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), depois os outros; digitar filtra a lista.",
@@ -1818,6 +1822,7 @@ start = ""
   [components.en-us]
   name = "Desktop Theme"
   more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
+  shot_caption = "The Theme app, with the themes, the preview, the style, the icons and the accent color"
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
     "Themes are grouped by family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), then the others; typing filters the list.",
@@ -1842,6 +1847,7 @@ start = ""
   [components.es]
   name = "Tema del escritorio"
   more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
+  shot_caption = "La app Tema, con los temas, la vista previa, el estilo, los iconos y el color de acento"
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
     "Los temas vienen agrupados por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), luego los demás; escribir filtra la lista.",
