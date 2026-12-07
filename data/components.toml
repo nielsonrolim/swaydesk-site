@@ -1793,7 +1793,7 @@ optional = []
 start = ""
   [components.pt-br]
   name = "Tema do Desktop"
-  more_alts = ["A seção Componentes: Cantos retos ligado", "Cantos retos: um popup, a dock e uma janela, todos retos"]
+  more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
     "Os temas vêm agrupados por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), depois os outros; digitar filtra a lista.",
@@ -1817,7 +1817,7 @@ start = ""
   note = "Também está nas [Configurações](/pt-br/components/settings/), como o painel **Aparência**: a mesma página, sem abrir outra janela."
   [components.en-us]
   name = "Desktop Theme"
-  more_alts = ["The Components section, with Square corners on", "Square corners: a popup, the dock and a window, all square"]
+  more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
     "Themes are grouped by family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), then the others; typing filters the list.",
@@ -1841,7 +1841,7 @@ start = ""
   note = "It's also in [Settings](/en-us/components/settings/), as the **Appearance** panel: the same page, without another window."
   [components.es]
   name = "Tema del escritorio"
-  more_alts = ["La sección Componentes, con Esquinas rectas activado", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
+  more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
     "Los temas vienen agrupados por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), luego los demás; escribir filtra la lista.",
