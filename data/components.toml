@@ -170,6 +170,7 @@ group = "bar"
 icon = "speaker"
 shot = "audio"
 crop = true
+more_shots = ["audio-mic-off"]
 bin = "swaydesk-audio-popup"
 src = "rust/audio-popup"
 tech = "rust"
@@ -182,6 +183,7 @@ start = ""
 waybar = "swaydesk-audio"
   [components.pt-br]
   name = "Áudio"
+  more_alts = ["O aviso na seção Entrada: o microfone está desligado pelo perfil da placa, com o botão Ligar"]
   text = "Volume e mudo da saída e do microfone, e a escolha de cada dispositivo."
   features = [
     "*Saída* e *Entrada* têm cada uma um controle deslizante com a porcentagem e um botão *Mudo*.",
@@ -199,6 +201,7 @@ waybar = "swaydesk-audio"
   guide = "guide/desktop/#a-barra"
   [components.en-us]
   name = "Audio"
+  more_alts = ["The notice in the Input section: the microphone is turned off by the card profile, with the Turn on button"]
   text = "Volume and mute for the output and the microphone, and which device each one uses."
   features = [
     "*Output* and *Input* each have a slider with the percentage and a *Mute* button.",
@@ -216,6 +219,7 @@ waybar = "swaydesk-audio"
   guide = "guide/desktop/#the-bar"
   [components.es]
   name = "Audio"
+  more_alts = ["El aviso en la sección Entrada: el micrófono está desactivado por el perfil de la tarjeta, con el botón Activar"]
   text = "Volumen y silencio de la salida y del micrófono, y qué dispositivo usa cada uno."
   features = [
     "*Salida* y *Entrada* tienen cada una un control deslizante con el porcentaje y un botón *Silenciar*.",
