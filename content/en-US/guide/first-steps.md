@@ -51,7 +51,7 @@ The shortcuts follow the Swaydesk scheme, inspired by KDE Plasma with Krohnkite,
 The first time you log in, the session copies into your home folder whatever files you don't have yet. It never overwrites anything, and what it copies is yours to edit:
 
 - `~/.config/swaydesk/config.toml`, the desktop settings: language, theme, icons and accent color. If the default theme isn't installed, it starts with `Adwaita-dark`;
-- `~/.config/sway/config.d/99-local.conf`, the settings for this machine, with commented examples and the system keyboard layout;
+- `~/.config/sway/config.d/99-local.conf`, the settings for this machine, with commented examples (the system keyboard has its own file, `10-system-keyboard.conf`);
 - the first set of apps pinned to the dock: the file manager and the terminal.
 
 It also applies the theme and the accent color to GTK apps, the bar, the dock and the popups. See [Configuration](/en-us/guide/config/) for the details.

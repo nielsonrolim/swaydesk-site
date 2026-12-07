@@ -51,7 +51,7 @@ Los atajos siguen el esquema Swaydesk, inspirado en KDE Plasma con Krohnkite, y 
 La primera vez que inicias sesión, la sesión copia a tu carpeta personal los archivos que todavía no tienes. Nunca sobrescribe nada, y lo que copia es tuyo para editar:
 
 - `~/.config/swaydesk/config.toml`, la configuración del escritorio: idioma, tema, iconos y color de acento. Si el tema predeterminado no está instalado, empieza con `Adwaita-dark`;
-- `~/.config/sway/config.d/99-local.conf`, la configuración de esta computadora, con ejemplos comentados y la distribución del teclado del sistema;
+- `~/.config/sway/config.d/99-local.conf`, la configuración de esta computadora, con ejemplos comentados (el teclado del sistema tiene su propio archivo, `10-system-keyboard.conf`);
 - el primer conjunto de aplicaciones fijadas en la dock: el administrador de archivos y la terminal.
 
 También aplica el tema y el color de acento a las aplicaciones GTK, la barra, la dock y las ventanas emergentes. Mira [Configuración](/es/guide/config/) para los detalles.

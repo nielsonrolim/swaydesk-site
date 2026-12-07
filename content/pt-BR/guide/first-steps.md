@@ -51,7 +51,7 @@ Os atalhos seguem o esquema Swaydesk, inspirado no KDE Plasma com o Krohnkite, e
 No primeiro login, a sessão copia para a sua pasta pessoal os arquivos que ainda não existem. Nada que você já tenha é sobrescrito, e o que ela copia passa a ser seu:
 
 - `~/.config/swaydesk/config.toml`, a configuração do desktop: idioma, tema, ícones e cor de destaque. Se o tema padrão não estiver instalado, ela já começa com o `Adwaita-dark`;
-- `~/.config/sway/config.d/99-local.conf`, o arquivo com os ajustes desta máquina, com exemplos comentados e o layout de teclado do sistema;
+- `~/.config/sway/config.d/99-local.conf`, o arquivo com os ajustes desta máquina, com exemplos comentados (o teclado do sistema tem um arquivo só dele, o `10-system-keyboard.conf`);
 - a lista inicial de apps fixados na dock: o gerenciador de arquivos e o terminal.
 
 Ela também aplica o tema e a cor de destaque aos apps GTK, à barra, à dock e aos popups. Os detalhes estão em [Configuração](/pt-br/guide/config/).
