@@ -193,6 +193,7 @@ waybar = "swaydesk-audio"
     "*Clique direito* liga e desliga o mudo da saída.",
     "*Clique do meio* ou *Mais opções* abre o pavucontrol.",
     "A dica do ícone mostra o volume e o dispositivo atual.",
+    "Quando a placa está num perfil só de saída e tem um perfil igual com entrada, um aviso diz que o microfone está desligado pelo perfil da placa, e *Ligar* troca para esse perfil. Nada troca sozinho.",
   ]
   keys = "Clique no volume (clique do meio: pavucontrol)"
   guide = "guide/desktop/#a-barra"
@@ -209,6 +210,7 @@ waybar = "swaydesk-audio"
     "*Right click* mutes or unmutes the output.",
     "*Middle click* or *More options* opens pavucontrol.",
     "The icon's tooltip shows the volume and the current device.",
+    "When the card is on an output-only profile that has a twin with an input, a notice says the microphone is turned off by the card profile, and *Turn on* switches to that profile. Nothing switches by itself.",
   ]
   keys = "Click the volume (middle click: pavucontrol)"
   guide = "guide/desktop/#the-bar"
@@ -225,6 +227,7 @@ waybar = "swaydesk-audio"
     "*Clic derecho* silencia o reactiva la salida.",
     "*Clic central* o *Más opciones* abre pavucontrol.",
     "La información del icono muestra el volumen y el dispositivo actual.",
+    "Cuando la tarjeta está en un perfil solo de salida que tiene uno igual con entrada, un aviso dice que el micrófono está desactivado por el perfil de la tarjeta, y *Activar* cambia a ese perfil. Nada cambia solo.",
   ]
   keys = "Haz clic en el volumen (clic central: pavucontrol)"
   guide = "guide/desktop/#la-barra"
@@ -1031,17 +1034,17 @@ off = ""
 page = false
   [components.pt-br]
   name = "Lançador"
-  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`)."
+  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`), e a tela atrás fica escurecida, como na grade. Digitar *Bloquear*, *Sair*, *Suspender*, *Reiniciar* ou *Desligar* acha as ações de sessão; sair, reiniciar e desligar pedem confirmação."
   keys = "`Alt`+`Espaço`"
   guide = "guide/desktop/#o-lançador"
   [components.en-us]
   name = "Launcher"
-  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`)."
+  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`), and the screen behind is dimmed, as behind the app grid. Typing *Lock*, *Log out*, *Suspend*, *Restart* or *Shut down* finds the session actions; log out, restart and shut down ask first."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#the-launcher"
   [components.es]
   name = "Lanzador"
-  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`)."
+  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`), y la pantalla de atrás se oscurece, como detrás de la cuadrícula. Escribir *Bloquear*, *Cerrar sesión*, *Suspender*, *Reiniciar* o *Apagar* encuentra las acciones de sesión; cerrar sesión, reiniciar y apagar piden confirmación."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#el-lanzador"
 
@@ -1704,6 +1707,7 @@ start = ""
     "*Sobre*: a distribuição, o kernel, o Sway, o processador, a memória, a placa de vídeo e o disco, com *Copiar informações* para relatar um problema (em inglês, sem o nome do aparelho).",
     "*Rede*, *Bluetooth* e *Som* aparecem quando o `nm-connection-editor` (do pacote `network-manager-gnome` no Debian e no Ubuntu), o Blueman ou o pavucontrol estão instalados, e os abrem.",
     "`swaydesk-settings --panel keyboard` abre num painel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); com a janela aberta, troca o painel dela. `--about` imprime o texto do *Copiar informações* no terminal.",
+    "No *Desktop*, as chaves da Dock, da grade de apps, da troca de janelas e do aviso na tela (OSD) valem na hora, sem novo login; as outras esperam o próximo login.",
   ]
   keys = "Na grade de apps, como **Configurações**"
   guide = "guide/config/"
@@ -1732,6 +1736,7 @@ start = ""
     "*About*: the distribution, kernel, Sway, processor, memory, graphics and disk, with *Copy info* for a bug report (in English, without the device name).",
     "*Network*, *Bluetooth* and *Sound* show up when `nm-connection-editor` (in the `network-manager-gnome` package on Debian and Ubuntu), Blueman or pavucontrol are installed, and open them.",
     "`swaydesk-settings --panel keyboard` opens on a panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); with the window open, it switches that window's panel. `--about` prints the *Copy info* text in the terminal.",
+    "In *Desktop*, the switches for the Dock, the app grid, the window switcher and the on-screen indicator (OSD) apply at once, without logging in again; the others wait for the next login.",
   ]
   keys = "In the app grid, as **Settings**"
   guide = "guide/config/"
@@ -1760,6 +1765,7 @@ start = ""
     "*Acerca de*: la distribución, el kernel, Sway, el procesador, la memoria, la tarjeta gráfica y el disco, con *Copiar información* para informar de un problema (en inglés, sin el nombre del equipo).",
     "*Red*, *Bluetooth* y *Sonido* aparecen cuando `nm-connection-editor` (del paquete `network-manager-gnome` en Debian y Ubuntu), Blueman o pavucontrol están instalados, y los abren.",
     "`swaydesk-settings --panel keyboard` abre en un panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); con la ventana abierta, cambia su panel. `--about` imprime el texto de *Copiar información* en la terminal.",
+    "En *Escritorio*, los interruptores del Dock, de la cuadrícula de apps, del cambio de ventanas y del indicador en pantalla (OSD) valen al instante, sin volver a entrar; los demás esperan al próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones, como **Configuración**"
   guide = "guide/config/"
@@ -1796,6 +1802,8 @@ start = ""
     "A cor de destaque também vai para os interruptores, botões principais, caixas de seleção, controles deslizantes e linhas selecionadas dos apps do Swaydesk; um `~/.config/gtk-4.0/gtk.css` seu continua valendo mais.",
     "As janelas abertas do Swaydesk, este app incluído, trocam de *Claro* para *Escuro* (e de volta) na hora.",
     "O estilo em uso, *Claro* ou *Escuro*, aparece marcado na cor de destaque.",
+    "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
+    "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -1817,6 +1825,8 @@ start = ""
     "The accent color also reaches the switches, suggested buttons, checks, sliders and selected rows of the Swaydesk apps; a `~/.config/gtk-4.0/gtk.css` of your own still wins.",
     "Open Swaydesk windows, this app included, switch between *Light* and *Dark* right away.",
     "The style in use, *Light* or *Dark*, is shown selected in the accent color.",
+    "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
+    "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -1838,6 +1848,8 @@ start = ""
     "El color de acento también llega a los interruptores, botones principales, casillas, deslizadores y filas seleccionadas de las aplicaciones de Swaydesk; un `~/.config/gtk-4.0/gtk.css` tuyo sigue teniendo prioridad.",
     "Las ventanas abiertas de Swaydesk, esta aplicación incluida, cambian entre *Claro* y *Oscuro* al momento.",
     "El estilo en uso, *Claro* u *Oscuro*, aparece marcado en el color de acento.",
+    "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
+    "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
@@ -1924,6 +1936,8 @@ unit = true
     "Fechar a tampa com uma tela externa ligada desliga a tela do notebook; abri-la aplica o layout de novo.",
     "Ele não desliga todas as telas: *Pelo menos uma tela precisa ficar ligada.*",
     "Um layout que ficou sem resposta, porque o app foi fechado ou a sessão terminou, é desfeito no login, ao plugar ou desplugar uma tela e ao recarregar o Sway.",
+    "Cada tela tem uma chave *Adaptive sync (VRR)* e uma de *Tearing*, as duas desligadas por padrão e guardadas no layout. No Sway 1.12 ou mais novo, a de VRR some nas telas que não anunciam suporte.",
+    "O *Tearing* só deixa a tela aceitá-lo: a janela também precisa pedir, e só acontece em tela cheia.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/#monitores"
@@ -1945,6 +1959,8 @@ unit = true
     "Closing the lid with an external screen on turns the laptop screen off; opening it applies the layout again.",
     "It won't turn every screen off: *At least one screen must stay on.*",
     "A layout left unanswered, because the app was killed or the session ended, is undone at login, when a screen is plugged or unplugged and on a Sway reload.",
+    "Each screen has an *Adaptive sync (VRR)* switch and a *Tearing* switch, both off by default and saved in the layout. On Sway 1.12 or later, the VRR switch is hidden for a screen that doesn't announce support.",
+    "*Tearing* only lets the screen accept it: the window has to ask too, and it only happens in full screen.",
   ]
   keys = "In the app grid"
   guide = "guide/config/#displays"
@@ -1966,6 +1982,8 @@ unit = true
     "Cerrar la tapa con una pantalla externa encendida apaga la pantalla de la laptop; abrirla vuelve a aplicar la disposición.",
     "No apaga todas las pantallas: *Al menos una pantalla debe permanecer encendida.*",
     "Una disposición que quedó sin respuesta, porque la aplicación se cerró o la sesión terminó, se deshace al iniciar sesión, al conectar o desconectar una pantalla y al recargar Sway.",
+    "Cada pantalla tiene un interruptor de *Adaptive sync (VRR)* y uno de *Tearing*, los dos apagados por defecto y guardados en el diseño. En Sway 1.12 o posterior, el de VRR se oculta en las pantallas que no anuncian soporte.",
+    "El *Tearing* solo deja que la pantalla lo acepte: la ventana también tiene que pedirlo, y solo ocurre a pantalla completa.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/#pantallas"
