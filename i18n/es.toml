@@ -82,6 +82,9 @@ other = "Swaydesk"
 [profile_i3]
 other = "i3"
 
+[profile_sway]
+other = "Sway"
+
 [profile_hyprland]
 other = "Hyprland"
 

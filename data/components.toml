@@ -1703,7 +1703,7 @@ start = ""
     "*Aparência* e *Telas* são as páginas dos apps [Tema do Desktop](/pt-br/components/theme/) e [Telas](/pt-br/components/displays/), que continuam apps próprios, cada um com o seu pacote; cada painel aparece só com o app dele instalado.",
     "*Teclado*: os layouts e a ordem deles, a *Tecla de troca*, o atraso e a velocidade da repetição e o *Num Lock ligado* no login; *Usar o teclado do sistema* volta ao teclado da instalação. A tela de login sempre usa o do sistema.",
     "*Mouse e touchpad*: a velocidade, a *Rolagem natural* e o modo *Canhoto*; com um touchpad, também *Tocar para clicar* e *Desligar ao digitar*. Mostra os valores que o Sway aplica agora.",
-    "Teclado e mouse valem na hora e vão para `~/.config/sway/config.d/80-input.conf`, que vem depois do `50-local.conf` e vale mais que ele.",
+    "Teclado e mouse valem na hora e vão para `~/.config/sway/config.d/80-input.conf`, que vem antes do `99-local.conf`, que vale mais que ele.",
     "*Energia e bloqueio*: depois de quanto tempo bloquear a tela, apagá-la e suspender (na bateria), de *Nunca* a 60 minutos, valendo na hora; com o `power-profiles-daemon`, também o *Perfil de energia*.",
     "*Desktop* liga e desliga os componentes da sessão e os módulos da barra, escolhe o *Perfil de atalhos* e diz se cada mudança vale na hora ou no próximo login; mostra o que vem do `/etc/swaydesk/config.toml` e o que não está instalado.",
     "*Apps padrão*: o navegador, o e-mail, o editor de texto, as imagens, o PDF, o vídeo e a música no seu `~/.config/mimeapps.list`, e o gerenciador de arquivos e o terminal no `config.toml`; o padrão do sistema aparece e nunca é sobrescrito.",
@@ -1732,7 +1732,7 @@ start = ""
     "*Appearance* and *Displays* are the pages of the [Desktop Theme](/en-us/components/theme/) and [Displays](/en-us/components/displays/) apps, which stay apps of their own, each with its own package; each panel shows up only with its app installed.",
     "*Keyboard*: the layouts and their order, the *Switch key*, the repeat delay and rate, and *Num Lock on* at login; *Use the system keyboard* goes back to the keyboard set at install. The login screen always uses the system one.",
     "*Mouse and touchpad*: the speed, *Natural scrolling* and *Left-handed*; with a touchpad, also *Tap to click* and *Disable while typing*. It shows the values Sway applies now.",
-    "Keyboard and mouse changes apply at once and go into `~/.config/sway/config.d/80-input.conf`, which comes after `50-local.conf` and wins over it.",
+    "Keyboard and mouse changes apply at once and go into `~/.config/sway/config.d/80-input.conf`, which comes before `99-local.conf`, which wins over it.",
     "*Power and lock*: how long before the screen locks, turns off and the computer suspends (on battery), from *Never* to 60 minutes, applied at once; with `power-profiles-daemon`, also the *Power profile*.",
     "*Desktop* turns the session's components and the bar's modules on and off, picks the *Shortcut profile* and says whether each change applies at once or at the next login; it shows what comes from `/etc/swaydesk/config.toml` and what isn't installed.",
     "*Default apps*: the browser, mail, text editor, images, PDF, video and music in your `~/.config/mimeapps.list`, and the file manager and terminal in `config.toml`; the system default is shown and never overwritten.",
@@ -1761,7 +1761,7 @@ start = ""
     "*Apariencia* y *Pantallas* son las páginas de las aplicaciones [Tema del escritorio](/es/components/theme/) y [Pantallas](/es/components/displays/), que siguen siendo aplicaciones propias, cada una con su paquete; cada panel aparece solo con su aplicación instalada.",
     "*Teclado*: las distribuciones y su orden, la *Tecla de cambio*, el retardo y la velocidad de repetición y *Bloq Num activado* al iniciar sesión; *Usar el teclado del sistema* vuelve al teclado de la instalación. La pantalla de inicio de sesión siempre usa el del sistema.",
     "*Ratón y panel táctil*: la velocidad, el *Desplazamiento natural* y el modo *Zurdo*; con un panel táctil, también *Tocar para hacer clic* y *Desactivar al escribir*. Muestra los valores que Sway aplica ahora.",
-    "Los cambios de teclado y ratón se aplican al instante y van a `~/.config/sway/config.d/80-input.conf`, que viene después de `50-local.conf` y tiene prioridad sobre él.",
+    "Los cambios de teclado y ratón se aplican al instante y van a `~/.config/sway/config.d/80-input.conf`, que viene antes de `99-local.conf`, que tiene prioridad sobre él.",
     "*Energía y bloqueo*: cuánto tiempo antes de bloquear la pantalla, apagarla y suspender (con batería), de *Nunca* a 60 minutos, aplicado al instante; con `power-profiles-daemon`, también el *Perfil de energía*.",
     "*Escritorio* activa y desactiva los componentes de la sesión y los módulos de la barra, elige el *Perfil de atajos* y dice si cada cambio se aplica al instante o en el próximo inicio de sesión; muestra lo que viene de `/etc/swaydesk/config.toml` y lo que no está instalado.",
     "*Aplicaciones predeterminadas*: el navegador, el correo, el editor de texto, las imágenes, el PDF, el vídeo y la música en tu `~/.config/mimeapps.list`, y el gestor de archivos y la terminal en `config.toml`; el predeterminado del sistema se muestra y nunca se sobrescribe.",
@@ -2016,7 +2016,7 @@ optional = []
 start = "bindsym $mod+F1 exec swaydesk-help"
   [components.pt-br]
   name = "Ajuda"
-  text = "Os atalhos do perfil em uso, com busca, lidos da própria configuração do Sway, e um cartão para cada parte do desktop, com o atalho e um botão que a abre. Nela você também troca o perfil de atalhos e abre o seu `50-local.conf` para editar."
+  text = "Os atalhos do perfil em uso, com busca, lidos da própria configuração do Sway, e um cartão para cada parte do desktop, com o atalho e um botão que a abre. Nela você também troca o perfil de atalhos e abre o seu `99-local.conf` para editar."
   more_alts = ["A aba Usando o Swaydesk, com um componente desligado e como ligá-lo"]
   shot_caption = "A aba Atalhos, por seção"
   features = [
@@ -2035,7 +2035,7 @@ start = "bindsym $mod+F1 exec swaydesk-help"
   start_note = "Ele também abre pelo seu lançador. Ele lista os atalhos da sua própria config: um comentário `## descrição` acima de um dá o texto dele, `### Nome` os agrupa, e os outros mostram o comando. Os perfis de atalhos são da sessão do Swaydesk: na sua própria config, não use a troca de perfil dele."
   [components.en-us]
   name = "Help"
-  text = "The shortcuts of the profile in use, with search, read from the Sway configuration itself, and a card for each part of the desktop, with its shortcut and a button that opens it. It's also where you switch the shortcut profile and open your `50-local.conf` to edit it."
+  text = "The shortcuts of the profile in use, with search, read from the Sway configuration itself, and a card for each part of the desktop, with its shortcut and a button that opens it. It's also where you switch the shortcut profile and open your `99-local.conf` to edit it."
   more_alts = ["The Using Swaydesk tab, with a component turned off and how to turn it on"]
   shot_caption = "The Shortcuts tab, by section"
   features = [
@@ -2054,7 +2054,7 @@ start = "bindsym $mod+F1 exec swaydesk-help"
   start_note = "It also opens from your launcher. It lists the bindings of your own config: a `## description` comment above one gives its text, `### Name` groups them, and the rest show their command. The shortcut profiles belong to the Swaydesk session: on your own config, don't use its profile switch."
   [components.es]
   name = "Ayuda"
-  text = "Los atajos del perfil en uso, con búsqueda, leídos de la propia configuración de Sway, y una tarjeta para cada parte del escritorio, con su atajo y un botón que la abre. También es donde cambias el perfil de atajos y abres tu `50-local.conf` para editarlo."
+  text = "Los atajos del perfil en uso, con búsqueda, leídos de la propia configuración de Sway, y una tarjeta para cada parte del escritorio, con su atajo y un botón que la abre. También es donde cambias el perfil de atajos y abres tu `99-local.conf` para editarlo."
   more_alts = ["La pestaña Cómo usar Swaydesk, con un componente apagado y cómo encenderlo"]
   shot_caption = "La pestaña Atajos, por sección"
   features = [
@@ -2084,17 +2084,17 @@ off = ""
 page = false
   [components.pt-br]
   name = "Perfis de atalhos"
-  text = "Os atalhos do Swaydesk, do i3, do Hyprland, do niri ou do dwm (que usa o `Alt` como modificador), todos com 9 workspaces. A troca vale na hora, sem sair da sessão, e o seu `50-local.conf` vale por cima de qualquer perfil."
+  text = "Os atalhos do Swaydesk, do i3, do Sway, do Hyprland, do niri ou do dwm (que usa o `Alt` como modificador), todos com 9 workspaces. A troca vale na hora, sem sair da sessão, e o seu `99-local.conf` vale por cima de qualquer perfil."
   keys = "Na Ajuda; ou `shortcuts` no `config.toml`"
   guide = "shortcuts/"
   [components.en-us]
   name = "Shortcut profiles"
-  text = "The shortcuts of Swaydesk, i3, Hyprland, niri or dwm (which uses `Alt` as the modifier), all with 9 workspaces. A switch applies at once, without logging out, and your `50-local.conf` wins over any profile."
+  text = "The shortcuts of Swaydesk, i3, Sway, Hyprland, niri or dwm (which uses `Alt` as the modifier), all with 9 workspaces. A switch applies at once, without logging out, and your `99-local.conf` wins over any profile."
   keys = "In the Help; or `shortcuts` in `config.toml`"
   guide = "shortcuts/"
   [components.es]
   name = "Perfiles de atajos"
-  text = "Los atajos de Swaydesk, i3, Hyprland, niri o dwm (que usa `Alt` como modificador), todos con 9 espacios de trabajo. El cambio se aplica al instante, sin cerrar sesión, y tu `50-local.conf` tiene prioridad sobre cualquier perfil."
+  text = "Los atajos de Swaydesk, i3, Sway, Hyprland, niri o dwm (que usa `Alt` como modificador), todos con 9 espacios de trabajo. El cambio se aplica al instante, sin cerrar sesión, y tu `99-local.conf` tiene prioridad sobre cualquier perfil."
   keys = "En la Ayuda; o `shortcuts` en `config.toml`"
   guide = "shortcuts/"
 

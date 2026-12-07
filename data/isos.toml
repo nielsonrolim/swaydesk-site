@@ -12,22 +12,22 @@
 # When that ISO catches up, drop its `tag` AND the sentence about it in content/*/download.md (first paragraph).
 # `packages`: the version of the packages on OBS, shown in the home page's pill. It can differ from `tag`
 # when a Release only rebuilds the ISOs (0.1.6.1 carried the 0.1.6 packages). The build fails without it.
-tag = "v0.2.0.2"
-packages = "0.2.0.2"
+tag = "v0.2.1"
+packages = "0.2.1"
 sums = "SHA256SUMS"
 
 [debian]
 published = true
 name = "Debian 13"
-file = "swaydesk-0.2.0.2-debian13-amd64.iso"
+file = "swaydesk-0.2.1-debian13-amd64.iso"
 size = "1.8 GB"
-sha256 = "2957b7b117bbd4d66c70decacb262a491cc1f316e865be112abbdd882eb84629"
+sha256 = "eb4c2b6f39684e5ef47dc5dcb2e193d93995291d97751c4ac876a9f6987aad7b"
 secure_boot = true
 
 [arch]
 published = true
 name = "Arch Linux"
-file = "swaydesk-0.2.0.2-arch-x86_64.iso"
+file = "swaydesk-0.2.1-arch-x86_64.iso"
 size = "1.9 GB"
-sha256 = "2071240058e9ed60ceaf440a57497bf4d0cc20386fc564e9e190fbd293129236"
+sha256 = "d0c750b36e4b60b8060f41d0f6aebc89d0c617df6e323b909134abc6f3d38c52"
 secure_boot = false

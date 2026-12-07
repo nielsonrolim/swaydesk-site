@@ -10,11 +10,11 @@ La configuración de Sway y de la barra viene con el paquete y se actualiza con 
 | Archivo | Qué guarda |
 | --- | --- |
 | `~/.config/swaydesk/config.toml` | Idioma, tema, iconos, color de acento, ciudad del clima, días festivos, administrador de archivos, perfil de atajos y los componentes desactivados |
-| `~/.config/sway/config.d/50-local.conf` | Monitores, teclado, ratón, aplicaciones al iniciar y espacios de trabajo de las aplicaciones |
+| `~/.config/sway/config.d/99-local.conf` | Monitores, teclado, ratón, aplicaciones al iniciar y espacios de trabajo de las aplicaciones |
 | `~/.config/swaydesk/displays.json` | Tus pantallas para cada conjunto de monitores, guardadas por la aplicación **Pantallas** |
 | `~/.config/sway-dock/config.toml` | El modo y el tamaño de la dock |
 
-La mayor parte de esto también se cambia sin editar archivos, en [Configuración](/es/components/settings/): cada panel escribe solo sus propias claves en estos mismos archivos y conserva tus comentarios. El teclado y el ratón que elijas ahí van a `~/.config/sway/config.d/80-input.conf`, que tiene prioridad sobre `50-local.conf`.
+La mayor parte de esto también se cambia sin editar archivos, en [Configuración](/es/components/settings/): cada panel escribe solo sus propias claves en estos mismos archivos y conserva tus comentarios. El teclado y el ratón que elijas ahí van a `~/.config/sway/config.d/80-input.conf`, y `99-local.conf` tiene prioridad sobre él.
 
 Antes de la 0.1.4, las carpetas `swaydesk` se llamaban `sway-desktop`: `~/.config/sway-desktop`, y lo mismo en `~/.local/share` y `~/.local/state`. El primer inicio de sesión en la 0.1.4 las mueve a `swaydesk` y deja los nombres antiguos como enlaces a las carpetas nuevas, así que las rutas antiguas siguen funcionando. Si un archivo está en la carpeta antigua y en la nueva, no se mueve nada, la carpeta antigua sigue en uso y el registro de la sesión lo indica (`grep kept: ~/.local/state/sway/sway.log`); combina las dos carpetas a mano para cambiar.
 
@@ -31,7 +31,7 @@ swaydesk-theme cursor 32                 # el tamaño del cursor; sin número, l
 
 Los colores son los de las carpetas de Papirus; `swaydesk-theme colors` los muestra todos.
 
-El tamaño del cursor también está en la aplicación, en la lista **Tamaño del cursor** debajo de los iconos, que solo muestra los tamaños que tiene el tema del cursor. La elección se aplica al instante, sin **Aplicar**: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/50-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
+El tamaño del cursor también está en la aplicación, en la lista **Tamaño del cursor** debajo de los iconos, que solo muestra los tamaños que tiene el tema del cursor. La elección se aplica al instante, sin **Aplicar**: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/99-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
 
 Este es un archivo de ejemplo con las claves que puedes cambiar a mano:
 
@@ -125,7 +125,7 @@ Para que una aplicación no se inicie, pon una copia de su archivo `.desktop` en
 
 ### Método de entrada (fcitx5) {#metodo-de-entrada}
 
-En Wayland, Chromium, Chrome, Vivaldi, Brave y las aplicaciones Electron (VS Code, Slack, Discord) ignoran `~/.XCompose` y componen los acentos con una tabla propia, la de en_US, en la que `'` + `c` da `ć`. El método de entrada fcitx5 hace que en ellas salga la `ç`. Con `input_method = true` en `[enabled]` y el paquete `fcitx5` instalado, el inicio de sesión arranca fcitx5 con sus atajos, su icono en la bandeja y sus avisos desactivados, con el teclado de la sesión (la primera distribución). Sigue al teclado cuando lo cambias en `50-local.conf`, hasta que cambies tú mismo los métodos de fcitx5 (en `fcitx5-configtool`, por ejemplo). Quien cambia la distribución sigue siendo Sway, con `Super`+`Espacio`, y las aplicaciones GTK siguen componiendo por sí mismas.
+En Wayland, Chromium, Chrome, Vivaldi, Brave y las aplicaciones Electron (VS Code, Slack, Discord) ignoran `~/.XCompose` y componen los acentos con una tabla propia, la de en_US, en la que `'` + `c` da `ć`. El método de entrada fcitx5 hace que en ellas salga la `ç`. Con `input_method = true` en `[enabled]` y el paquete `fcitx5` instalado, el inicio de sesión arranca fcitx5 con sus atajos, su icono en la bandeja y sus avisos desactivados, con el teclado de la sesión (la primera distribución). Sigue al teclado cuando lo cambias en `99-local.conf`, hasta que cambies tú mismo los métodos de fcitx5 (en `fcitx5-configtool`, por ejemplo). Quien cambia la distribución sigue siendo Sway, con `Super`+`Espacio`, y las aplicaciones GTK siguen componiendo por sí mismas.
 
 La clave viene desactivada en un sistema que instaló los paquetes, y activada en las imágenes de instalación de Debian 13 y Arch, por `/etc/swaydesk/config.toml`, que solo trae los valores predeterminados del sistema para `[enabled]`. Una línea en tu propio `config.toml` tiene prioridad.
 
@@ -134,13 +134,13 @@ Los navegadores también necesitan dos opciones, `--enable-wayland-ime --wayland
 - **En Arch**, el inicio de sesión crea los archivos de opciones que leen los lanzadores, en `~/.config`: `chromium-flags.conf`, `chrome-flags.conf`, `vivaldi-stable.conf`, `brave-flags.conf`, `electron-flags.conf` y `code-flags.conf`, solo para lo que esté instalado y solo cuando el archivo no existe. En un archivo tuyo, agrega las dos opciones. Un navegador instalado a mitad de la sesión recibe su archivo en el próximo inicio de sesión: cierra la sesión y vuelve a entrar (o crea el archivo) antes de abrirlo.
 - **En Debian**, Chromium no lee esos archivos y llega a fcitx5 por el `GTK_IM_MODULE=fcitx` que exporta im-config, que viene con fcitx5. Chrome y Vivaldi de los `.deb` de sus fabricantes, y las aplicaciones Electron, necesitan las opciones en su acceso directo: copia el `.desktop` a `~/.local/share/applications` y agrégalas a su línea `Exec`.
 
-No arranca nada si hay otro método de entrada configurado (`GTK_IM_MODULE`, `QT_IM_MODULE` o `XMODIFIERS` apuntando a otro, como el ibus que exporta el im-config de Linux Mint) o si `ibus-daemon` ya está en ejecución. Si arrancas ibus desde `50-local.conf`, desactiva `input_method`. En Linux Mint, para usar fcitx5, elígelo con `im-config -n fcitx5` (con los paquetes `fcitx5-frontend-gtk3` y `fcitx5-frontend-gtk4`) y activa la clave.
+No arranca nada si hay otro método de entrada configurado (`GTK_IM_MODULE`, `QT_IM_MODULE` o `XMODIFIERS` apuntando a otro, como el ibus que exporta el im-config de Linux Mint) o si `ibus-daemon` ya está en ejecución. Si arrancas ibus desde `99-local.conf`, desactiva `input_method`. En Linux Mint, para usar fcitx5, elígelo con `im-config -n fcitx5` (con los paquetes `fcitx5-frontend-gtk3` y `fcitx5-frontend-gtk4`) y activa la clave.
 
 Para desactivarlo, pon `input_method = false`: se aplica en el próximo inicio de sesión, y los archivos creados se quedan. En Arch, la entrada de inicio automático del propio paquete fcitx5 lo sigue arrancando, como en cualquier sesión: quita el paquete, o pon una copia de `/etc/xdg/autostart/org.fcitx.Fcitx5.desktop` en `~/.config/autostart` con `NotShowIn=sway;` (solo en Swaydesk) o `Hidden=true` (en todos los escritorios de la cuenta). En Debian, im-config exporta `GTK_IM_MODULE=fcitx` en toda sesión Wayland mientras fcitx5 esté instalado, en cualquier escritorio; `im-config -n none` (o quitar fcitx5) vuelve al valor predeterminado.
 
 ## Ajustes de la máquina
 
-Sway lee los archivos de `~/.config/sway/config.d/` al final, así que lo que haya ahí tiene prioridad sobre la configuración del paquete. El primer inicio de sesión crea `50-local.conf` con ejemplos comentados y la distribución de teclado del sistema. Edítalo y aplícalo con `Super`+`R` (o `swaymsg reload`).
+Sway lee los archivos de `~/.config/sway/config.d/` al final, así que lo que haya ahí tiene prioridad sobre la configuración del paquete. El primer inicio de sesión crea `99-local.conf`, el último archivo que lee Sway, con ejemplos comentados. Edítalo y aplícalo con `Super`+`R` (o `swaymsg reload`). Hasta la 0.2.0.2 el archivo se llamaba `50-local.conf`: el primer inicio de sesión tras la actualización lo renombra, con su contenido.
 
 Un ejemplo completo:
 
@@ -180,7 +180,7 @@ Algunos consejos:
 
 ### Teclado y acentos
 
-- **El teclado del sistema.** El bloque de teclado que el primer inicio de sesión escribe al final de `50-local.conf` sigue al teclado del sistema en cada inicio de sesión, mientras nadie lo edite. Un cambio con `localectl set-x11-keymap` o `sudo dpkg-reconfigure keyboard-configuration` llega a las cuentas existentes en su siguiente inicio de sesión, y la pantalla de inicio de sesión y las cuentas nuevas también lo siguen. Un bloque que editaste se queda como está, y un bloque tuyo más abajo en el archivo tiene prioridad sobre el nuestro.
+- **El teclado del sistema.** Vive en un archivo propio, `~/.config/sway/config.d/10-system-keyboard.conf`, que se escribe de nuevo en cada inicio de sesión. Un cambio con `localectl set-x11-keymap` o `sudo dpkg-reconfigure keyboard-configuration` llega a las cuentas existentes en su siguiente inicio de sesión, y la pantalla de inicio de sesión y las cuentas nuevas también lo siguen. El panel Teclado de Configuración (`80-input.conf`) y un bloque de teclado tuyo en `99-local.conf` tienen prioridad sobre él. Hasta la 0.2.0.2 ese bloque estaba en el archivo del usuario: la actualización quita el que no se tocó, y un bloque que editaste se queda.
 - **Debian y Ubuntu.** Ahí, `localectl` solo cambia `/etc/vconsole.conf`, que el arranque reescribe a partir de `/etc/default/keyboard`: el cambio que sobrevive a un reinicio es `sudo dpkg-reconfigure keyboard-configuration`. En Arch, `localectl` se mantiene.
 - **`ç` en US internacional.** Con la sesión en US internacional (`intl` o `altgr-intl`), `'` + `c` da `ç` (y `'` + `C` da `Ç`) en las aplicaciones GTK y Qt, en las terminales y en la pantalla de inicio de sesión. Para eso, el inicio de sesión crea este `~/.XCompose`, si no hay nada en esa ruta:
 
@@ -210,7 +210,7 @@ Una línea `search` con un prefijo nuevo agrega una búsqueda, y una con un pref
 
 La forma más fácil de configurar tus pantallas es la aplicación **Pantallas**, en la cuadrícula de aplicaciones. Arrastra las pantallas en el mapa, elige la resolución, la frecuencia de actualización, la escala y la rotación de cada una, y haz clic en **Aplicar**. Si no haces clic en **Mantener** en 15 segundos, todo vuelve a como estaba.
 
-Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la oficina…) guarda su propia disposición en `~/.config/swaydesk/displays.json`, que se aplica sola cuando conectas o desconectas una pantalla. Con la tapa cerrada y un monitor externo encendido, la pantalla de la laptop se apaga. La última disposición que mantuviste también va a `~/.config/sway/config.d/90-displays.conf`, que se lee después de `50-local.conf`, así que tiene prioridad sobre una línea `output` de ahí. No edites ese archivo a mano: el siguiente **Mantener** lo vuelve a escribir.
+Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la oficina…) guarda su propia disposición en `~/.config/swaydesk/displays.json`, que se aplica sola cuando conectas o desconectas una pantalla. Con la tapa cerrada y un monitor externo encendido, la pantalla de la laptop se apaga. La última disposición que mantuviste también va a `~/.config/sway/config.d/90-displays.conf`, que se lee antes de `99-local.conf`, así que una línea `output` de ahí tiene prioridad: el servicio de perfiles aplica de nuevo las líneas de disposición de `99-local.conf` después de cada comprobación (inicio, recarga, un nuevo conjunto de pantallas). No edites ese archivo a mano: el siguiente **Mantener** lo vuelve a escribir.
 
 ## La dock
 
