@@ -1680,7 +1680,7 @@ group = "apps"
 icon = "sliders"
 shot = "settings"
 crop = true
-more_shots = ["settings-keyboard", "settings-default-apps", "settings-region", "settings-displays", "settings-mouse", "settings-about", "settings-shortcut-profile"]
+more_shots = ["settings-keyboard", "settings-default-apps", "settings-region", "settings-displays", "settings-mouse", "settings-about"]
 bin = "swaydesk-settings"
 src = "rust/settings"
 tech = "rust"
@@ -1700,7 +1700,6 @@ start = ""
     "O painel Telas, com a posição, a resolução, a taxa de atualização, a escala e a rotação, mais as chaves de VRR e de tearing",
     "O painel Mouse e touchpad, com a velocidade, a rolagem natural e o modo canhoto",
     "O painel Sobre, com as versões e o hardware, e o botão que copia essas informações",
-    "A lista de perfis de atalhos, no fim do painel Desktop, com o Sway entre eles",
   ]
   shot_caption = "O painel Desktop: os componentes da sessão e os módulos da barra"
   features = [
@@ -1730,7 +1729,6 @@ start = ""
     "The Displays panel, with the arrangement, resolution, refresh rate, scale and rotation, and the VRR and tearing switches",
     "The Mouse and touchpad panel, with the speed, natural scrolling and left-handed mode",
     "The About panel, with the versions and hardware, and the button that copies them",
-    "The shortcut profile list, at the bottom of the Desktop panel, with Sway among them",
   ]
   shot_caption = "The Desktop panel: the session's components and the bar's modules"
   features = [
@@ -1760,7 +1758,6 @@ start = ""
     "El panel Pantallas, con la disposición, la resolución, la frecuencia de actualización, la escala y la rotación, y los interruptores de VRR y de tearing",
     "El panel Ratón y panel táctil, con la velocidad, el desplazamiento natural y el modo zurdo",
     "El panel Acerca de, con las versiones y el hardware, y el botón que copia esos datos",
-    "La lista de perfiles de atajos, al final del panel Escritorio, con Sway entre ellos",
   ]
   shot_caption = "El panel Escritorio: los componentes de la sesión y los módulos de la barra"
   features = [

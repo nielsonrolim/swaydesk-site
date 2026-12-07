@@ -8,6 +8,8 @@ O Swaydesk vem com seis perfis de atalhos: **Swaydesk** (o padrão, inspirado no
 
 **Escolher um perfil:** na **Ajuda** (`Super`+`F1`), a lista no alto, ao lado da busca, mostra o perfil em uso. Escolha outro e ele vale na hora, sem sair da sessão; a Ajuda passa a mostrar os atalhos novos. Escolher o dwm pede confirmação antes, porque o Mod dele é Alt. Pelo terminal, ponha `shortcuts = "i3"` (ou `swaydesk`, `sway`, `hyprland`, `niri`, `dwm`) no `~/.config/swaydesk/config.toml` e recarregue o Sway com `swaymsg reload` ou com a tecla de recarregar do perfil, ou entre de novo na sessão.
 
+{{< shot "shortcut-profile" "A lista de perfis de atalhos em Configurações → Desktop, com o Sway entre os seis" >}}
+
 As tabelas abaixo vêm dos mesmos arquivos e descrições que o app **Ajuda** (`Super`+`F1`) mostra.
 
 {{< profiles >}}
