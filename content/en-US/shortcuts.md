@@ -4,9 +4,9 @@ prompt: "grep '^## ' keys/*.conf"
 crumb: shortcuts
 description: Every keyboard shortcut of the Swaydesk session.
 ---
-Swaydesk comes with five shortcut profiles: **Swaydesk** (the default, inspired by KDE Plasma with Krohnkite), **i3**, **Hyprland**, **niri** and **dwm**. Each one brings the keys of that window manager to Swaydesk, and every profile has 9 workspaces. The shortcuts that don't use Super with a letter (the session menu, the terminal, screenshots, media keys) are the same in all of them. `Super` is the logo key.
+Swaydesk comes with six shortcut profiles: **Swaydesk** (the default, inspired by KDE Plasma with Krohnkite), **i3**, **Sway** (the keys of Sway's own default config), **Hyprland**, **niri** and **dwm**. Each one brings the keys of that window manager to Swaydesk, and every profile has 9 workspaces. The shortcuts that don't use Super with a letter (the session menu, the terminal, screenshots, media keys) are the same in all of them. `Super` is the logo key.
 
-**Choosing a profile:** in the **Help** (`Super`+`F1`), the drop-down at the top, next to the search field, shows the profile in use. Pick another and it applies at once, without logging out; the Help then shows the new shortcuts. Choosing dwm asks first, because its modifier is Alt. From a terminal, set `shortcuts = "i3"` (or `swaydesk`, `hyprland`, `niri`, `dwm`) in `~/.config/swaydesk/config.toml` and reload Sway with `swaymsg reload` or the profile's reload key, or log in again.
+**Choosing a profile:** in the **Help** (`Super`+`F1`), the drop-down at the top, next to the search field, shows the profile in use. Pick another and it applies at once, without logging out; the Help then shows the new shortcuts. Choosing dwm asks first, because its modifier is Alt. From a terminal, set `shortcuts = "i3"` (or `swaydesk`, `sway`, `hyprland`, `niri`, `dwm`) in `~/.config/swaydesk/config.toml` and reload Sway with `swaymsg reload` or the profile's reload key, or log in again.
 
 The tables below come from the same files and descriptions the **Help** app (`Super`+`F1`) shows.
 
@@ -16,7 +16,7 @@ The tables below come from the same files and descriptions the **Help** app (`Su
 
 ## Customize shortcuts
 
-Your shortcuts live in `~/.config/sway/config.d/50-local.conf`. The file is created at your first login, with only comments and examples, and it's yours: neither updates nor a reinstall overwrite it. Sway reads it after Swaydesk's shortcuts and the shortcut profile you chose, so whatever it holds wins.
+Your shortcuts live in `~/.config/sway/config.d/99-local.conf` (called `50-local.conf` up to 0.2.0.2; the first login after the upgrade renames it). The file is created at your first login, with only comments and examples, and it's yours: neither updates nor a reinstall overwrite it. Sway reads it after Swaydesk's shortcuts and the shortcut profile you chose, so whatever it holds wins.
 
 **Change what a shortcut does:** repeat the key with `--no-warn`. Without it, Sway warns that the key already had a shortcut.
 

@@ -18,7 +18,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-PROFILES = ["swaydesk", "i3", "hyprland", "niri", "dwm"]
+PROFILES = ["swaydesk", "i3", "sway", "hyprland", "niri", "dwm"]
 # O que o config principal define antes de incluir os atalhos (home/.config/sway/config)
 PRELUDE = "set $mod  Mod4\nset $term kitty\nset $bin  ~/.local/bin\nset $lock $bin/sway-lock\n"
 

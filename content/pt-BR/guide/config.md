@@ -10,11 +10,11 @@ A configuração do Sway e da barra vem do pacote e é atualizada com ele. O que
 | Arquivo | O que guarda |
 | --- | --- |
 | `~/.config/swaydesk/config.toml` | Idioma, tema, ícones, cor de destaque, cidade do tempo, feriados, gerenciador de arquivos, perfil de atalhos e os componentes desligados |
-| `~/.config/sway/config.d/50-local.conf` | Monitores, teclado, mouse, programas ao entrar e apps nos workspaces |
+| `~/.config/sway/config.d/99-local.conf` | Monitores, teclado, mouse, programas ao entrar e apps nos workspaces |
 | `~/.config/swaydesk/displays.json` | As telas de cada conjunto de monitores, gravadas pelo app **Telas** |
 | `~/.config/sway-dock/config.toml` | O modo e o tamanho da dock |
 
-A maior parte disso também se muda sem editar arquivo, nas [Configurações](/pt-br/components/settings/): cada painel grava só as chaves dele nesses mesmos arquivos e mantém os seus comentários. O teclado e o mouse que você escolhe lá vão para `~/.config/sway/config.d/80-input.conf`, que vale mais que o `50-local.conf`.
+A maior parte disso também se muda sem editar arquivo, nas [Configurações](/pt-br/components/settings/): cada painel grava só as chaves dele nesses mesmos arquivos e mantém os seus comentários. O teclado e o mouse que você escolhe lá vão para `~/.config/sway/config.d/80-input.conf`, e o `99-local.conf` vale mais que ele.
 
 Antes da 0.1.4, as pastas `swaydesk` se chamavam `sway-desktop`: `~/.config/sway-desktop`, e o mesmo em `~/.local/share` e `~/.local/state`. O primeiro login na 0.1.4 as move para `swaydesk` e deixa os nomes antigos como links para as pastas novas, então os caminhos antigos continuam valendo. Se um arquivo estiver na pasta velha e na nova, nada é movido, a pasta velha continua valendo, e o log da sessão avisa (`grep kept: ~/.local/state/sway/sway.log`); junte as duas pastas à mão para trocar.
 
@@ -31,7 +31,7 @@ swaydesk-theme cursor 32                 # o tamanho do cursor; sem número, os 
 
 As cores aceitas são as das pastas do Papirus; `swaydesk-theme colors` lista todas.
 
-O tamanho do cursor também está no app, na lista **Tamanho do cursor** abaixo dos ícones, que só mostra os tamanhos que o tema do cursor tem. A escolha vale na hora, sem **Aplicar**: os apps GTK 4 e Qt 6 mudam na mesma hora, e os mais antigos (GTK 3, Qt 5, Electron e os apps X11) quando você os abre de novo. Uma linha `seat` sua no `~/.config/sway/config.d/50-local.conf` vale mais e volta no próximo reload ou login.
+O tamanho do cursor também está no app, na lista **Tamanho do cursor** abaixo dos ícones, que só mostra os tamanhos que o tema do cursor tem. A escolha vale na hora, sem **Aplicar**: os apps GTK 4 e Qt 6 mudam na mesma hora, e os mais antigos (GTK 3, Qt 5, Electron e os apps X11) quando você os abre de novo. Uma linha `seat` sua no `~/.config/sway/config.d/99-local.conf` vale mais e volta no próximo reload ou login.
 
 Um exemplo do arquivo, com as chaves que você pode mudar à mão:
 
@@ -125,7 +125,7 @@ Para um app não abrir, ponha uma cópia do `.desktop` dele em `~/.config/autost
 
 ### Método de entrada (fcitx5) {#metodo-de-entrada}
 
-No Wayland, o Chromium, o Chrome, o Vivaldi, o Brave e os apps Electron (VS Code, Slack, Discord) ignoram o `~/.XCompose` e compõem os acentos com uma tabela própria, a do en_US, em que `'` + `c` dá `ć`. O método de entrada fcitx5 faz o `ç` sair neles. Com `input_method = true` no `[enabled]` e o pacote `fcitx5` instalado, o login sobe o fcitx5 com os atalhos, o ícone na bandeja e os avisos dele desligados, no teclado da sessão (o primeiro layout). Ele acompanha o teclado quando você o muda no `50-local.conf`, até você mesmo trocar os métodos do fcitx5 (no `fcitx5-configtool`, por exemplo). Quem troca o layout continua sendo o Sway, com `Super`+`Espaço`, e os apps GTK continuam compondo sozinhos.
+No Wayland, o Chromium, o Chrome, o Vivaldi, o Brave e os apps Electron (VS Code, Slack, Discord) ignoram o `~/.XCompose` e compõem os acentos com uma tabela própria, a do en_US, em que `'` + `c` dá `ć`. O método de entrada fcitx5 faz o `ç` sair neles. Com `input_method = true` no `[enabled]` e o pacote `fcitx5` instalado, o login sobe o fcitx5 com os atalhos, o ícone na bandeja e os avisos dele desligados, no teclado da sessão (o primeiro layout). Ele acompanha o teclado quando você o muda no `99-local.conf`, até você mesmo trocar os métodos do fcitx5 (no `fcitx5-configtool`, por exemplo). Quem troca o layout continua sendo o Sway, com `Super`+`Espaço`, e os apps GTK continuam compondo sozinhos.
 
 A chave vem desligada num sistema que instalou os pacotes, e ligada nas imagens de instalação do Debian 13 e do Arch, pelo `/etc/swaydesk/config.toml`, que só traz os padrões do sistema para o `[enabled]`. Uma linha no seu `config.toml` vence.
 
@@ -134,13 +134,13 @@ Os navegadores precisam também de duas opções, `--enable-wayland-ime --waylan
 - **No Arch**, o login cria os arquivos de opções que os lançadores leem, em `~/.config`: `chromium-flags.conf`, `chrome-flags.conf`, `vivaldi-stable.conf`, `brave-flags.conf`, `electron-flags.conf` e `code-flags.conf`, só para o que estiver instalado e só quando o arquivo não existe. Num arquivo seu, acrescente as duas opções. Um navegador instalado no meio da sessão só ganha o arquivo no próximo login: saia e entre de novo (ou crie o arquivo) antes de abri-lo.
 - **No Debian**, o Chromium não lê esses arquivos e chega ao fcitx5 pelo `GTK_IM_MODULE=fcitx` que o im-config, que vem com o fcitx5, exporta. O Chrome e o Vivaldi dos `.deb` dos fabricantes, e os apps Electron, precisam das opções no atalho: copie o `.desktop` para `~/.local/share/applications` e acrescente-as à linha `Exec`.
 
-Nada sobe se outro método de entrada estiver configurado (`GTK_IM_MODULE`, `QT_IM_MODULE` ou `XMODIFIERS` apontando para outro, como o ibus que o im-config do Linux Mint exporta) ou se o `ibus-daemon` já estiver rodando. Se você sobe o ibus no `50-local.conf`, desligue o `input_method`. No Linux Mint, para usar o fcitx5, escolha-o com `im-config -n fcitx5` (com os pacotes `fcitx5-frontend-gtk3` e `fcitx5-frontend-gtk4`) e ligue a chave.
+Nada sobe se outro método de entrada estiver configurado (`GTK_IM_MODULE`, `QT_IM_MODULE` ou `XMODIFIERS` apontando para outro, como o ibus que o im-config do Linux Mint exporta) ou se o `ibus-daemon` já estiver rodando. Se você sobe o ibus no `99-local.conf`, desligue o `input_method`. No Linux Mint, para usar o fcitx5, escolha-o com `im-config -n fcitx5` (com os pacotes `fcitx5-frontend-gtk3` e `fcitx5-frontend-gtk4`) e ligue a chave.
 
 Para desligar, ponha `input_method = false`: vale no próximo login, e os arquivos criados ficam. No Arch, o autostart do próprio pacote fcitx5 continua subindo o fcitx5, como em qualquer sessão: remova o pacote, ou ponha uma cópia do `/etc/xdg/autostart/org.fcitx.Fcitx5.desktop` em `~/.config/autostart` com `NotShowIn=sway;` (só no Swaydesk) ou `Hidden=true` (em todos os desktops da conta). No Debian, o im-config exporta `GTK_IM_MODULE=fcitx` em toda sessão Wayland enquanto o fcitx5 estiver instalado, em qualquer desktop; `im-config -n none` (ou remover o fcitx5) volta ao padrão.
 
 ## Os ajustes da máquina
 
-O Sway lê, por último, os arquivos de `~/.config/sway/config.d/`, então o que estiver ali vale mais que a configuração do pacote. O primeiro login cria o `50-local.conf` com exemplos comentados e o layout de teclado do sistema. Edite e aplique com `Super`+`R` (ou `swaymsg reload`).
+O Sway lê, por último, os arquivos de `~/.config/sway/config.d/`, então o que estiver ali vale mais que a configuração do pacote. O primeiro login cria o `99-local.conf`, o último arquivo que o Sway lê, com exemplos comentados. Edite e aplique com `Super`+`R` (ou `swaymsg reload`). Até a 0.2.0.2 o arquivo se chamava `50-local.conf`: o primeiro login depois da atualização o renomeia, com o conteúdo.
 
 Um exemplo preenchido:
 
@@ -180,7 +180,7 @@ Algumas dicas:
 
 ### Teclado e acentos
 
-- **O teclado do sistema.** O bloco do teclado que o primeiro login grava no fim do `50-local.conf` segue o teclado do sistema a cada login, enquanto ninguém o mexer. Uma troca com `localectl set-x11-keymap` ou `sudo dpkg-reconfigure keyboard-configuration` chega às contas que já existem no login seguinte, e a tela de login e as contas novas também seguem. Um bloco editado à mão fica como está, e um bloco seu mais abaixo no arquivo vale mais que o nosso.
+- **O teclado do sistema.** Ele fica num arquivo só dele, `~/.config/sway/config.d/10-system-keyboard.conf`, regravado a cada login. Uma troca com `localectl set-x11-keymap` ou `sudo dpkg-reconfigure keyboard-configuration` chega às contas que já existem no login seguinte, e a tela de login e as contas novas também seguem. O painel Teclado da Central (`80-input.conf`) e um bloco de teclado seu no `99-local.conf` valem mais que ele. Até a 0.2.0.2 esse bloco ficava no arquivo do usuário: a atualização tira o que não foi mexido, e um bloco editado à mão fica.
 - **Debian e Ubuntu.** Neles, o `localectl` muda só o `/etc/vconsole.conf`, que o boot reescreve a partir do `/etc/default/keyboard`: a troca que fica depois de um reboot é a do `sudo dpkg-reconfigure keyboard-configuration`. No Arch, o `localectl` fica.
 - **`ç` no US internacional.** Com a sessão no US internacional (`intl` ou `altgr-intl`), `'` + `c` dá `ç` (e `'` + `C` dá `Ç`) nos apps GTK e Qt, nos terminais e na tela de login. Para isso, o login cria este `~/.XCompose`, se não houver nada nesse caminho:
 
@@ -210,7 +210,7 @@ Uma linha `search` com um prefixo novo acrescenta uma busca, e uma com um prefix
 
 O jeito mais fácil de acertar as telas é o app **Telas**, na grade de apps. Arraste as telas no mapa, escolha a resolução, a taxa, a escala e a rotação de cada uma e clique em **Aplicar**. Sem um clique em **Manter** em 15 segundos, tudo volta ao que era.
 
-Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escritório…) guarda o seu layout em `~/.config/swaydesk/displays.json`, aplicado sozinho quando você pluga ou despluga uma tela. Com a tampa fechada e um monitor ligado, a tela do notebook desliga. O último layout mantido também vai para `~/.config/sway/config.d/90-displays.conf`, lido depois do `50-local.conf`: ele vale mais que uma linha `output` de lá. Não edite esse arquivo à mão, porque o próximo **Manter** o regrava.
+Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escritório…) guarda o seu layout em `~/.config/swaydesk/displays.json`, aplicado sozinho quando você pluga ou despluga uma tela. Com a tampa fechada e um monitor ligado, a tela do notebook desliga. O último layout mantido também vai para `~/.config/sway/config.d/90-displays.conf`, lido antes do `99-local.conf`, então uma linha `output` de lá vale mais: o serviço de perfis aplica de novo as linhas de layout do `99-local.conf` depois de cada verificação (início, recarga, um novo conjunto de telas). Não edite esse arquivo à mão, porque o próximo **Manter** o regrava.
 
 ## A dock
 

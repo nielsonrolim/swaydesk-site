@@ -170,6 +170,7 @@ group = "bar"
 icon = "speaker"
 shot = "audio"
 crop = true
+more_shots = ["audio-mic-off"]
 bin = "swaydesk-audio-popup"
 src = "rust/audio-popup"
 tech = "rust"
@@ -182,6 +183,8 @@ start = ""
 waybar = "swaydesk-audio"
   [components.pt-br]
   name = "Áudio"
+  more_alts = ["O aviso na seção Entrada: o microfone está desligado pelo perfil da placa, com o botão Ligar"]
+  shot_caption = "O popup, com a saída e a entrada e os dispositivos de cada uma"
   text = "Volume e mudo da saída e do microfone, e a escolha de cada dispositivo."
   features = [
     "*Saída* e *Entrada* têm cada uma um controle deslizante com a porcentagem e um botão *Mudo*.",
@@ -193,11 +196,14 @@ waybar = "swaydesk-audio"
     "*Clique direito* liga e desliga o mudo da saída.",
     "*Clique do meio* ou *Mais opções* abre o pavucontrol.",
     "A dica do ícone mostra o volume e o dispositivo atual.",
+    "Quando a placa está num perfil só de saída e tem um perfil igual com entrada, um aviso diz que o microfone está desligado pelo perfil da placa, e *Ligar* troca para esse perfil. Nada troca sozinho.",
   ]
   keys = "Clique no volume (clique do meio: pavucontrol)"
   guide = "guide/desktop/#a-barra"
   [components.en-us]
   name = "Audio"
+  more_alts = ["The notice in the Input section: the microphone is turned off by the card profile, with the Turn on button"]
+  shot_caption = "The popup, with the output and the input and each one's devices"
   text = "Volume and mute for the output and the microphone, and which device each one uses."
   features = [
     "*Output* and *Input* each have a slider with the percentage and a *Mute* button.",
@@ -209,11 +215,14 @@ waybar = "swaydesk-audio"
     "*Right click* mutes or unmutes the output.",
     "*Middle click* or *More options* opens pavucontrol.",
     "The icon's tooltip shows the volume and the current device.",
+    "When the card is on an output-only profile that has a twin with an input, a notice says the microphone is turned off by the card profile, and *Turn on* switches to that profile. Nothing switches by itself.",
   ]
   keys = "Click the volume (middle click: pavucontrol)"
   guide = "guide/desktop/#the-bar"
   [components.es]
   name = "Audio"
+  more_alts = ["El aviso en la sección Entrada: el micrófono está desactivado por el perfil de la tarjeta, con el botón Activar"]
+  shot_caption = "El popup, con la salida y la entrada y los dispositivos de cada una"
   text = "Volumen y silencio de la salida y del micrófono, y qué dispositivo usa cada uno."
   features = [
     "*Salida* y *Entrada* tienen cada una un control deslizante con el porcentaje y un botón *Silenciar*.",
@@ -225,6 +234,7 @@ waybar = "swaydesk-audio"
     "*Clic derecho* silencia o reactiva la salida.",
     "*Clic central* o *Más opciones* abre pavucontrol.",
     "La información del icono muestra el volumen y el dispositivo actual.",
+    "Cuando la tarjeta está en un perfil solo de salida que tiene uno igual con entrada, un aviso dice que el micrófono está desactivado por el perfil de la tarjeta, y *Activar* cambia a ese perfil. Nada cambia solo.",
   ]
   keys = "Haz clic en el volumen (clic central: pavucontrol)"
   guide = "guide/desktop/#la-barra"
@@ -1031,17 +1041,17 @@ off = ""
 page = false
   [components.pt-br]
   name = "Lançador"
-  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`)."
+  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`), e a tela atrás fica escurecida, como na grade. Digitar *Bloquear*, *Sair*, *Suspender*, *Reiniciar* ou *Desligar* acha as ações de sessão; sair, reiniciar e desligar pedem confirmação."
   keys = "`Alt`+`Espaço`"
   guide = "guide/desktop/#o-lançador"
   [components.en-us]
   name = "Launcher"
-  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`)."
+  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`), and the screen behind is dimmed, as behind the app grid. Typing *Lock*, *Log out*, *Suspend*, *Restart* or *Shut down* finds the session actions; log out, restart and shut down ask first."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#the-launcher"
   [components.es]
   name = "Lanzador"
-  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`)."
+  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`), y la pantalla de atrás se oscurece, como detrás de la cuadrícula. Escribir *Bloquear*, *Cerrar sesión*, *Suspender*, *Reiniciar* o *Apagar* encuentra las acciones de sesión; cerrar sesión, reiniciar y apagar piden confirmación."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#el-lanzador"
 
@@ -1696,7 +1706,7 @@ start = ""
     "*Aparência* e *Telas* são as páginas dos apps [Tema do Desktop](/pt-br/components/theme/) e [Telas](/pt-br/components/displays/), que continuam apps próprios, cada um com o seu pacote; cada painel aparece só com o app dele instalado.",
     "*Teclado*: os layouts e a ordem deles, a *Tecla de troca*, o atraso e a velocidade da repetição e o *Num Lock ligado* no login; *Usar o teclado do sistema* volta ao teclado da instalação. A tela de login sempre usa o do sistema.",
     "*Mouse e touchpad*: a velocidade, a *Rolagem natural* e o modo *Canhoto*; com um touchpad, também *Tocar para clicar* e *Desligar ao digitar*. Mostra os valores que o Sway aplica agora.",
-    "Teclado e mouse valem na hora e vão para `~/.config/sway/config.d/80-input.conf`, que vem depois do `50-local.conf` e vale mais que ele.",
+    "Teclado e mouse valem na hora e vão para `~/.config/sway/config.d/80-input.conf`, que vem antes do `99-local.conf`, que vale mais que ele.",
     "*Energia e bloqueio*: depois de quanto tempo bloquear a tela, apagá-la e suspender (na bateria), de *Nunca* a 60 minutos, valendo na hora; com o `power-profiles-daemon`, também o *Perfil de energia*.",
     "*Desktop* liga e desliga os componentes da sessão e os módulos da barra, escolhe o *Perfil de atalhos* e diz se cada mudança vale na hora ou no próximo login; mostra o que vem do `/etc/swaydesk/config.toml` e o que não está instalado.",
     "*Apps padrão*: o navegador, o e-mail, o editor de texto, as imagens, o PDF, o vídeo e a música no seu `~/.config/mimeapps.list`, e o gerenciador de arquivos e o terminal no `config.toml`; o padrão do sistema aparece e nunca é sobrescrito.",
@@ -1704,6 +1714,7 @@ start = ""
     "*Sobre*: a distribuição, o kernel, o Sway, o processador, a memória, a placa de vídeo e o disco, com *Copiar informações* para relatar um problema (em inglês, sem o nome do aparelho).",
     "*Rede*, *Bluetooth* e *Som* aparecem quando o `nm-connection-editor` (do pacote `network-manager-gnome` no Debian e no Ubuntu), o Blueman ou o pavucontrol estão instalados, e os abrem.",
     "`swaydesk-settings --panel keyboard` abre num painel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); com a janela aberta, troca o painel dela. `--about` imprime o texto do *Copiar informações* no terminal.",
+    "No *Desktop*, as chaves da Dock, da grade de apps, da troca de janelas e do aviso na tela (OSD) valem na hora, sem novo login; as outras esperam o próximo login.",
   ]
   keys = "Na grade de apps, como **Configurações**"
   guide = "guide/config/"
@@ -1724,7 +1735,7 @@ start = ""
     "*Appearance* and *Displays* are the pages of the [Desktop Theme](/en-us/components/theme/) and [Displays](/en-us/components/displays/) apps, which stay apps of their own, each with its own package; each panel shows up only with its app installed.",
     "*Keyboard*: the layouts and their order, the *Switch key*, the repeat delay and rate, and *Num Lock on* at login; *Use the system keyboard* goes back to the keyboard set at install. The login screen always uses the system one.",
     "*Mouse and touchpad*: the speed, *Natural scrolling* and *Left-handed*; with a touchpad, also *Tap to click* and *Disable while typing*. It shows the values Sway applies now.",
-    "Keyboard and mouse changes apply at once and go into `~/.config/sway/config.d/80-input.conf`, which comes after `50-local.conf` and wins over it.",
+    "Keyboard and mouse changes apply at once and go into `~/.config/sway/config.d/80-input.conf`, which comes before `99-local.conf`, which wins over it.",
     "*Power and lock*: how long before the screen locks, turns off and the computer suspends (on battery), from *Never* to 60 minutes, applied at once; with `power-profiles-daemon`, also the *Power profile*.",
     "*Desktop* turns the session's components and the bar's modules on and off, picks the *Shortcut profile* and says whether each change applies at once or at the next login; it shows what comes from `/etc/swaydesk/config.toml` and what isn't installed.",
     "*Default apps*: the browser, mail, text editor, images, PDF, video and music in your `~/.config/mimeapps.list`, and the file manager and terminal in `config.toml`; the system default is shown and never overwritten.",
@@ -1732,6 +1743,7 @@ start = ""
     "*About*: the distribution, kernel, Sway, processor, memory, graphics and disk, with *Copy info* for a bug report (in English, without the device name).",
     "*Network*, *Bluetooth* and *Sound* show up when `nm-connection-editor` (in the `network-manager-gnome` package on Debian and Ubuntu), Blueman or pavucontrol are installed, and open them.",
     "`swaydesk-settings --panel keyboard` opens on a panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); with the window open, it switches that window's panel. `--about` prints the *Copy info* text in the terminal.",
+    "In *Desktop*, the switches for the Dock, the app grid, the window switcher and the on-screen indicator (OSD) apply at once, without logging in again; the others wait for the next login.",
   ]
   keys = "In the app grid, as **Settings**"
   guide = "guide/config/"
@@ -1752,7 +1764,7 @@ start = ""
     "*Apariencia* y *Pantallas* son las páginas de las aplicaciones [Tema del escritorio](/es/components/theme/) y [Pantallas](/es/components/displays/), que siguen siendo aplicaciones propias, cada una con su paquete; cada panel aparece solo con su aplicación instalada.",
     "*Teclado*: las distribuciones y su orden, la *Tecla de cambio*, el retardo y la velocidad de repetición y *Bloq Num activado* al iniciar sesión; *Usar el teclado del sistema* vuelve al teclado de la instalación. La pantalla de inicio de sesión siempre usa el del sistema.",
     "*Ratón y panel táctil*: la velocidad, el *Desplazamiento natural* y el modo *Zurdo*; con un panel táctil, también *Tocar para hacer clic* y *Desactivar al escribir*. Muestra los valores que Sway aplica ahora.",
-    "Los cambios de teclado y ratón se aplican al instante y van a `~/.config/sway/config.d/80-input.conf`, que viene después de `50-local.conf` y tiene prioridad sobre él.",
+    "Los cambios de teclado y ratón se aplican al instante y van a `~/.config/sway/config.d/80-input.conf`, que viene antes de `99-local.conf`, que tiene prioridad sobre él.",
     "*Energía y bloqueo*: cuánto tiempo antes de bloquear la pantalla, apagarla y suspender (con batería), de *Nunca* a 60 minutos, aplicado al instante; con `power-profiles-daemon`, también el *Perfil de energía*.",
     "*Escritorio* activa y desactiva los componentes de la sesión y los módulos de la barra, elige el *Perfil de atajos* y dice si cada cambio se aplica al instante o en el próximo inicio de sesión; muestra lo que viene de `/etc/swaydesk/config.toml` y lo que no está instalado.",
     "*Aplicaciones predeterminadas*: el navegador, el correo, el editor de texto, las imágenes, el PDF, el vídeo y la música en tu `~/.config/mimeapps.list`, y el gestor de archivos y la terminal en `config.toml`; el predeterminado del sistema se muestra y nunca se sobrescribe.",
@@ -1760,6 +1772,7 @@ start = ""
     "*Acerca de*: la distribución, el kernel, Sway, el procesador, la memoria, la tarjeta gráfica y el disco, con *Copiar información* para informar de un problema (en inglés, sin el nombre del equipo).",
     "*Red*, *Bluetooth* y *Sonido* aparecen cuando `nm-connection-editor` (del paquete `network-manager-gnome` en Debian y Ubuntu), Blueman o pavucontrol están instalados, y los abren.",
     "`swaydesk-settings --panel keyboard` abre en un panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); con la ventana abierta, cambia su panel. `--about` imprime el texto de *Copiar información* en la terminal.",
+    "En *Escritorio*, los interruptores del Dock, de la cuadrícula de apps, del cambio de ventanas y del indicador en pantalla (OSD) valen al instante, sin volver a entrar; los demás esperan al próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones, como **Configuración**"
   guide = "guide/config/"
@@ -1771,6 +1784,7 @@ group = "apps"
 icon = "theme"
 shot = "theme"
 crop = true
+more_shots = ["theme-components", "theme-corners-square"]
 bin = "swaydesk-theme-app"
 src = "rust/theme-app"
 tech = "rust"
@@ -1782,6 +1796,8 @@ optional = []
 start = ""
   [components.pt-br]
   name = "Tema do Desktop"
+  more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
+  shot_caption = "O app Tema, com os temas, a prévia, o estilo, os ícones e a cor de destaque"
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
     "Os temas vêm agrupados por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), depois os outros; digitar filtra a lista.",
@@ -1796,6 +1812,8 @@ start = ""
     "A cor de destaque também vai para os interruptores, botões principais, caixas de seleção, controles deslizantes e linhas selecionadas dos apps do Swaydesk; um `~/.config/gtk-4.0/gtk.css` seu continua valendo mais.",
     "As janelas abertas do Swaydesk, este app incluído, trocam de *Claro* para *Escuro* (e de volta) na hora.",
     "O estilo em uso, *Claro* ou *Escuro*, aparece marcado na cor de destaque.",
+    "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
+    "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -1803,6 +1821,8 @@ start = ""
   note = "Também está nas [Configurações](/pt-br/components/settings/), como o painel **Aparência**: a mesma página, sem abrir outra janela."
   [components.en-us]
   name = "Desktop Theme"
+  more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
+  shot_caption = "The Theme app, with the themes, the preview, the style, the icons and the accent color"
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
     "Themes are grouped by family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), then the others; typing filters the list.",
@@ -1817,6 +1837,8 @@ start = ""
     "The accent color also reaches the switches, suggested buttons, checks, sliders and selected rows of the Swaydesk apps; a `~/.config/gtk-4.0/gtk.css` of your own still wins.",
     "Open Swaydesk windows, this app included, switch between *Light* and *Dark* right away.",
     "The style in use, *Light* or *Dark*, is shown selected in the accent color.",
+    "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
+    "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -1824,6 +1846,8 @@ start = ""
   note = "It's also in [Settings](/en-us/components/settings/), as the **Appearance** panel: the same page, without another window."
   [components.es]
   name = "Tema del escritorio"
+  more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
+  shot_caption = "La app Tema, con los temas, la vista previa, el estilo, los iconos y el color de acento"
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
     "Los temas vienen agrupados por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), luego los demás; escribir filtra la lista.",
@@ -1838,6 +1862,8 @@ start = ""
     "El color de acento también llega a los interruptores, botones principales, casillas, deslizadores y filas seleccionadas de las aplicaciones de Swaydesk; un `~/.config/gtk-4.0/gtk.css` tuyo sigue teniendo prioridad.",
     "Las ventanas abiertas de Swaydesk, esta aplicación incluida, cambian entre *Claro* y *Oscuro* al momento.",
     "El estilo en uso, *Claro* u *Oscuro*, aparece marcado en el color de acento.",
+    "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
+    "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
@@ -1924,6 +1950,8 @@ unit = true
     "Fechar a tampa com uma tela externa ligada desliga a tela do notebook; abri-la aplica o layout de novo.",
     "Ele não desliga todas as telas: *Pelo menos uma tela precisa ficar ligada.*",
     "Um layout que ficou sem resposta, porque o app foi fechado ou a sessão terminou, é desfeito no login, ao plugar ou desplugar uma tela e ao recarregar o Sway.",
+    "Cada tela tem uma chave *Adaptive sync (VRR)* e uma de *Tearing*, as duas desligadas por padrão e guardadas no layout. No Sway 1.12 ou mais novo, a de VRR some nas telas que não anunciam suporte.",
+    "O *Tearing* só deixa a tela aceitá-lo: a janela também precisa pedir, e só acontece em tela cheia.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/#monitores"
@@ -1945,6 +1973,8 @@ unit = true
     "Closing the lid with an external screen on turns the laptop screen off; opening it applies the layout again.",
     "It won't turn every screen off: *At least one screen must stay on.*",
     "A layout left unanswered, because the app was killed or the session ended, is undone at login, when a screen is plugged or unplugged and on a Sway reload.",
+    "Each screen has an *Adaptive sync (VRR)* switch and a *Tearing* switch, both off by default and saved in the layout. On Sway 1.12 or later, the VRR switch is hidden for a screen that doesn't announce support.",
+    "*Tearing* only lets the screen accept it: the window has to ask too, and it only happens in full screen.",
   ]
   keys = "In the app grid"
   guide = "guide/config/#displays"
@@ -1966,6 +1996,8 @@ unit = true
     "Cerrar la tapa con una pantalla externa encendida apaga la pantalla de la laptop; abrirla vuelve a aplicar la disposición.",
     "No apaga todas las pantallas: *Al menos una pantalla debe permanecer encendida.*",
     "Una disposición que quedó sin respuesta, porque la aplicación se cerró o la sesión terminó, se deshace al iniciar sesión, al conectar o desconectar una pantalla y al recargar Sway.",
+    "Cada pantalla tiene un interruptor de *Adaptive sync (VRR)* y uno de *Tearing*, los dos apagados por defecto y guardados en el diseño. En Sway 1.12 o posterior, el de VRR se oculta en las pantallas que no anuncian soporte.",
+    "El *Tearing* solo deja que la pantalla lo acepte: la ventana también tiene que pedirlo, y solo ocurre a pantalla completa.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/#pantallas"
@@ -1990,7 +2022,7 @@ optional = []
 start = "bindsym $mod+F1 exec swaydesk-help"
   [components.pt-br]
   name = "Ajuda"
-  text = "Os atalhos do perfil em uso, com busca, lidos da própria configuração do Sway, e um cartão para cada parte do desktop, com o atalho e um botão que a abre. Nela você também troca o perfil de atalhos e abre o seu `50-local.conf` para editar."
+  text = "Os atalhos do perfil em uso, com busca, lidos da própria configuração do Sway, e um cartão para cada parte do desktop, com o atalho e um botão que a abre. Nela você também troca o perfil de atalhos e abre o seu `99-local.conf` para editar."
   more_alts = ["A aba Usando o Swaydesk, com um componente desligado e como ligá-lo"]
   shot_caption = "A aba Atalhos, por seção"
   features = [
@@ -2009,7 +2041,7 @@ start = "bindsym $mod+F1 exec swaydesk-help"
   start_note = "Ele também abre pelo seu lançador. Ele lista os atalhos da sua própria config: um comentário `## descrição` acima de um dá o texto dele, `### Nome` os agrupa, e os outros mostram o comando. Os perfis de atalhos são da sessão do Swaydesk: na sua própria config, não use a troca de perfil dele."
   [components.en-us]
   name = "Help"
-  text = "The shortcuts of the profile in use, with search, read from the Sway configuration itself, and a card for each part of the desktop, with its shortcut and a button that opens it. It's also where you switch the shortcut profile and open your `50-local.conf` to edit it."
+  text = "The shortcuts of the profile in use, with search, read from the Sway configuration itself, and a card for each part of the desktop, with its shortcut and a button that opens it. It's also where you switch the shortcut profile and open your `99-local.conf` to edit it."
   more_alts = ["The Using Swaydesk tab, with a component turned off and how to turn it on"]
   shot_caption = "The Shortcuts tab, by section"
   features = [
@@ -2028,7 +2060,7 @@ start = "bindsym $mod+F1 exec swaydesk-help"
   start_note = "It also opens from your launcher. It lists the bindings of your own config: a `## description` comment above one gives its text, `### Name` groups them, and the rest show their command. The shortcut profiles belong to the Swaydesk session: on your own config, don't use its profile switch."
   [components.es]
   name = "Ayuda"
-  text = "Los atajos del perfil en uso, con búsqueda, leídos de la propia configuración de Sway, y una tarjeta para cada parte del escritorio, con su atajo y un botón que la abre. También es donde cambias el perfil de atajos y abres tu `50-local.conf` para editarlo."
+  text = "Los atajos del perfil en uso, con búsqueda, leídos de la propia configuración de Sway, y una tarjeta para cada parte del escritorio, con su atajo y un botón que la abre. También es donde cambias el perfil de atajos y abres tu `99-local.conf` para editarlo."
   more_alts = ["La pestaña Cómo usar Swaydesk, con un componente apagado y cómo encenderlo"]
   shot_caption = "La pestaña Atajos, por sección"
   features = [
@@ -2058,17 +2090,17 @@ off = ""
 page = false
   [components.pt-br]
   name = "Perfis de atalhos"
-  text = "Os atalhos do Swaydesk, do i3, do Hyprland, do niri ou do dwm (que usa o `Alt` como modificador), todos com 9 workspaces. A troca vale na hora, sem sair da sessão, e o seu `50-local.conf` vale por cima de qualquer perfil."
+  text = "Os atalhos do Swaydesk, do i3, do Sway, do Hyprland, do niri ou do dwm (que usa o `Alt` como modificador), todos com 9 workspaces. A troca vale na hora, sem sair da sessão, e o seu `99-local.conf` vale por cima de qualquer perfil."
   keys = "Na Ajuda; ou `shortcuts` no `config.toml`"
   guide = "shortcuts/"
   [components.en-us]
   name = "Shortcut profiles"
-  text = "The shortcuts of Swaydesk, i3, Hyprland, niri or dwm (which uses `Alt` as the modifier), all with 9 workspaces. A switch applies at once, without logging out, and your `50-local.conf` wins over any profile."
+  text = "The shortcuts of Swaydesk, i3, Sway, Hyprland, niri or dwm (which uses `Alt` as the modifier), all with 9 workspaces. A switch applies at once, without logging out, and your `99-local.conf` wins over any profile."
   keys = "In the Help; or `shortcuts` in `config.toml`"
   guide = "shortcuts/"
   [components.es]
   name = "Perfiles de atajos"
-  text = "Los atajos de Swaydesk, i3, Hyprland, niri o dwm (que usa `Alt` como modificador), todos con 9 espacios de trabajo. El cambio se aplica al instante, sin cerrar sesión, y tu `50-local.conf` tiene prioridad sobre cualquier perfil."
+  text = "Los atajos de Swaydesk, i3, Sway, Hyprland, niri o dwm (que usa `Alt` como modificador), todos con 9 espacios de trabajo. El cambio se aplica al instante, sin cerrar sesión, y tu `99-local.conf` tiene prioridad sobre cualquier perfil."
   keys = "En la Ayuda; o `shortcuts` en `config.toml`"
   guide = "shortcuts/"
 

@@ -44,14 +44,14 @@ To go back to the login screen you had, disable greetd and enable the other one 
 - **The dock at the bottom:** your pinned apps, the open ones, and the app grid button. It slides away when a window needs its space and comes back when you push the pointer against the middle of the bottom edge.
 - **The app grid:** press and release `Super` (the logo key) to show or hide every installed app, with search.
 
-The shortcuts follow the Swaydesk scheme, inspired by KDE Plasma with Krohnkite, and you can switch them to the i3, Hyprland, niri or dwm keys. The full list, profile by profile, is on the [shortcuts](/en-us/shortcuts/) page, and there's a tour of each piece in [The desktop](/en-us/guide/desktop/).
+The shortcuts follow the Swaydesk scheme, inspired by KDE Plasma with Krohnkite, and you can switch them to the i3, Sway, Hyprland, niri or dwm keys. The full list, profile by profile, is on the [shortcuts](/en-us/shortcuts/) page, and there's a tour of each piece in [The desktop](/en-us/guide/desktop/).
 
 ## What the first login sets up
 
 The first time you log in, the session copies into your home folder whatever files you don't have yet. It never overwrites anything, and what it copies is yours to edit:
 
 - `~/.config/swaydesk/config.toml`, the desktop settings: language, theme, icons and accent color. If the default theme isn't installed, it starts with `Adwaita-dark`;
-- `~/.config/sway/config.d/50-local.conf`, the settings for this machine, with commented examples and the system keyboard layout;
+- `~/.config/sway/config.d/99-local.conf`, the settings for this machine, with commented examples (the system keyboard has its own file, `10-system-keyboard.conf`);
 - the first set of apps pinned to the dock: the file manager and the terminal.
 
 It also applies the theme and the accent color to GTK apps, the bar, the dock and the popups. See [Configuration](/en-us/guide/config/) for the details.
@@ -62,7 +62,7 @@ It also applies the theme and the accent color to GTK apps, the bar, the dock an
 
 - **Theme and accent color:** open the **Desktop Theme** app from the app grid. Pick a theme family, light or dark, and a color; **Apply** changes everything at once, and the window stays open so you can try another combination.
 - **Displays:** open the **Displays** app from the app grid to set the position, resolution and scale of your screens. Each set of monitors keeps your choice, which comes back by itself when you plug in the same screens.
-- **Keyboard:** Swaydesk starts with the system layout. To use two layouts, say US and US International, edit `50-local.conf` (see [Configuration](/en-us/guide/config/)). `Super`+`Space` switches between them, and the keyboard icon on the bar shows the current one.
+- **Keyboard:** Swaydesk starts with the system layout. To use two layouts, say US and US International, edit `99-local.conf` (see [Configuration](/en-us/guide/config/)). `Super`+`Space` switches between them, and the keyboard icon on the bar shows the current one.
 - **Wi-Fi:** click the network icon on the bar, pick the network and type the password.
 - **Bluetooth:** click the Bluetooth icon, turn it on and search to pair a new device.
 - **Sound:** click the volume icon to choose the output and the microphone.

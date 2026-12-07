@@ -6,7 +6,7 @@ description: Las piezas de Swaydesk, una por una.
 ---
 Swaydesk está hecho de componentes propios, casi todos escritos en Rust con GTK 4. Cada uno tiene su atajo y una parte en la [guía](/es/guide/).
 
-Los atajos de esta página son los del perfil **Swaydesk**, el predeterminado. Los otros perfiles (i3, Hyprland, niri y dwm) cambian muchos de ellos: míralos todos en [Atajos](/es/shortcuts/).
+Los atajos de esta página son los del perfil **Swaydesk**, el predeterminado. Los otros perfiles (i3, Sway, Hyprland, niri y dwm) cambian muchos de ellos: míralos todos en [Atajos](/es/shortcuts/).
 
 Casi todos los componentes se pueden desactivar. La última línea de cada uno muestra la clave, que va en `~/.config/swaydesk/config.toml`; mira [Desactivar componentes](/es/guide/config/#desactivar-componentes).
 
@@ -24,7 +24,7 @@ Casi todos los componentes se pueden desactivar. La última línea de cada uno m
 | pavucontrol | Ajustes de audio detallados, más allá de la ventana emergente de la barra (clic central en el volumen) |
 | gammastep | La luz nocturna |
 | mate-polkit | La ventana de la contraseña de administrador (en Debian y Ubuntu, lxpolkit también funciona) |
-| gnome-text-editor | El botón **Abrir** de la Ayuda, que edita `50-local.conf`; sin él, la Ayuda abre un editor en la terminal. Recomendado en Debian y Ubuntu; opcional en Arch |
+| gnome-text-editor | El botón **Abrir** de la Ayuda, que edita `99-local.conf`; sin él, la Ayuda abre un editor en la terminal. Recomendado en Debian y Ubuntu; opcional en Arch |
 | grim, slurp y wf-recorder | Capturas y grabación de pantalla |
 | gtklock | El último recurso del bloqueo, si el de Swaydesk no puede abrirse |
 

@@ -44,14 +44,14 @@ Para voltar à tela de login de antes, desligue o greetd e ligue a outra (`sudo 
 - **A dock embaixo:** os apps fixados, os abertos e o botão da grade de apps. Ela some quando uma janela ocupa o espaço dela e volta quando você encosta o ponteiro no meio da borda de baixo.
 - **A grade de apps:** aperte e solte `Super` (a tecla do logotipo) para mostrar ou esconder todos os apps instalados, com busca.
 
-Os atalhos seguem o esquema Swaydesk, inspirado no KDE Plasma com o Krohnkite, e dá para trocá-los pelos do i3, do Hyprland, do niri ou do dwm. A lista completa, perfil por perfil, está em [atalhos](/pt-br/shortcuts/), e o passeio por cada peça, em [O desktop](/pt-br/guide/desktop/).
+Os atalhos seguem o esquema Swaydesk, inspirado no KDE Plasma com o Krohnkite, e dá para trocá-los pelos do i3, do Sway, do Hyprland, do niri ou do dwm. A lista completa, perfil por perfil, está em [atalhos](/pt-br/shortcuts/), e o passeio por cada peça, em [O desktop](/pt-br/guide/desktop/).
 
 ## O que o primeiro login prepara
 
 No primeiro login, a sessão copia para a sua pasta pessoal os arquivos que ainda não existem. Nada que você já tenha é sobrescrito, e o que ela copia passa a ser seu:
 
 - `~/.config/swaydesk/config.toml`, a configuração do desktop: idioma, tema, ícones e cor de destaque. Se o tema padrão não estiver instalado, ela já começa com o `Adwaita-dark`;
-- `~/.config/sway/config.d/50-local.conf`, o arquivo com os ajustes desta máquina, com exemplos comentados e o layout de teclado do sistema;
+- `~/.config/sway/config.d/99-local.conf`, o arquivo com os ajustes desta máquina, com exemplos comentados (o teclado do sistema tem um arquivo só dele, o `10-system-keyboard.conf`);
 - a lista inicial de apps fixados na dock: o gerenciador de arquivos e o terminal.
 
 Ela também aplica o tema e a cor de destaque aos apps GTK, à barra, à dock e aos popups. Os detalhes estão em [Configuração](/pt-br/guide/config/).
@@ -62,7 +62,7 @@ Ela também aplica o tema e a cor de destaque aos apps GTK, à barra, à dock e 
 
 - **Tema e cor de destaque:** abra o app **Tema do Desktop** pela grade de apps. Escolha a família do tema, claro ou escuro, e a cor; **Aplicar** muda tudo de uma vez, e a janela continua aberta para você testar outra combinação.
 - **Monitores:** abra o app **Telas** pela grade de apps para acertar a posição, a resolução e a escala das telas. Cada conjunto de monitores guarda a sua escolha, que volta sozinha quando você pluga as mesmas telas.
-- **Teclado:** o Swaydesk começa com o layout do sistema. Para usar dois layouts, como o `br` ABNT2 e o `us` internacional, edite o `50-local.conf` (veja [Configuração](/pt-br/guide/config/)). `Super`+`Espaço` troca o layout, e o ícone do teclado na barra mostra o atual.
+- **Teclado:** o Swaydesk começa com o layout do sistema. Para usar dois layouts, como o `br` ABNT2 e o `us` internacional, edite o `99-local.conf` (veja [Configuração](/pt-br/guide/config/)). `Super`+`Espaço` troca o layout, e o ícone do teclado na barra mostra o atual.
 - **Wi-Fi:** clique no ícone de rede na barra, escolha a rede e digite a senha.
 - **Bluetooth:** clique no ícone de Bluetooth, ligue-o e use a busca para parear um aparelho novo.
 - **Som:** clique no ícone de volume para escolher a saída e o microfone.

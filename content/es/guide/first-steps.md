@@ -44,14 +44,14 @@ Para volver a la pantalla de inicio de sesión que tenías, desactiva greetd y a
 - **La dock de abajo:** tus aplicaciones fijadas, las abiertas y el botón de la cuadrícula de aplicaciones. Se aparta cuando una ventana necesita su espacio y vuelve cuando empujas el puntero contra el centro del borde inferior.
 - **La cuadrícula de aplicaciones:** presiona y suelta `Super` (la tecla del logotipo) para mostrar u ocultar todas las aplicaciones instaladas, con búsqueda.
 
-Los atajos siguen el esquema Swaydesk, inspirado en KDE Plasma con Krohnkite, y puedes cambiarlos por las teclas de i3, Hyprland, niri o dwm. La lista completa, perfil por perfil, está en la página de [atajos](/es/shortcuts/), y hay un recorrido por cada pieza en [El escritorio](/es/guide/desktop/).
+Los atajos siguen el esquema Swaydesk, inspirado en KDE Plasma con Krohnkite, y puedes cambiarlos por las teclas de i3, Sway, Hyprland, niri o dwm. La lista completa, perfil por perfil, está en la página de [atajos](/es/shortcuts/), y hay un recorrido por cada pieza en [El escritorio](/es/guide/desktop/).
 
 ## Lo que prepara el primer inicio de sesión
 
 La primera vez que inicias sesión, la sesión copia a tu carpeta personal los archivos que todavía no tienes. Nunca sobrescribe nada, y lo que copia es tuyo para editar:
 
 - `~/.config/swaydesk/config.toml`, la configuración del escritorio: idioma, tema, iconos y color de acento. Si el tema predeterminado no está instalado, empieza con `Adwaita-dark`;
-- `~/.config/sway/config.d/50-local.conf`, la configuración de esta computadora, con ejemplos comentados y la distribución del teclado del sistema;
+- `~/.config/sway/config.d/99-local.conf`, la configuración de esta computadora, con ejemplos comentados (el teclado del sistema tiene su propio archivo, `10-system-keyboard.conf`);
 - el primer conjunto de aplicaciones fijadas en la dock: el administrador de archivos y la terminal.
 
 También aplica el tema y el color de acento a las aplicaciones GTK, la barra, la dock y las ventanas emergentes. Mira [Configuración](/es/guide/config/) para los detalles.
@@ -62,7 +62,7 @@ También aplica el tema y el color de acento a las aplicaciones GTK, la barra, l
 
 - **Tema y color de acento:** abre la aplicación **Tema del escritorio** desde la cuadrícula de aplicaciones. Elige una familia de temas, clara u oscura, y un color; **Aplicar** cambia todo de una vez, y la ventana sigue abierta para que pruebes otra combinación.
 - **Pantallas:** abre la aplicación **Pantallas** desde la cuadrícula de aplicaciones para ajustar la posición, la resolución y la escala de tus pantallas. Cada conjunto de monitores guarda tu elección, que vuelve sola cuando conectas las mismas pantallas.
-- **Teclado:** Swaydesk empieza con la distribución del sistema. Para usar dos distribuciones, por ejemplo US y US International, edita `50-local.conf` (mira [Configuración](/es/guide/config/)). `Super`+`Space` cambia entre ellas, y el icono del teclado de la barra muestra la actual.
+- **Teclado:** Swaydesk empieza con la distribución del sistema. Para usar dos distribuciones, por ejemplo US y US International, edita `99-local.conf` (mira [Configuración](/es/guide/config/)). `Super`+`Space` cambia entre ellas, y el icono del teclado de la barra muestra la actual.
 - **Wi-Fi:** haz clic en el icono de red de la barra, elige la red y escribe la contraseña.
 - **Bluetooth:** haz clic en el icono de Bluetooth, actívalo y busca para vincular un dispositivo nuevo.
 - **Sonido:** haz clic en el icono del volumen para elegir la salida y el micrófono.

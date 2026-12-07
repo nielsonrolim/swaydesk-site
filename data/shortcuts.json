@@ -1,8 +1,9 @@
 {
- "source": "cd9fbd6",
+ "source": "ae558266",
  "profiles": [
   "swaydesk",
   "i3",
+  "sway",
   "hyprland",
   "niri",
   "dwm"
@@ -454,6 +455,9 @@
       "chords": [
        [
         "Play/Pause"
+       ],
+       [
+        "Pause"
        ]
       ]
      },
@@ -474,6 +478,16 @@
       "chords": [
        [
         "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
        ]
       ]
      },
@@ -1482,6 +1496,9 @@
       "chords": [
        [
         "Play/Pause"
+       ],
+       [
+        "Pause"
        ]
       ]
      },
@@ -1502,6 +1519,16 @@
       "chords": [
        [
         "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
        ]
       ]
      },
@@ -1884,6 +1911,1082 @@
        [
         "Super",
         "H"
+       ]
+      ]
+     },
+     {
+      "text": "Open the next window below this one",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Wider gaps between windows",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "="
+       ]
+      ]
+     },
+     {
+      "text": "Narrower gaps between windows",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Gaps between windows on or off",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "0"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Workspaces",
+    "rows": [
+     {
+      "text": "Go to workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window to workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Go to the previous workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Go to the next workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window to the previous workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window to the next workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "→"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Monitors",
+    "rows": [
+     {
+      "text": "Focus the monitor on the left",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Focus the monitor on the right",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "]"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window to the monitor on the left",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Move the window to the monitor on the right",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "]"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "sway": [
+   {
+    "title": "Session and apps",
+    "rows": [
+     {
+      "text": "Session menu: lock, log out, restart or shut down",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Del"
+       ]
+      ]
+     },
+     {
+      "text": "Lock the screen",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "L"
+       ]
+      ]
+     },
+     {
+      "text": "Turn the screens back on",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "O"
+       ]
+      ]
+     },
+     {
+      "text": "Open the terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "T"
+       ],
+       [
+        "Super",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Open the file manager",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Open Yazi, the file manager in the terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Y"
+       ]
+      ]
+     },
+     {
+      "text": "Open the launcher",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Space"
+       ],
+       [
+        "Super",
+        "D"
+       ]
+      ]
+     },
+     {
+      "text": "Show or hide the app grid",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super"
+       ]
+      ]
+     },
+     {
+      "text": "Show this help",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F1"
+       ],
+       [
+        "Super",
+        "/"
+       ]
+      ]
+     },
+     {
+      "text": "Reload the Sway config",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Log out: the session menu",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Close the window",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Q"
+       ]
+      ]
+     },
+     {
+      "text": "Show the notifications",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Show the clipboard history",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Search the open windows",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "`"
+       ]
+      ]
+     },
+     {
+      "text": "Switch the keyboard layout",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Space"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Focus",
+    "rows": [
+     {
+      "text": "Switch to the next window, in the order of use",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Switch to the previous window, in the order of use",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window on the left",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "H"
+       ],
+       [
+        "Super",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window below",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "J"
+       ],
+       [
+        "Super",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window above",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "K"
+       ],
+       [
+        "Super",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window on the right",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "L"
+       ],
+       [
+        "Super",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the next window on the screen",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the previous window on the screen",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Switch the focus between floating and tiled windows",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Space"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the parent container",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "A"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Screenshots and recording",
+    "rows": [
+     {
+      "text": "Screenshot of a region",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot of the whole screen",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Shift",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot of the window",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot of a region, opened in Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot of the whole screen, opened in Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Shift",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot of the window, opened in Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Screenshot panel",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Screen recording panel; during a recording, stops it",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "R"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Media and brightness",
+    "rows": [
+     {
+      "text": "Volume up",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Volume up"
+       ]
+      ]
+     },
+     {
+      "text": "Volume down",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Volume down"
+       ]
+      ]
+     },
+     {
+      "text": "Mute",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Mute"
+       ]
+      ]
+     },
+     {
+      "text": "Mute microphone",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Mute microphone"
+       ]
+      ]
+     },
+     {
+      "text": "Play/Pause",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Play/Pause"
+       ],
+       [
+        "Pause"
+       ]
+      ]
+     },
+     {
+      "text": "Next track",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Next track"
+       ]
+      ]
+     },
+     {
+      "text": "Previous track",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
+       ]
+      ]
+     },
+     {
+      "text": "Brightness up",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Brightness up"
+       ]
+      ]
+     },
+     {
+      "text": "Brightness down",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Brightness down"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mouse and touchpad",
+    "rows": [
+     {
+      "text": "Go to the previous workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Scroll up"
+       ],
+       [
+        "Swipe",
+        "4 fingers",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Go to the next workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Scroll down"
+       ],
+       [
+        "Swipe",
+        "4 fingers",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window on the left",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Swipe",
+        "3 fingers",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window on the right",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Swipe",
+        "3 fingers",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window above",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Swipe",
+        "3 fingers",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Focus the window below",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Swipe",
+        "3 fingers",
+        "↓"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Move and resize",
+    "rows": [
+     {
+      "text": "Move the window left",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "H"
+       ],
+       [
+        "Super",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window down",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "J"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window up",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "K"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Move the window right",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "L"
+       ],
+       [
+        "Super",
+        "Shift",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Resize mode: H/J/K/L or the arrows, Enter or Esc to leave",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "R"
+       ]
+      ]
+     },
+     {
+      "text": "Narrower",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "H"
+       ],
+       [
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Taller",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "J"
+       ],
+       [
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Shorter",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "K"
+       ],
+       [
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Wider",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "L"
+       ],
+       [
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Leave the resize mode",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Enter"
+       ],
+       [
+        "Esc"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Windows",
+    "rows": [
+     {
+      "text": "Swap the window with the main one",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Float or tile the window",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Space"
+       ]
+      ]
+     },
+     {
+      "text": "Fullscreen",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F"
+       ]
+      ]
+     },
+     {
+      "text": "Hide the window in the scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Show the hidden windows of the scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Keep the window on every workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "G"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Layouts",
+    "rows": [
+     {
+      "text": "Stacked layout",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Tabbed layout",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "W"
+       ]
+      ]
+     },
+     {
+      "text": "Switch the split: side by side or one above the other",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Open the next window beside this one",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "B"
        ]
       ]
      },
@@ -2512,6 +3615,9 @@
       "chords": [
        [
         "Play/Pause"
+       ],
+       [
+        "Pause"
        ]
       ]
      },
@@ -2532,6 +3638,16 @@
       "chords": [
        [
         "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
        ]
       ]
      },
@@ -3496,6 +4612,9 @@
       "chords": [
        [
         "Play/Pause"
+       ],
+       [
+        "Pause"
        ]
       ]
      },
@@ -3516,6 +4635,16 @@
       "chords": [
        [
         "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
        ]
       ]
      },
@@ -4405,6 +5534,9 @@
       "chords": [
        [
         "Play/Pause"
+       ],
+       [
+        "Pause"
        ]
       ]
      },
@@ -4425,6 +5557,16 @@
       "chords": [
        [
         "Previous track"
+       ]
+      ]
+     },
+     {
+      "text": "Stop",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Stop"
        ]
       ]
      },
@@ -5428,6 +6570,9 @@
       "chords": [
        [
         "Tocar/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -5448,6 +6593,16 @@
       "chords": [
        [
         "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
        ]
       ]
      },
@@ -6456,6 +7611,9 @@
       "chords": [
        [
         "Tocar/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -6476,6 +7634,16 @@
       "chords": [
        [
         "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
        ]
       ]
      },
@@ -6858,6 +8026,1082 @@
        [
         "Super",
         "H"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir a próxima janela abaixo desta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Aumentar o espaço entre as janelas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "="
+       ]
+      ]
+     },
+     {
+      "text": "Diminuir o espaço entre as janelas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Ligar ou desligar o espaço entre as janelas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "0"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Workspaces",
+    "rows": [
+     {
+      "text": "Ir para o workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para o workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Ir para o workspace anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Ir para o próximo workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para o workspace anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para o próximo workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "→"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Monitores",
+    "rows": [
+     {
+      "text": "Focar o monitor à esquerda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Focar o monitor à direita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "]"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para o monitor à esquerda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para o monitor à direita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "]"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "sway": [
+   {
+    "title": "Sessão e apps",
+    "rows": [
+     {
+      "text": "Menu da sessão: bloquear, sair, reiniciar ou desligar",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Del"
+       ]
+      ]
+     },
+     {
+      "text": "Bloquear a tela",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "L"
+       ]
+      ]
+     },
+     {
+      "text": "Religar as telas",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "O"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir o terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "T"
+       ],
+       [
+        "Super",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir o gerenciador de arquivos",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir o Yazi, o gerenciador de arquivos no terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Y"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir o lançador",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Espaço"
+       ],
+       [
+        "Super",
+        "D"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar ou esconder a grade de apps",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar esta ajuda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F1"
+       ],
+       [
+        "Super",
+        "/"
+       ]
+      ]
+     },
+     {
+      "text": "Recarregar o config do Sway",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Sair: o menu da sessão",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Fechar a janela",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Q"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar as notificações",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar o histórico da área de transferência",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Buscar nas janelas abertas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "`"
+       ]
+      ]
+     },
+     {
+      "text": "Trocar o layout do teclado",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Espaço"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Foco",
+    "rows": [
+     {
+      "text": "Ir para a próxima janela, na ordem de uso",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Ir para a janela anterior, na ordem de uso",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela à esquerda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "H"
+       ],
+       [
+        "Super",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela abaixo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "J"
+       ],
+       [
+        "Super",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela acima",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "K"
+       ],
+       [
+        "Super",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela à direita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "L"
+       ],
+       [
+        "Super",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a próxima janela da tela",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela anterior da tela",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Alternar o foco entre as janelas flutuantes e as lado a lado",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Espaço"
+       ]
+      ]
+     },
+     {
+      "text": "Focar o contêiner pai",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "A"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Capturas e gravação",
+    "rows": [
+     {
+      "text": "Captura de uma região",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Captura da tela inteira",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Shift",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Captura da janela",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de uma região, aberta no Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Captura da tela inteira, aberta no Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Shift",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Captura da janela, aberta no Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Print Screen"
+       ]
+      ]
+     },
+     {
+      "text": "Painel de captura",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Painel de gravação; durante uma gravação, a encerra",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "R"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mídia e brilho",
+    "rows": [
+     {
+      "text": "Aumentar volume",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Aumentar volume"
+       ]
+      ]
+     },
+     {
+      "text": "Baixar volume",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Baixar volume"
+       ]
+      ]
+     },
+     {
+      "text": "Mudo",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Mudo"
+       ]
+      ]
+     },
+     {
+      "text": "Silenciar microfone",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Silenciar microfone"
+       ]
+      ]
+     },
+     {
+      "text": "Tocar/pausar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Tocar/pausar"
+       ],
+       [
+        "Pausar"
+       ]
+      ]
+     },
+     {
+      "text": "Próxima faixa",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Próxima faixa"
+       ]
+      ]
+     },
+     {
+      "text": "Faixa anterior",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
+       ]
+      ]
+     },
+     {
+      "text": "Aumentar brilho",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Aumentar brilho"
+       ]
+      ]
+     },
+     {
+      "text": "Diminuir brilho",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Diminuir brilho"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mouse e touchpad",
+    "rows": [
+     {
+      "text": "Ir para o workspace anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Rolar para cima"
+       ],
+       [
+        "Deslizar",
+        "4 dedos",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Ir para o próximo workspace",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Rolar para baixo"
+       ],
+       [
+        "Deslizar",
+        "4 dedos",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela à esquerda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela à direita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela acima",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Focar a janela abaixo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "↓"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mover e redimensionar",
+    "rows": [
+     {
+      "text": "Mover a janela para a esquerda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "H"
+       ],
+       [
+        "Super",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para baixo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "J"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para cima",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "K"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Mover a janela para a direita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "L"
+       ],
+       [
+        "Super",
+        "Shift",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Modo de redimensionar: H/J/K/L ou as setas, Enter ou Esc para sair",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "R"
+       ]
+      ]
+     },
+     {
+      "text": "Mais estreita",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "H"
+       ],
+       [
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Mais alta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "J"
+       ],
+       [
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Mais baixa",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "K"
+       ],
+       [
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Mais larga",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "L"
+       ],
+       [
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Sair do modo de redimensionar",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Enter"
+       ],
+       [
+        "Esc"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Janelas",
+    "rows": [
+     {
+      "text": "Trocar a janela com a principal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Janela flutuante ou lado a lado",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Espaço"
+       ]
+      ]
+     },
+     {
+      "text": "Tela inteira",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F"
+       ]
+      ]
+     },
+     {
+      "text": "Esconder a janela no scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar as janelas escondidas no scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Manter a janela em todos os workspaces",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "G"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Layouts",
+    "rows": [
+     {
+      "text": "Layout empilhado",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Layout em abas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "W"
+       ]
+      ]
+     },
+     {
+      "text": "Trocar a divisão: lado a lado ou uma sobre a outra",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir a próxima janela ao lado desta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "B"
        ]
       ]
      },
@@ -7486,6 +9730,9 @@
       "chords": [
        [
         "Tocar/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -7506,6 +9753,16 @@
       "chords": [
        [
         "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
        ]
       ]
      },
@@ -8470,6 +10727,9 @@
       "chords": [
        [
         "Tocar/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -8490,6 +10750,16 @@
       "chords": [
        [
         "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
        ]
       ]
      },
@@ -9379,6 +11649,9 @@
       "chords": [
        [
         "Tocar/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -9399,6 +11672,16 @@
       "chords": [
        [
         "Faixa anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Parar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Parar"
        ]
       ]
      },
@@ -10402,6 +12685,9 @@
       "chords": [
        [
         "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -10422,6 +12708,16 @@
       "chords": [
        [
         "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
        ]
       ]
      },
@@ -11430,6 +13726,9 @@
       "chords": [
        [
         "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -11450,6 +13749,16 @@
       "chords": [
        [
         "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
        ]
       ]
      },
@@ -11832,6 +14141,1082 @@
        [
         "Super",
         "H"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir la próxima ventana debajo de esta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Aumentar el espacio entre las ventanas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "="
+       ]
+      ]
+     },
+     {
+      "text": "Reducir el espacio entre las ventanas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Activar o desactivar el espacio entre las ventanas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "0"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Espacios de trabajo",
+    "rows": [
+     {
+      "text": "Ir al espacio de trabajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana al espacio de trabajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "1–9"
+       ]
+      ]
+     },
+     {
+      "text": "Ir al espacio de trabajo anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Ir al espacio de trabajo siguiente",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana al espacio de trabajo anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana al espacio de trabajo siguiente",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Shift",
+        "→"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Monitores",
+    "rows": [
+     {
+      "text": "Enfocar el monitor de la izquierda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar el monitor de la derecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "]"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana al monitor de la izquierda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "["
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana al monitor de la derecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "]"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "sway": [
+   {
+    "title": "Sesión y aplicaciones",
+    "rows": [
+     {
+      "text": "Menú de la sesión: bloquear, cerrar sesión, reiniciar o apagar",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Supr"
+       ]
+      ]
+     },
+     {
+      "text": "Bloquear la pantalla",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "L"
+       ]
+      ]
+     },
+     {
+      "text": "Volver a encender las pantallas",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "O"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir la terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "T"
+       ],
+       [
+        "Super",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir el gestor de archivos",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir Yazi, el gestor de archivos en la terminal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Alt",
+        "Y"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir el lanzador",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Espacio"
+       ],
+       [
+        "Super",
+        "D"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar u ocultar la cuadrícula de aplicaciones",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Super"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar esta ayuda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F1"
+       ],
+       [
+        "Super",
+        "/"
+       ]
+      ]
+     },
+     {
+      "text": "Recargar la configuración de Sway",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Cerrar sesión: el menú de la sesión",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Cerrar la ventana",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Q"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar las notificaciones",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "C"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar el historial del portapapeles",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "V"
+       ]
+      ]
+     },
+     {
+      "text": "Buscar en las ventanas abiertas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "`"
+       ]
+      ]
+     },
+     {
+      "text": "Cambiar la distribución del teclado",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Espacio"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Foco",
+    "rows": [
+     {
+      "text": "Cambiar a la ventana siguiente, en el orden de uso",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Cambiar a la ventana anterior, en el orden de uso",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Alt",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de la izquierda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "H"
+       ],
+       [
+        "Super",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de abajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "J"
+       ],
+       [
+        "Super",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de arriba",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "K"
+       ],
+       [
+        "Super",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de la derecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "L"
+       ],
+       [
+        "Super",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana siguiente de la pantalla",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana anterior de la pantalla",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Tab"
+       ]
+      ]
+     },
+     {
+      "text": "Alternar el foco entre las ventanas flotantes y en mosaico",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Espacio"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar el contenedor padre",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "A"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Capturas de pantalla y grabación",
+    "rows": [
+     {
+      "text": "Captura de pantalla de una región",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de pantalla completa",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Shift",
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de pantalla de la ventana",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de pantalla de una región, abierta en Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de pantalla completa, abierta en Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Ctrl",
+        "Shift",
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Captura de pantalla de la ventana, abierta en Gradia",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "Impr Pant"
+       ]
+      ]
+     },
+     {
+      "text": "Panel de captura de pantalla",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Panel de grabación de pantalla; durante una grabación, la detiene",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Ctrl",
+        "R"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Multimedia y brillo",
+    "rows": [
+     {
+      "text": "Subir el volumen",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Subir el volumen"
+       ]
+      ]
+     },
+     {
+      "text": "Bajar el volumen",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Bajar el volumen"
+       ]
+      ]
+     },
+     {
+      "text": "Silenciar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Silenciar"
+       ]
+      ]
+     },
+     {
+      "text": "Silenciar el micrófono",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Silenciar el micrófono"
+       ]
+      ]
+     },
+     {
+      "text": "Reproducir/pausar",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
+       ]
+      ]
+     },
+     {
+      "text": "Pista siguiente",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Pista siguiente"
+       ]
+      ]
+     },
+     {
+      "text": "Pista anterior",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
+       ]
+      ]
+     },
+     {
+      "text": "Subir el brillo",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Subir el brillo"
+       ]
+      ]
+     },
+     {
+      "text": "Bajar el brillo",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Bajar el brillo"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ratón y panel táctil",
+    "rows": [
+     {
+      "text": "Ir al espacio de trabajo anterior",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Desplazar hacia arriba"
+       ],
+       [
+        "Deslizar",
+        "4 dedos",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Ir al espacio de trabajo siguiente",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Desplazar hacia abajo"
+       ],
+       [
+        "Deslizar",
+        "4 dedos",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de la izquierda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de la derecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de arriba",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Enfocar la ventana de abajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Deslizar",
+        "3 dedos",
+        "↓"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mover y redimensionar",
+    "rows": [
+     {
+      "text": "Mover la ventana a la izquierda",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "H"
+       ],
+       [
+        "Super",
+        "Shift",
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana hacia abajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "J"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana hacia arriba",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "K"
+       ],
+       [
+        "Super",
+        "Shift",
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Mover la ventana a la derecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "L"
+       ],
+       [
+        "Super",
+        "Shift",
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Modo de redimensionar: H/J/K/L o las flechas, Enter o Esc para salir",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "R"
+       ]
+      ]
+     },
+     {
+      "text": "Más estrecha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "H"
+       ],
+       [
+        "←"
+       ]
+      ]
+     },
+     {
+      "text": "Más alta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "J"
+       ],
+       [
+        "↓"
+       ]
+      ]
+     },
+     {
+      "text": "Más baja",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "K"
+       ],
+       [
+        "↑"
+       ]
+      ]
+     },
+     {
+      "text": "Más ancha",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "L"
+       ],
+       [
+        "→"
+       ]
+      ]
+     },
+     {
+      "text": "Salir del modo de redimensionar",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Enter"
+       ],
+       [
+        "Esc"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ventanas",
+    "rows": [
+     {
+      "text": "Intercambiar la ventana con la principal",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Enter"
+       ]
+      ]
+     },
+     {
+      "text": "Alternar la ventana entre flotante y en mosaico",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "Espacio"
+       ]
+      ]
+     },
+     {
+      "text": "Pantalla completa",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "F"
+       ]
+      ]
+     },
+     {
+      "text": "Ocultar la ventana en el scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Mostrar las ventanas ocultas del scratchpad",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "-"
+       ]
+      ]
+     },
+     {
+      "text": "Mantener la ventana en todos los espacios de trabajo",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "Shift",
+        "G"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Disposiciones",
+    "rows": [
+     {
+      "text": "Disposición apilada",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "S"
+       ]
+      ]
+     },
+     {
+      "text": "Disposición en pestañas",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "W"
+       ]
+      ]
+     },
+     {
+      "text": "Cambiar la división: lado a lado o una sobre otra",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "E"
+       ]
+      ]
+     },
+     {
+      "text": "Abrir la próxima ventana al lado de esta",
+      "raw": false,
+      "locked": false,
+      "chords": [
+       [
+        "Super",
+        "B"
        ]
       ]
      },
@@ -12460,6 +15845,9 @@
       "chords": [
        [
         "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -12480,6 +15868,16 @@
       "chords": [
        [
         "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
        ]
       ]
      },
@@ -13444,6 +16842,9 @@
       "chords": [
        [
         "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -13464,6 +16865,16 @@
       "chords": [
        [
         "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
        ]
       ]
      },
@@ -14353,6 +17764,9 @@
       "chords": [
        [
         "Reproducir/pausar"
+       ],
+       [
+        "Pausar"
        ]
       ]
      },
@@ -14373,6 +17787,16 @@
       "chords": [
        [
         "Pista anterior"
+       ]
+      ]
+     },
+     {
+      "text": "Detener",
+      "raw": false,
+      "locked": true,
+      "chords": [
+       [
+        "Detener"
        ]
       ]
      },
