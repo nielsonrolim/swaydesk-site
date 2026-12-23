@@ -1716,6 +1716,7 @@ start = ""
     "*Região*: o idioma (no próximo login), a cidade da previsão do tempo e o país dos feriados; um campo vazio volta ao automático.",
     "*Sobre*: a distribuição, o kernel, o Sway, o processador, a memória, a placa de vídeo e o disco, com *Copiar informações* para relatar um problema (em inglês, sem o nome do aparelho).",
     "*Rede*, *Bluetooth* e *Som* aparecem quando o `nm-connection-editor` (do pacote `network-manager-gnome` no Debian e no Ubuntu), o Blueman ou o pavucontrol estão instalados, e os abrem.",
+    "*Sway* aparece quando o app Sway Tweaks (pacote `sway-tweaks`) está instalado, e o abre: bordas, espaçamentos, foco, mouse e layout das janelas do Sway.",
     "`swaydesk-settings --panel keyboard` abre num painel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); com a janela aberta, troca o painel dela. `--about` imprime o texto do *Copiar informações* no terminal.",
     "No *Desktop*, as chaves da Dock, da grade de apps, da troca de janelas e do aviso na tela (OSD) valem na hora, sem novo login; as outras esperam o próximo login.",
   ]
@@ -1745,6 +1746,7 @@ start = ""
     "*Region*: the language (at the next login), the weather city and the holidays country; an empty field goes back to automatic.",
     "*About*: the distribution, kernel, Sway, processor, memory, graphics and disk, with *Copy info* for a bug report (in English, without the device name).",
     "*Network*, *Bluetooth* and *Sound* show up when `nm-connection-editor` (in the `network-manager-gnome` package on Debian and Ubuntu), Blueman or pavucontrol are installed, and open them.",
+    "*Sway* shows up when the Sway Tweaks app (package `sway-tweaks`) is installed, and opens it: Sway's window borders, gaps, focus, mouse and layout.",
     "`swaydesk-settings --panel keyboard` opens on a panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); with the window open, it switches that window's panel. `--about` prints the *Copy info* text in the terminal.",
     "In *Desktop*, the switches for the Dock, the app grid, the window switcher and the on-screen indicator (OSD) apply at once, without logging in again; the others wait for the next login.",
   ]
@@ -1774,6 +1776,7 @@ start = ""
     "*Región*: el idioma (en el próximo inicio de sesión), la ciudad del tiempo y el país de los festivos; un campo vacío vuelve a lo automático.",
     "*Acerca de*: la distribución, el kernel, Sway, el procesador, la memoria, la tarjeta gráfica y el disco, con *Copiar información* para informar de un problema (en inglés, sin el nombre del equipo).",
     "*Red*, *Bluetooth* y *Sonido* aparecen cuando `nm-connection-editor` (del paquete `network-manager-gnome` en Debian y Ubuntu), Blueman o pavucontrol están instalados, y los abren.",
+    "*Sway* aparece cuando la aplicación Sway Tweaks (paquete `sway-tweaks`) está instalada, y la abre: bordes, espacios, foco, ratón y diseño de las ventanas de Sway.",
     "`swaydesk-settings --panel keyboard` abre en un panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); con la ventana abierta, cambia su panel. `--about` imprime el texto de *Copiar información* en la terminal.",
     "En *Escritorio*, los interruptores del Dock, de la cuadrícula de apps, del cambio de ventanas y del indicador en pantalla (OSD) valen al instante, sin volver a entrar; los demás esperan al próximo inicio de sesión.",
   ]

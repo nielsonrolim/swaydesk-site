@@ -214,7 +214,7 @@ Each set of monitors (the laptop alone, the laptop with the office monitor…) k
 
 ## Automatic window arrangement {#auto-tiling}
 
-Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml`, `autotiling` alternates the split between side by side and one above the other with each new window, forming a spiral; `"none"` goes back to manual tiling. Apply with `swaymsg reload`. The same from the terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml`, `autotiling` alternates the split between side by side and one above the other with each new window, forming a spiral; `"none"` goes back to manual tiling. Apply with `swaymsg reload`. The same from the terminal: `swaydesk-desktop-config set auto_tiling spiral`. The Sway Tweaks app offers this choice too.
 
 - The `autotiling` package is the distro's: recommended on Debian and Ubuntu, optional on Arch (`sudo pacman -S autotiling`) and already installed on the ISOs. Without it, the key does nothing but log a warning.
 - With the spiral on, `autotiling` picks the split from the focused window's shape, so a split you chose by hand can be undone at the next window. It doesn't split inside tabbed or stacked groups.

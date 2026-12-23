@@ -27,6 +27,7 @@ Nearly every component can be turned off. The last line of each one shows the ke
 | mate-polkit | The administrator password window (on Debian and Ubuntu, lxpolkit works too) |
 | gnome-text-editor | The Help's **Open** button, which edits `99-local.conf`; without it, the Help opens an editor in the terminal. Recommended on Debian and Ubuntu; optional on Arch |
 | grim, slurp and wf-recorder | Screenshots and screen recording |
+| Sway Tweaks | Sway's own settings, a separate app (package `sway-tweaks`) that Settings opens as **Sway**. It comes on the ISOs |
 | autotiling | The [automatic window arrangement](/en-us/guide/config/#auto-tiling), off by default. It comes on the ISOs |
 | gtklock | The last-resort lock screen, if Swaydesk's own can't start |
 

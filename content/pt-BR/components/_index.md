@@ -27,6 +27,7 @@ Quase todo componente pode ser desligado. A última linha de cada um mostra a ch
 | mate-polkit | A janela da senha de administrador (no Debian e no Ubuntu, o lxpolkit também serve) |
 | gnome-text-editor | O botão **Abrir** da Ajuda, que edita o `99-local.conf`; sem ele, a Ajuda abre um editor no terminal. Recomendado no Debian e no Ubuntu; opcional no Arch |
 | grim, slurp e wf-recorder | Os screenshots e a gravação de tela |
+| Sway Tweaks | Os ajustes do próprio Sway, um app à parte (pacote `sway-tweaks`), que as Configurações abrem em **Sway**. Vem nas ISOs |
 | autotiling | A [organização automática das janelas](/pt-br/guide/config/#organizacao-automatica), desligada por padrão. Vem nas ISOs |
 | gtklock | O último recurso do bloqueio, se o do Swaydesk não abrir |
 

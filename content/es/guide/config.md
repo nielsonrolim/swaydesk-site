@@ -214,7 +214,7 @@ Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la ofici
 
 ## Organización automática de ventanas {#organizacion-automatica}
 
-Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/swaydesk/config.toml`, `autotiling` alterna la división entre lado a lado y una sobre otra con cada ventana nueva, formando una espiral; `"none"` vuelve al mosaico manual. Aplica con `swaymsg reload`. Lo mismo desde la terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/swaydesk/config.toml`, `autotiling` alterna la división entre lado a lado y una sobre otra con cada ventana nueva, formando una espiral; `"none"` vuelve al mosaico manual. Aplica con `swaymsg reload`. Lo mismo desde la terminal: `swaydesk-desktop-config set auto_tiling spiral`. La aplicación Sway Tweaks también ofrece esta elección.
 
 - El paquete `autotiling` es el de la distribución: recomendado en Debian y Ubuntu, opcional en Arch (`sudo pacman -S autotiling`) y ya instalado en las ISO. Sin él, la clave no hace más que dejar un aviso en el registro.
 - Con la espiral activada, `autotiling` elige la división según la forma de la ventana enfocada, así que una división elegida a mano puede deshacerse con la siguiente ventana. No divide dentro de grupos en pestañas o apilados.
