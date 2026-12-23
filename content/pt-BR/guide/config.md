@@ -214,7 +214,7 @@ Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escr
 
 ## Organização automática das janelas {#organizacao-automatica}
 
-Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/config.toml`, o `autotiling` alterna a divisão entre lado a lado e uma sobre a outra a cada janela nova, formando uma espiral; `"none"` volta ao tiling manual. Aplique com `swaymsg reload`. O mesmo pelo terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/config.toml`, o `autotiling` alterna a divisão entre lado a lado e uma sobre a outra a cada janela nova, formando uma espiral; `"none"` volta ao tiling manual. Aplique com `swaymsg reload`. O mesmo pelo terminal: `swaydesk-desktop-config set auto_tiling spiral`. O app Sway Tweaks também faz essa escolha.
 
 - O pacote `autotiling` é o da distro: recomendado no Debian e no Ubuntu, opcional no Arch (`sudo pacman -S autotiling`) e já instalado nas ISOs. Sem ele, a chave não faz nada além de um aviso no log.
 - Com a espiral ligada, o `autotiling` escolhe a divisão pelo formato da janela em foco, então uma divisão escolhida à mão pode ser desfeita na próxima janela. Dentro de abas e de grupos empilhados ele não divide.
