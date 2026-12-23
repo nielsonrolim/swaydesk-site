@@ -93,6 +93,7 @@ echo "a34f455e495c69a2c5dd94ff8ce6dd0618ec569d6b010010c2360432f6029020  $HOME/sw
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
+<p class="distro__note">En Linux Mint 27, la instalación puede detenerse con un error sobre <code>/usr/share/icons/Bibata-Modern-Classic</code>, que pertenece al paquete <code>mint-cursor-themes</code>. Para terminar la instalación, ejecuta <code>sudo apt -f install</code>. Para evitar el error, instala con <code>sudo apt install swaydesk-desktop bibata-cursor-theme-</code> (el <code>-</code> final deja fuera ese paquete).</p>
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Rolling release: Swaydesk se prueba en ella en cada versión, pero las actualizaciones de la propia distribución pueden requerir correcciones después.</p>
