@@ -212,6 +212,14 @@ The easiest way to set up your screens is the **Displays** app, in the app grid.
 
 Each set of monitors (the laptop alone, the laptop with the office monitor…) keeps its own layout in `~/.config/swaydesk/displays.json`, applied by itself when you plug or unplug a screen. With the lid closed and an external monitor on, the laptop screen turns off. The last layout you kept also goes to `~/.config/sway/config.d/90-displays.conf`, read before `99-local.conf`, so an `output` line there wins over it: the profile service applies the layout lines of `99-local.conf` again after every check (start, reload, a new set of screens). Don't edit that file by hand: the next **Keep** rewrites it.
 
+## Automatic window arrangement {#auto-tiling}
+
+Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml`, `autotiling` alternates the split between side by side and one above the other with each new window, forming a spiral; `"none"` goes back to manual tiling. Apply with `swaymsg reload`. The same from the terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+
+- The `autotiling` package is the distro's: recommended on Debian and Ubuntu, optional on Arch (`sudo pacman -S autotiling`) and already installed on the ISOs. Without it, the key does nothing but log a warning.
+- With the spiral on, `autotiling` picks the split from the focused window's shape, so a split you chose by hand can be undone at the next window. It doesn't split inside tabbed or stacked groups.
+- If you already have `exec autotiling` in your config, leave `auto_tiling = "none"`; with the spiral on, don't start your own.
+
 ## The dock
 
 The dock reads `~/.config/sway-dock/config.toml`, which doesn't exist at first: create it with only what you want to change. After editing, run `swaydesk-dock reload`.

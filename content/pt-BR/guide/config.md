@@ -212,6 +212,14 @@ O jeito mais fácil de acertar as telas é o app **Telas**, na grade de apps. Ar
 
 Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escritório…) guarda o seu layout em `~/.config/swaydesk/displays.json`, aplicado sozinho quando você pluga ou despluga uma tela. Com a tampa fechada e um monitor ligado, a tela do notebook desliga. O último layout mantido também vai para `~/.config/sway/config.d/90-displays.conf`, lido antes do `99-local.conf`, então uma linha `output` de lá vale mais: o serviço de perfis aplica de novo as linhas de layout do `99-local.conf` depois de cada verificação (início, recarga, um novo conjunto de telas). Não edite esse arquivo à mão, porque o próximo **Manter** o regrava.
 
+## Organização automática das janelas {#organizacao-automatica}
+
+Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/config.toml`, o `autotiling` alterna a divisão entre lado a lado e uma sobre a outra a cada janela nova, formando uma espiral; `"none"` volta ao tiling manual. Aplique com `swaymsg reload`. O mesmo pelo terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+
+- O pacote `autotiling` é o da distro: recomendado no Debian e no Ubuntu, opcional no Arch (`sudo pacman -S autotiling`) e já instalado nas ISOs. Sem ele, a chave não faz nada além de um aviso no log.
+- Com a espiral ligada, o `autotiling` escolhe a divisão pelo formato da janela em foco, então uma divisão escolhida à mão pode ser desfeita na próxima janela. Dentro de abas e de grupos empilhados ele não divide.
+- Se você já tem `exec autotiling` no seu config, deixe `auto_tiling = "none"`; com a espiral ligada, não inicie o seu.
+
 ## A dock
 
 A dock lê `~/.config/sway-dock/config.toml`, que não existe no começo: crie o arquivo com só o que quiser mudar. Depois de editar, rode `swaydesk-dock reload`.

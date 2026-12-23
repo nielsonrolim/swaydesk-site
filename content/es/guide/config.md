@@ -212,6 +212,14 @@ La forma más fácil de configurar tus pantallas es la aplicación **Pantallas**
 
 Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la oficina…) guarda su propia disposición en `~/.config/swaydesk/displays.json`, que se aplica sola cuando conectas o desconectas una pantalla. Con la tapa cerrada y un monitor externo encendido, la pantalla de la laptop se apaga. La última disposición que mantuviste también va a `~/.config/sway/config.d/90-displays.conf`, que se lee antes de `99-local.conf`, así que una línea `output` de ahí tiene prioridad: el servicio de perfiles aplica de nuevo las líneas de disposición de `99-local.conf` después de cada comprobación (inicio, recarga, un nuevo conjunto de pantallas). No edites ese archivo a mano: el siguiente **Mantener** lo vuelve a escribir.
 
+## Organización automática de ventanas {#organizacion-automatica}
+
+Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/swaydesk/config.toml`, `autotiling` alterna la división entre lado a lado y una sobre otra con cada ventana nueva, formando una espiral; `"none"` vuelve al mosaico manual. Aplica con `swaymsg reload`. Lo mismo desde la terminal: `swaydesk-desktop-config set auto_tiling spiral`.
+
+- El paquete `autotiling` es el de la distribución: recomendado en Debian y Ubuntu, opcional en Arch (`sudo pacman -S autotiling`) y ya instalado en las ISO. Sin él, la clave no hace más que dejar un aviso en el registro.
+- Con la espiral activada, `autotiling` elige la división según la forma de la ventana enfocada, así que una división elegida a mano puede deshacerse con la siguiente ventana. No divide dentro de grupos en pestañas o apilados.
+- Si ya tienes `exec autotiling` en tu configuración, deja `auto_tiling = "none"`; con la espiral activada, no inicies el tuyo.
+
 ## La dock
 
 La dock lee `~/.config/sway-dock/config.toml`, que al principio no existe: créalo solo con lo que quieras cambiar. Después de editarlo, ejecuta `swaydesk-dock reload`.
