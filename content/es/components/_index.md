@@ -17,7 +17,7 @@ Casi todos los componentes se pueden desactivar. La última línea de cada uno m
 | Aplicación | Para qué |
 | --- | --- |
 | kitty | Terminal (`Ctrl`+`Alt`+`T`) |
-| Thunar | Administrador de archivos (`Ctrl`+`Alt`+`E`) |
+| Thunar | Administrador de archivos (`Ctrl`+`Alt`+`E`), con miniaturas de imágenes y vídeos |
 | rofi | El lanzador (`Alt`+`Space`) |
 | qalc | Cálculos y conversiones de unidades en la búsqueda de la cuadrícula de aplicaciones |
 | Blueman | Vinculación de Bluetooth (solicitudes de PIN y de confirmación) |
@@ -26,6 +26,7 @@ Casi todos los componentes se pueden desactivar. La última línea de cada uno m
 | mate-polkit | La ventana de la contraseña de administrador (en Debian y Ubuntu, lxpolkit también funciona) |
 | gnome-text-editor | El botón **Abrir** de la Ayuda, que edita `99-local.conf`; sin él, la Ayuda abre un editor en la terminal. Recomendado en Debian y Ubuntu; opcional en Arch |
 | grim, slurp y wf-recorder | Capturas y grabación de pantalla |
+| autotiling | La [organización automática de ventanas](/es/guide/config/#organizacion-automatica), desactivada de forma predeterminada. Viene en las ISO |
 | gtklock | El último recurso del bloqueo, si el de Swaydesk no puede abrirse |
 
 Las imágenes de instalación también traen una tienda de aplicaciones, GNOME Software, con Flathub. En Debian también instala y actualiza los paquetes de la distribución y el firmware; en Arch se encarga de las aplicaciones Flatpak, y el aviso de Swaydesk se encarga del resto. Con los paquetes, instala `gnome-software` tú mismo si lo quieres.

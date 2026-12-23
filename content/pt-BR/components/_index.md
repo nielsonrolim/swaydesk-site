@@ -18,7 +18,7 @@ Quase todo componente pode ser desligado. A última linha de cada um mostra a ch
 | App | Para quê |
 | --- | --- |
 | kitty | Terminal (`Ctrl`+`Alt`+`T`) |
-| Thunar | Gerenciador de arquivos (`Ctrl`+`Alt`+`E`) |
+| Thunar | Gerenciador de arquivos (`Ctrl`+`Alt`+`E`), com miniaturas de imagens e vídeos |
 | rofi | O lançador (`Alt`+`Espaço`) |
 | qalc | As contas e as conversões de unidades na busca da grade de apps |
 | Blueman | Pareamento do Bluetooth (os pedidos de PIN e confirmação) |
@@ -27,6 +27,7 @@ Quase todo componente pode ser desligado. A última linha de cada um mostra a ch
 | mate-polkit | A janela da senha de administrador (no Debian e no Ubuntu, o lxpolkit também serve) |
 | gnome-text-editor | O botão **Abrir** da Ajuda, que edita o `99-local.conf`; sem ele, a Ajuda abre um editor no terminal. Recomendado no Debian e no Ubuntu; opcional no Arch |
 | grim, slurp e wf-recorder | Os screenshots e a gravação de tela |
+| autotiling | A [organização automática das janelas](/pt-br/guide/config/#organizacao-automatica), desligada por padrão. Vem nas ISOs |
 | gtklock | O último recurso do bloqueio, se o do Swaydesk não abrir |
 
 As imagens de instalação trazem também uma loja de apps, o GNOME Software, com o Flathub. No Debian, ela também instala e atualiza os pacotes da distro e o firmware; no Arch, cuida dos apps Flatpak, e o aviso do Swaydesk cuida do resto. Pelos pacotes, instale o `gnome-software` você mesmo, se quiser.

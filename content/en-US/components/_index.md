@@ -18,7 +18,7 @@ Nearly every component can be turned off. The last line of each one shows the ke
 | App | What for |
 | --- | --- |
 | kitty | Terminal (`Ctrl`+`Alt`+`T`) |
-| Thunar | File manager (`Ctrl`+`Alt`+`E`) |
+| Thunar | File manager (`Ctrl`+`Alt`+`E`), with image and video thumbnails |
 | rofi | The launcher (`Alt`+`Space`) |
 | qalc | Math and unit conversions in the app grid search |
 | Blueman | Bluetooth pairing (PIN and confirmation requests) |
@@ -27,6 +27,7 @@ Nearly every component can be turned off. The last line of each one shows the ke
 | mate-polkit | The administrator password window (on Debian and Ubuntu, lxpolkit works too) |
 | gnome-text-editor | The Help's **Open** button, which edits `99-local.conf`; without it, the Help opens an editor in the terminal. Recommended on Debian and Ubuntu; optional on Arch |
 | grim, slurp and wf-recorder | Screenshots and screen recording |
+| autotiling | The [automatic window arrangement](/en-us/guide/config/#auto-tiling), off by default. It comes on the ISOs |
 | gtklock | The last-resort lock screen, if Swaydesk's own can't start |
 
 The install images also bring an app store, GNOME Software, with Flathub. On Debian it also installs and updates the distro's packages and the firmware; on Arch it handles Flatpak apps, and the Swaydesk notice handles the rest. With the packages, install `gnome-software` yourself if you want it.

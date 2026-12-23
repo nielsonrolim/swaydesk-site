@@ -716,6 +716,7 @@ waybar = "swaydesk-notifd"
   text = "As notificações por app, com as ações de cada uma e o Não perturbe."
   features = [
     "O grupo de cada app tem *Limpar*, e *Limpar tudo* esvazia a lista inteira.",
+    "Cada grupo mostra as 5 notificações mais novas do app; *Mostrar mais N* abre as outras.",
     "Cada notificação mostra o ícone, o título, o texto, há quanto tempo chegou, e *×* para dispensá-la.",
     "Clique numa notificação para rodar a ação padrão dela; os botões de ação ficam na própria lista.",
     "*Não perturbe*: *Desligado*, *1 h*, *2 h* ou *Sempre*; enquanto isso, só as notificações críticas aparecem.",
@@ -732,6 +733,7 @@ waybar = "swaydesk-notifd"
   text = "Notifications grouped by app, with their actions, and Do Not Disturb."
   features = [
     "Each app's group has *Clear*, and *Clear all* empties the whole list.",
+    "Each group shows the app's 5 newest notifications; *Show N more* opens the rest.",
     "Each notification shows its icon, title, text, how long ago it came, and *×* to dismiss it.",
     "Click a notification to run its default action; its action buttons sit right in the list.",
     "*Do not disturb*: *Off*, *1 h*, *2 h* or *Always*; meanwhile only critical notifications pop up.",
@@ -748,6 +750,7 @@ waybar = "swaydesk-notifd"
   text = "Las notificaciones agrupadas por aplicación, con sus acciones, y No molestar."
   features = [
     "El grupo de cada aplicación tiene *Borrar*, y *Borrar todo* vacía la lista entera.",
+    "Cada grupo muestra las 5 notificaciones más nuevas de la aplicación; *Mostrar N más* abre las demás.",
     "Cada notificación muestra su icono, título, texto, hace cuánto llegó, y *×* para descartarla.",
     "Haz clic en una notificación para ejecutar su acción predeterminada; sus botones de acción están en la propia lista.",
     "*No molestar*: *Desactivado*, *1 h*, *2 h* o *Siempre*; mientras tanto solo aparecen las notificaciones críticas.",
@@ -1806,6 +1809,7 @@ start = ""
     "*Ícones* lista os temas de ícones instalados, cada um com uma faixa de ícones de exemplo.",
     "*Tamanho do cursor* oferece os tamanhos que o tema do cursor tem e aplica na hora, sem *Aplicar*.",
     "As amostras de *Cor de destaque* são as cores do Papirus; com os ícones Papirus, as pastas ficam na mesma cor.",
+    "Uma cor de destaque nova chega às bordas das janelas, à barra, à dock e aos outros componentes sem recarregar o Sway: a tela não pisca, nem quando o papel do dia traz outra cor.",
     "Ao lado de *Usar a cor do papel de parede*, um ponto mostra a cor que ele escolheria agora.",
     "*Será aplicado:* resume a mudança antes de aplicar; *Voltar ao tema em uso* desfaz a seleção.",
     "Quando o tema escolhido não está instalado, o desktop usa o adw-gtk3-dark, ou o Adwaita-dark sem o adw-gtk-theme.",
@@ -1831,6 +1835,7 @@ start = ""
     "*Icons* lists the installed icon themes, each with a strip of sample icons.",
     "*Cursor size* offers the sizes the cursor theme has and applies at once, without *Apply*.",
     "*Accent color* swatches are the Papirus colors; with Papirus icons, the folders take the same color.",
+    "A new accent color reaches the window borders, the bar, the dock and the other components without reloading Sway: the screen doesn't flicker, not even when the daily wallpaper brings a new color.",
     "Next to *Use the wallpaper's color*, a dot shows the color it would pick now.",
     "*Will apply:* sums up the change before you apply it; *Back to the theme in use* drops the selection.",
     "When the chosen theme isn't installed, the desktop uses adw-gtk3-dark, or Adwaita-dark without adw-gtk-theme.",
@@ -1856,6 +1861,7 @@ start = ""
     "*Iconos* lista los temas de iconos instalados, cada uno con una tira de iconos de ejemplo.",
     "*Tamaño del cursor* ofrece los tamaños que tiene el tema del cursor y se aplica al momento, sin *Aplicar*.",
     "Las muestras de *Color de acento* son los colores de Papirus; con los iconos Papirus, las carpetas toman el mismo color.",
+    "Un color de acento nuevo llega a los bordes de las ventanas, la barra, el dock y los demás componentes sin recargar Sway: la pantalla no parpadea, ni siquiera cuando el fondo del día trae otro color.",
     "Junto a *Usar el color del fondo de pantalla*, un punto muestra el color que elegiría ahora.",
     "*Se aplicará:* resume el cambio antes de aplicarlo; *Volver al tema en uso* descarta la selección.",
     "Cuando el tema elegido no está instalado, el escritorio usa adw-gtk3-dark, o Adwaita-dark sin adw-gtk-theme.",
