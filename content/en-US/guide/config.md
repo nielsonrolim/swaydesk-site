@@ -220,6 +220,12 @@ Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml
 - With the spiral on, `autotiling` picks the split from the focused window's shape, so a split you chose by hand can be undone at the next window. It doesn't split inside tabbed or stacked groups.
 - If you already have `exec autotiling` in your config, leave `auto_tiling = "none"`; with the spiral on, don't start your own.
 
+To arrange only some workspaces, list them in `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3`, then `swaymsg reload`; `all` goes back to every workspace).
+
+### Main and stack {#main-and-stack}
+
+With `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack`, then `swaymsg reload`), the newest window takes a main area on the left and the others are stacked on the right; the move keys and mouse drags reorder them. It honors `auto_tiling_workspaces`. The details are on the [Main and stack](/en-us/components/main-stack/) page.
+
 ## The dock
 
 The dock reads `~/.config/sway-dock/config.toml`, which doesn't exist at first: create it with only what you want to change. After editing, run `swaydesk-dock reload`.
@@ -282,3 +288,5 @@ With `swaydesk-greeter`, the login screen has its own settings, for the whole ma
 
 - `/etc/swaydesk-greeter/config.toml` takes the accent color and the language, in the same format as the desktop settings (`accent = "#8e44ad"`, `locale = "en_US"`);
 - files in `/etc/swaydesk-greeter/sway.d/*.conf` take Sway commands for the login screen's displays, such as `output eDP-1 scale 1.25`.
+
+The login screen uses the main graphics card only: a monitor connected only to a second card shows no login screen.

@@ -220,6 +220,12 @@ Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/confi
 - Com a espiral ligada, o `autotiling` escolhe a divisão pelo formato da janela em foco, então uma divisão escolhida à mão pode ser desfeita na próxima janela. Dentro de abas e de grupos empilhados ele não divide.
 - Se você já tem `exec autotiling` no seu config, deixe `auto_tiling = "none"`; com a espiral ligada, não inicie o seu.
 
+Para organizar só algumas áreas de trabalho, liste-as em `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3` e depois `swaymsg reload`; `all` volta a todas).
+
+### Principal e pilha {#principal-e-pilha}
+
+Com `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack` e depois `swaymsg reload`), a janela mais nova fica numa área principal à esquerda e as outras empilhadas à direita; as teclas de mover e o arrasto com o mouse mudam a ordem. Respeita o `auto_tiling_workspaces`. Os detalhes estão na página [Principal e pilha](/pt-br/components/main-stack/).
+
 ## A dock
 
 A dock lê `~/.config/sway-dock/config.toml`, que não existe no começo: crie o arquivo com só o que quiser mudar. Depois de editar, rode `swaydesk-dock reload`.
@@ -282,3 +288,5 @@ Com o `swaydesk-greeter`, a tela de login tem os próprios ajustes, para a máqu
 
 - `/etc/swaydesk-greeter/config.toml` aceita a cor de destaque e o idioma, no mesmo formato da configuração do desktop (`accent = "#8e44ad"`, `locale = "pt_BR"`);
 - os arquivos `/etc/swaydesk-greeter/sway.d/*.conf` recebem comandos do Sway para as telas da tela de login, como `output eDP-1 scale 1.25`.
+
+A tela de login usa só a placa de vídeo principal: um monitor ligado só à segunda placa não a mostra.

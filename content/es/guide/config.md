@@ -220,6 +220,12 @@ Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/
 - Con la espiral activada, `autotiling` elige la división según la forma de la ventana enfocada, así que una división elegida a mano puede deshacerse con la siguiente ventana. No divide dentro de grupos en pestañas o apilados.
 - Si ya tienes `exec autotiling` en tu configuración, deja `auto_tiling = "none"`; con la espiral activada, no inicies el tuyo.
 
+Para organizar solo algunos espacios de trabajo, ponlos en `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3` y luego `swaymsg reload`; `all` vuelve a todos).
+
+### Principal y pila {#principal-y-pila}
+
+Con `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack` y luego `swaymsg reload`), la ventana más nueva queda en un área principal a la izquierda y las demás apiladas a la derecha; las teclas de mover y el arrastre con el ratón cambian el orden. Respeta `auto_tiling_workspaces`. Los detalles están en la página [Principal y pila](/es/components/main-stack/).
+
 ## La dock
 
 La dock lee `~/.config/sway-dock/config.toml`, que al principio no existe: créalo solo con lo que quieras cambiar. Después de editarlo, ejecuta `swaydesk-dock reload`.
@@ -282,3 +288,5 @@ Con `swaydesk-greeter`, la pantalla de inicio de sesión tiene su propia configu
 
 - `/etc/swaydesk-greeter/config.toml` acepta el color de acento y el idioma, en el mismo formato que la configuración del escritorio (`accent = "#8e44ad"`, `locale = "en_US"`);
 - los archivos de `/etc/swaydesk-greeter/sway.d/*.conf` aceptan comandos de Sway para las pantallas de la pantalla de inicio de sesión, como `output eDP-1 scale 1.25`.
+
+La pantalla de inicio de sesión usa solo la tarjeta gráfica principal: un monitor conectado únicamente a la segunda tarjeta no la muestra.
