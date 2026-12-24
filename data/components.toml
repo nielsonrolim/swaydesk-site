@@ -1144,12 +1144,13 @@ unit = false
     "As teclas de mover e o arrasto com o mouse entre a principal e a pilha mudam a ordem.",
     "Uma pilha em abas ou empilhada continua assim.",
     "Abas ou uma divisão na área principal pausam aquela área de trabalho até você desfazer.",
+    "Um grupo em abas ou empilhado fora da pilha deixa a área de trabalho como está.",
     "Janelas flutuantes ficam de fora, e com uma janela em tela cheia nada é mexido.",
     "Na sessão do Swaydesk, ligue com `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` limita a algumas áreas de trabalho.",
   ]
   keys = "As teclas de mover (`Super`+`Shift`+setas)"
   guide = "guide/config/#principal-e-pilha"
-  start_note = "O trecho é para o Sway puro e não faz nada dentro da sessão do Swaydesk. Não rode junto com o `autotiling`."
+  start_note = "O trecho é para o Sway puro e não faz nada dentro da sessão do Swaydesk. Para organizar só algumas áreas de trabalho, ponha os números na linha `exec` (`swaydesk-main-stack -w 1 3`). Não rode junto com o `autotiling`."
   [components.en-us]
   name = "Main and stack"
   text = "The newest window takes a main area on the left and the others are stacked on the right."
@@ -1159,12 +1160,13 @@ unit = false
     "The move keys and mouse drags between the main area and the stack change the order.",
     "A tabbed or stacking stack stays that way.",
     "Tabs or a split in the main area pause that workspace until you undo them.",
+    "A tabbed or stacking group other than the stack leaves the workspace as it is.",
     "Floating windows are left out, and nothing changes while a window is fullscreen.",
     "In the Swaydesk session, turn it on with `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` limits it to some workspaces.",
   ]
   keys = "The move keys (`Super`+`Shift`+arrows)"
   guide = "guide/config/#main-and-stack"
-  start_note = "The snippet is for plain Sway and does nothing inside the Swaydesk session. Don't run it next to `autotiling`."
+  start_note = "The snippet is for plain Sway and does nothing inside the Swaydesk session. To arrange only some workspaces, add their numbers to the `exec` line (`swaydesk-main-stack -w 1 3`). Don't run it next to `autotiling`."
   [components.es]
   name = "Principal y pila"
   text = "La ventana más nueva ocupa un área principal a la izquierda y las demás se apilan a la derecha."
@@ -1174,12 +1176,13 @@ unit = false
     "Las teclas de mover y el arrastre con el ratón entre la principal y la pila cambian el orden.",
     "Una pila en pestañas o apilada se queda así.",
     "Las pestañas o una división en el área principal pausan ese espacio de trabajo hasta que las deshagas.",
+    "Un grupo en pestañas o apilado que no sea la pila deja el espacio de trabajo como está.",
     "Las ventanas flotantes quedan fuera, y con una ventana en pantalla completa no se mueve nada.",
     "En la sesión de Swaydesk, actívalo con `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` lo limita a algunos espacios de trabajo.",
   ]
   keys = "Las teclas de mover (`Super`+`Shift`+flechas)"
   guide = "guide/config/#principal-y-pila"
-  start_note = "El fragmento es para Sway puro y no hace nada dentro de la sesión de Swaydesk. No lo ejecutes junto con `autotiling`."
+  start_note = "El fragmento es para Sway puro y no hace nada dentro de la sesión de Swaydesk. Para organizar solo algunos espacios de trabajo, agrega sus números a la línea `exec` (`swaydesk-main-stack -w 1 3`). No lo ejecutes junto con `autotiling`."
 
 [[components]]
 id = "workspaces"
