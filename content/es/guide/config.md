@@ -212,6 +212,14 @@ La forma más fácil de configurar tus pantallas es la aplicación **Pantallas**
 
 Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la oficina…) guarda su propia disposición en `~/.config/swaydesk/displays.json`, que se aplica sola cuando conectas o desconectas una pantalla. Con la tapa cerrada y un monitor externo encendido, la pantalla de la laptop se apaga. La última disposición que mantuviste también va a `~/.config/sway/config.d/90-displays.conf`, que se lee antes de `99-local.conf`, así que una línea `output` de ahí tiene prioridad: el servicio de perfiles aplica de nuevo las líneas de disposición de `99-local.conf` después de cada comprobación (inicio, recarga, un nuevo conjunto de pantallas). No edites ese archivo a mano: el siguiente **Mantener** lo vuelve a escribir.
 
+### Espacios de trabajo por monitor {#espacios-por-monitor}
+
+Con dos monitores o más, cada uno tiene sus propios espacios del 1 al 9. Para desactivarlo, usa el interruptor *Espacios de trabajo separados en cada monitor* en Configuración, en la página Escritorio, o `workspaces_per_monitor = false` en `[enabled]` del `config.toml`. Los detalles están en la página [Espacios de trabajo por monitor](/es/components/workspaces/).
+
+### Un monitor en la segunda tarjeta gráfica {#segunda-tarjeta}
+
+En una computadora con dos tarjetas gráficas, como un portátil con Intel y NVIDIA, un monitor conectado a un puerto de la segunda tarjeta puede aparecer si pones `external_gpu = true` en `[enabled]` de `~/.config/swaydesk/config.toml` y vuelves a iniciar sesión. Viene desactivado. La tarjeta de la pantalla interna sigue dibujando el escritorio; la otra puede quedar despierta y gastar más batería, incluso sin monitor. Si no puede mostrar el escritorio, su monitor queda apagado, la pantalla principal sigue funcionando y un aviso lo explica.
+
 ## Organización automática de ventanas {#organizacion-automatica}
 
 Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/swaydesk/config.toml`, `autotiling` alterna la división entre lado a lado y una sobre otra con cada ventana nueva, formando una espiral; `"none"` vuelve al mosaico manual. Aplica con `swaymsg reload`. Lo mismo desde la terminal: `swaydesk-desktop-config set auto_tiling spiral`. La aplicación Sway Tweaks también ofrece esta elección.

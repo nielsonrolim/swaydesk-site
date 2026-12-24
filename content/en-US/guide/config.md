@@ -212,6 +212,14 @@ The easiest way to set up your screens is the **Displays** app, in the app grid.
 
 Each set of monitors (the laptop alone, the laptop with the office monitor…) keeps its own layout in `~/.config/swaydesk/displays.json`, applied by itself when you plug or unplug a screen. With the lid closed and an external monitor on, the laptop screen turns off. The last layout you kept also goes to `~/.config/sway/config.d/90-displays.conf`, read before `99-local.conf`, so an `output` line there wins over it: the profile service applies the layout lines of `99-local.conf` again after every check (start, reload, a new set of screens). Don't edit that file by hand: the next **Keep** rewrites it.
 
+### Workspaces per monitor {#workspaces-per-monitor}
+
+With two or more monitors, each one has its own workspaces 1 to 9. To turn it off, use the *Separate workspaces on each monitor* switch in Settings, under Desktop, or `workspaces_per_monitor = false` under `[enabled]` in `config.toml`. The details are on the [Workspaces per monitor](/en-us/components/workspaces/) page.
+
+### A monitor on the second graphics card {#second-card}
+
+On a computer with two graphics cards, such as an Intel and NVIDIA laptop, a monitor connected to a port of the second card can show up if you put `external_gpu = true` under `[enabled]` in `~/.config/swaydesk/config.toml` and log in again. It is off by default. The card of the internal screen still draws the desktop; the other one may stay awake and use more battery, even without a monitor. If it cannot show the desktop, its monitor stays off, the main screen keeps working and a notification says so.
+
 ## Automatic window arrangement {#auto-tiling}
 
 Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml`, `autotiling` alternates the split between side by side and one above the other with each new window, forming a spiral; `"none"` goes back to manual tiling. Apply with `swaymsg reload`. The same from the terminal: `swaydesk-desktop-config set auto_tiling spiral`. The Sway Tweaks app offers this choice too.

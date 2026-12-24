@@ -212,6 +212,14 @@ O jeito mais fácil de acertar as telas é o app **Telas**, na grade de apps. Ar
 
 Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escritório…) guarda o seu layout em `~/.config/swaydesk/displays.json`, aplicado sozinho quando você pluga ou despluga uma tela. Com a tampa fechada e um monitor ligado, a tela do notebook desliga. O último layout mantido também vai para `~/.config/sway/config.d/90-displays.conf`, lido antes do `99-local.conf`, então uma linha `output` de lá vale mais: o serviço de perfis aplica de novo as linhas de layout do `99-local.conf` depois de cada verificação (início, recarga, um novo conjunto de telas). Não edite esse arquivo à mão, porque o próximo **Manter** o regrava.
 
+### Áreas de trabalho por monitor {#areas-por-monitor}
+
+Com dois monitores ou mais, cada um tem as suas áreas de 1 a 9. Para desligar, use a chave *Workspaces separados em cada monitor*, nas Configurações, na página Desktop, ou `workspaces_per_monitor = false` no `[enabled]` do `config.toml`. Os detalhes estão na página [Áreas de trabalho por monitor](/pt-br/components/workspaces/).
+
+### Monitor na segunda placa de vídeo {#segunda-placa}
+
+Num computador com duas placas, como um notebook com Intel e NVIDIA, um monitor ligado a uma porta da segunda placa pode aparecer se você puser `external_gpu = true` no `[enabled]` do `~/.config/swaydesk/config.toml` e entrar de novo. Vem desligado. A placa da tela interna continua a desenhar a área de trabalho; a outra pode ficar acordada e gastar mais bateria, mesmo sem monitor. Se ela não conseguir mostrar a área de trabalho, o monitor dela fica desligado, a tela principal continua funcionando e um aviso explica.
+
 ## Organização automática das janelas {#organizacao-automatica}
 
 Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/config.toml`, o `autotiling` alterna a divisão entre lado a lado e uma sobre a outra a cada janela nova, formando uma espiral; `"none"` volta ao tiling manual. Aplique com `swaymsg reload`. O mesmo pelo terminal: `swaydesk-desktop-config set auto_tiling spiral`. O app Sway Tweaks também faz essa escolha.

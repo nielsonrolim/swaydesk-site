@@ -1182,6 +1182,63 @@ unit = false
   start_note = "El fragmento es para Sway puro y no hace nada dentro de la sesión de Swaydesk. No lo ejecutes junto con `autotiling`."
 
 [[components]]
+id = "workspaces"
+group = "windows"
+icon = "perscreen"
+shot = ""
+bin = "swaydesk-workspaces"
+src = "rust/workspaces"
+tech = "rust"
+off = "workspaces_per_monitor"
+page = true
+package = "swaydesk-workspaces"
+arch_with = []
+optional = []
+unit = false
+  [components.pt-br]
+  name = "Áreas de trabalho por monitor"
+  text = "Com dois monitores ou mais, cada um tem as suas áreas de trabalho de 1 a 9."
+  features = [
+    "`Super`+`1` a `9` e a barra ficam no monitor em uso.",
+    "Ao desconectar um monitor, as janelas dele vão para as áreas do que ficou, e voltam quando ele volta.",
+    "Com um monitor só, nada muda.",
+    "Vale a partir do próximo login; desligue em *Workspaces separados em cada monitor*, nas Configurações, na página Desktop.",
+    "O primeiro monitor é o marcado em *Monitor principal*, no app Telas.",
+    "Fica desligado se o seu config do Sway já fixa áreas de trabalho em saídas.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#areas-por-monitor"
+  start_text = "Nada a acrescentar: a sessão do Swaydesk o inicia. `man swaydesk-workspaces` tem os detalhes."
+  [components.en-us]
+  name = "Workspaces per monitor"
+  text = "With two or more monitors, each one has its own workspaces 1 to 9."
+  features = [
+    "`Super`+`1` to `9` and the bar stay on the monitor in use.",
+    "Unplug a monitor and its windows join the workspaces of the one that stays; they go back when it returns.",
+    "With a single monitor nothing changes.",
+    "It starts at the next login; turn it off with *Separate workspaces on each monitor* in Settings, under Desktop.",
+    "The first monitor is the one marked *Main monitor* in Displays.",
+    "It stays off if your own Sway config already assigns workspaces to outputs.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#workspaces-per-monitor"
+  start_text = "Nothing to add: the Swaydesk session starts it. `man swaydesk-workspaces` has the details."
+  [components.es]
+  name = "Espacios de trabajo por monitor"
+  text = "Con dos monitores o más, cada uno tiene sus propios espacios de trabajo del 1 al 9."
+  features = [
+    "`Super`+`1` a `9` y la barra se quedan en el monitor en uso.",
+    "Al desconectar un monitor, sus ventanas pasan a los espacios del que queda, y vuelven cuando regresa.",
+    "Con un solo monitor no cambia nada.",
+    "Empieza en el próximo inicio de sesión; desactívalo con *Espacios de trabajo separados en cada monitor* en Configuración, en la página Escritorio.",
+    "El primer monitor es el marcado como *Monitor principal* en Pantallas.",
+    "Queda desactivado si tu propia configuración de Sway ya asigna espacios de trabajo a salidas.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#espacios-por-monitor"
+  start_text = "No hay nada que agregar: la sesión de Swaydesk lo inicia. `man swaydesk-workspaces` tiene los detalles."
+
+[[components]]
 id = "notifications"
 group = "session"
 icon = "bell"
@@ -2025,6 +2082,7 @@ unit = true
     "Um layout que ficou sem resposta, porque o app foi fechado ou a sessão terminou, é desfeito no login, ao plugar ou desplugar uma tela e ao recarregar o Sway.",
     "Cada tela tem uma chave *Adaptive sync (VRR)* e uma de *Tearing*, as duas desligadas por padrão e guardadas no layout. No Sway 1.12 ou mais novo, a de VRR some nas telas que não anunciam suporte.",
     "O *Tearing* só deixa a tela aceitá-lo: a janela também precisa pedir, e só acontece em tela cheia.",
+    "Com dois monitores ou mais, *Monitor principal* escolhe o primeiro das áreas de trabalho por monitor; a escolha só é gravada ao *Aplicar* e vale a partir do próximo login.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/#monitores"
@@ -2048,6 +2106,7 @@ unit = true
     "A layout left unanswered, because the app was killed or the session ended, is undone at login, when a screen is plugged or unplugged and on a Sway reload.",
     "Each screen has an *Adaptive sync (VRR)* switch and a *Tearing* switch, both off by default and saved in the layout. On Sway 1.12 or later, the VRR switch is hidden for a screen that doesn't announce support.",
     "*Tearing* only lets the screen accept it: the window has to ask too, and it only happens in full screen.",
+    "With two or more monitors, *Main monitor* chooses the first one for the per-monitor workspaces; the choice is saved only on *Apply* and applies from the next login.",
   ]
   keys = "In the app grid"
   guide = "guide/config/#displays"
@@ -2071,6 +2130,7 @@ unit = true
     "Una disposición que quedó sin respuesta, porque la aplicación se cerró o la sesión terminó, se deshace al iniciar sesión, al conectar o desconectar una pantalla y al recargar Sway.",
     "Cada pantalla tiene un interruptor de *Adaptive sync (VRR)* y uno de *Tearing*, los dos apagados por defecto y guardados en el diseño. En Sway 1.12 o posterior, el de VRR se oculta en las pantallas que no anuncian soporte.",
     "El *Tearing* solo deja que la pantalla lo acepte: la ventana también tiene que pedirlo, y solo ocurre a pantalla completa.",
+    "Con dos monitores o más, *Monitor principal* elige el primero para los espacios de trabajo por monitor; la elección solo se guarda al *Aplicar* y vale desde el próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/#pantallas"
