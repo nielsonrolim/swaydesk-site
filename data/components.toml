@@ -1197,7 +1197,8 @@ page = true
 package = "swaydesk-workspaces"
 arch_with = []
 optional = []
-unit = false
+start = "include /usr/share/swaydesk/sway/config.d/50-swaydesk-workspaces.conf"
+unit = true
   [components.pt-br]
   name = "Áreas de trabalho por monitor"
   text = "Com dois monitores ou mais, cada um tem as suas áreas de trabalho de 1 a 9."
@@ -1211,7 +1212,7 @@ unit = false
   ]
   keys = "`Super`+`1`…`9`"
   guide = "guide/config/#areas-por-monitor"
-  start_text = "Nada a acrescentar: a sessão do Swaydesk o inicia. `man swaydesk-workspaces` tem os detalhes."
+  start_note = "O trecho é para o Sway puro e também define `Super`+`1` a `9` para ir a uma área e `Super`+`Shift`+`1` a `9` para levar a janela. A sessão do Swaydesk já o inicia. `man swaydesk-workspaces` tem os detalhes."
   [components.en-us]
   name = "Workspaces per monitor"
   text = "With two or more monitors, each one has its own workspaces 1 to 9."
@@ -1225,7 +1226,7 @@ unit = false
   ]
   keys = "`Super`+`1`…`9`"
   guide = "guide/config/#workspaces-per-monitor"
-  start_text = "Nothing to add: the Swaydesk session starts it. `man swaydesk-workspaces` has the details."
+  start_note = "The snippet is for plain Sway and also binds `Super`+`1` to `9` to go to a workspace and `Super`+`Shift`+`1` to `9` to move the window there. The Swaydesk session already starts it. `man swaydesk-workspaces` has the details."
   [components.es]
   name = "Espacios de trabajo por monitor"
   text = "Con dos monitores o más, cada uno tiene sus propios espacios de trabajo del 1 al 9."
@@ -1239,7 +1240,7 @@ unit = false
   ]
   keys = "`Super`+`1`…`9`"
   guide = "guide/config/#espacios-por-monitor"
-  start_text = "No hay nada que agregar: la sesión de Swaydesk lo inicia. `man swaydesk-workspaces` tiene los detalles."
+  start_note = "El fragmento es para Sway puro y también asigna `Super`+`1` a `9` para ir a un espacio de trabajo y `Super`+`Shift`+`1` a `9` para mover la ventana. La sesión de Swaydesk ya lo inicia. `man swaydesk-workspaces` tiene los detalles."
 
 [[components]]
 id = "notifications"
@@ -1942,7 +1943,7 @@ start = ""
     "O estilo em uso, *Claro* ou *Escuro*, aparece marcado na cor de destaque.",
     "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
     "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
-    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; com um tema claro, ou sem uma cor legível no tema, fica o cinza.",
+    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; com um tema claro, com um cujo fundo é claro demais para texto branco, ou sem uma cor legível no tema, fica o cinza.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -1969,7 +1970,7 @@ start = ""
     "The style in use, *Light* or *Dark*, is shown selected in the accent color.",
     "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
     "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
-    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; with a light theme, or when the theme's color can't be read, they stay grey.",
+    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; with a light theme, with one whose background is too light for white text, or when the theme's color can't be read, they stay grey.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -1996,7 +1997,7 @@ start = ""
     "El estilo en uso, *Claro* u *Oscuro*, aparece marcado en el color de acento.",
     "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
     "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
-    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; con un tema claro, o si el color del tema no se puede leer, quedan en gris.",
+    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; con un tema claro, con uno cuyo fondo es demasiado claro para texto blanco, o si el color del tema no se puede leer, quedan en gris.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
