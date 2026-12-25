@@ -37,6 +37,17 @@ Sí, una vez, en Debian 13. Su gnome-keyring 48 crea el llavero en el primer ini
 
 Presiona `Super`+`Shift`+`O`: vuelve a encender las pantallas, incluso con la sesión bloqueada.
 
+### La barra no volvió después de apagar y encender el monitor {#la-barra-no-volvio}
+
+Es una limitación conocida, que la 0.2.2 también tiene. Cierra la sesión y vuelve a iniciarla, o reinicia solo la barra, en una terminal:
+
+```sh
+/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
+/usr/lib/swaydesk/sway-waybar restart       # Arch
+```
+
+En Debian 13 y Ubuntu 26.04, muchas veces vuelve sola después de cerca de un minuto.
+
 ### Las teclas de brillo no hacen nada
 
 Agrega tu usuario al grupo `video` y vuelve a iniciar sesión:

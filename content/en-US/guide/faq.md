@@ -37,6 +37,17 @@ Yes, once, on Debian 13. Its gnome-keyring 48 creates the keyring on the first l
 
 Press `Super`+`Shift`+`O`: it turns the screens back on, even while locked.
 
+### The bar didn't come back after the monitor went off and on {#bar-did-not-come-back}
+
+This is a known limitation, which 0.2.2 has too. Log out and back in, or restart only the bar, in a terminal:
+
+```sh
+/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
+/usr/lib/swaydesk/sway-waybar restart       # Arch
+```
+
+On Debian 13 and Ubuntu 26.04, it often comes back by itself after about a minute.
+
 ### The brightness keys do nothing
 
 Add your user to the `video` group and log in again:

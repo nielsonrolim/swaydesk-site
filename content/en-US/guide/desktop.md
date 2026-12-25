@@ -93,7 +93,7 @@ Swaydesk keeps a history of what you copy: text, images and other content up to 
 
 ## Session menu
 
-`Ctrl`+`Alt`+`Delete`, or the power button on the bar, opens the session menu in the middle of the screen: **Lock**, **Log out**, **Suspend**, **Restart** and **Shut down**, also on the `L`, `E`, `S`, `R` and `P` keys. The arrow keys and `Tab` move between buttons, and `Esc` or a click outside closes the menu. There's no confirmation: clicking **Shut down** shuts down. When an app asks to restart or shut down, such as the store's **Restart & Update**, Swaydesk asks first, with a 60-second countdown and a button to cancel; cancelling installs nothing and the update stays downloaded.
+`Ctrl`+`Alt`+`Delete`, or the power button on the bar, opens the session menu in the middle of the screen: **Lock**, **Log out**, **Suspend**, **Restart** and **Shut down**, also on the `L`, `E`, `S`, `R` and `P` keys. The arrow keys and `Tab` move between buttons, and `Esc` or a click outside closes the menu. There's no confirmation: clicking **Shut down** shuts down. When an app asks to restart or shut down, such as the store's **Restart & Update**, Swaydesk asks first, with a 60-second countdown and a button to cancel; cancelling installs nothing and the update stays downloaded. The countdown only runs while the screen is lit and unlocked. If the confirmation's monitor goes away, it closes without doing anything, so ask again; on newer Sway versions it may move to the other monitor.
 
 ## Lock screen and idle
 

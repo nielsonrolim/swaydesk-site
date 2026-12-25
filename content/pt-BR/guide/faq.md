@@ -37,6 +37,17 @@ Sim, uma vez, no Debian 13. O gnome-keyring 48 dele cria o chaveiro no primeiro 
 
 Aperte `Super`+`Shift`+`O`: o atalho liga as telas de novo, mesmo com a tela bloqueada.
 
+### A barra não voltou depois que o monitor foi desligado e ligado {#barra-nao-voltou}
+
+É uma limitação conhecida, que a 0.2.2 também tem. Saia da sessão e entre de novo, ou reinicie só a barra, num terminal:
+
+```sh
+/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
+/usr/lib/swaydesk/sway-waybar restart       # Arch
+```
+
+No Debian 13 e no Ubuntu 26.04, ela muitas vezes volta sozinha depois de cerca de um minuto.
+
 ### As teclas de brilho não fazem nada
 
 Coloque o seu usuário no grupo `video` e entre de novo na sessão:
