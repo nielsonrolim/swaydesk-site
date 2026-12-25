@@ -46,7 +46,11 @@ Aperte `Super`+`Shift`+`O`: o atalho liga as telas de novo, mesmo com a tela blo
 /usr/lib/swaydesk/sway-waybar restart       # Arch
 ```
 
-No Debian 13 e no Ubuntu 26.04, ela muitas vezes volta sozinha depois de cerca de um minuto.
+No Debian 13, ela muitas vezes volta sozinha depois de cerca de um minuto.
+
+### Depois de desligar e ligar o monitor, nenhuma janela responde ao teclado {#teclado-sem-janela}
+
+Pode acontecer quando o monitor é desligado e ligado com um menu, um popup ou o alternador de janelas aberto. Clique numa janela para continuar a digitar; se não bastar, vá a outra área de trabalho e volte. É uma limitação conhecida, que a 0.2.2 também tem.
 
 ### As teclas de brilho não fazem nada
 

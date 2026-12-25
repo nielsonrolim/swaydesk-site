@@ -46,7 +46,11 @@ Es una limitación conocida, que la 0.2.2 también tiene. Cierra la sesión y vu
 /usr/lib/swaydesk/sway-waybar restart       # Arch
 ```
 
-En Debian 13 y Ubuntu 26.04, muchas veces vuelve sola después de cerca de un minuto.
+En Debian 13, muchas veces vuelve sola después de cerca de un minuto.
+
+### Después de apagar y encender el monitor, ninguna ventana responde al teclado {#teclado-sin-ventana}
+
+Puede pasar cuando el monitor se apaga y se enciende con un menú, una ventana emergente o el selector de ventanas abierto. Haz clic en una ventana para seguir escribiendo; si no basta, ve a otro espacio de trabajo y vuelve. Es una limitación conocida, que la 0.2.2 también tiene.
 
 ### Las teclas de brillo no hacen nada
 

@@ -46,7 +46,11 @@ This is a known limitation, which 0.2.2 has too. Log out and back in, or restart
 /usr/lib/swaydesk/sway-waybar restart       # Arch
 ```
 
-On Debian 13 and Ubuntu 26.04, it often comes back by itself after about a minute.
+On Debian 13, it often comes back by itself after about a minute.
+
+### After the monitor goes off and on, no window takes the keyboard {#no-window-has-the-keyboard}
+
+This can happen when the monitor goes off and on with a menu, popup or the window switcher open. Click a window to go on typing; if that isn't enough, switch to another workspace and back. This is a known limitation, which 0.2.2 has too.
 
 ### The brightness keys do nothing
 
