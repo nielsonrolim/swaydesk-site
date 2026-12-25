@@ -1121,6 +1121,128 @@ unit = true
   start_note = "`Alt`+`Tab` y `Alt`+`Shift`+`Tab` recorren las ventanas en orden de uso, de todos los espacios de trabajo."
 
 [[components]]
+id = "main-stack"
+group = "windows"
+icon = "mainstack"
+shot = ""
+bin = "swaydesk-main-stack"
+src = "rust/main-stack"
+tech = "rust"
+off = ""
+page = true
+package = "swaydesk-main-stack"
+arch_with = []
+optional = []
+start = "include /usr/share/swaydesk/sway/config.d/50-swaydesk-main-stack.conf"
+unit = false
+  [components.pt-br]
+  name = "Principal e pilha"
+  text = "A janela mais nova ocupa a área principal, à esquerda, e as outras ficam empilhadas à direita."
+  features = [
+    "A janela nova vira a principal; fechada a principal, sobe a primeira da pilha.",
+    "A largura que você der à principal fica.",
+    "As teclas de mover e o arrasto com o mouse entre a principal e a pilha mudam a ordem.",
+    "Uma pilha em abas ou empilhada continua assim.",
+    "Abas ou uma divisão na área principal pausam aquela área de trabalho até você desfazer.",
+    "Um grupo em abas ou empilhado fora da pilha deixa a área de trabalho como está.",
+    "Janelas flutuantes ficam de fora, e com uma janela em tela cheia nada é mexido.",
+    "Na sessão do Swaydesk, ligue com `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` limita a algumas áreas de trabalho.",
+  ]
+  keys = "As teclas de mover (`Super`+`Shift`+setas)"
+  guide = "guide/config/#principal-e-pilha"
+  start_note = "O trecho é para o Sway puro e não faz nada dentro da sessão do Swaydesk. Para organizar só algumas áreas de trabalho, ponha os números na linha `exec` (`swaydesk-main-stack -w 1 3`). Não rode junto com o `autotiling`."
+  [components.en-us]
+  name = "Main and stack"
+  text = "The newest window takes a main area on the left and the others are stacked on the right."
+  features = [
+    "A new window becomes the main one; close the main one and the first of the stack moves up.",
+    "The width you give the main area stays.",
+    "The move keys and mouse drags between the main area and the stack change the order.",
+    "A tabbed or stacking stack stays that way.",
+    "Tabs or a split in the main area pause that workspace until you undo them.",
+    "A tabbed or stacking group other than the stack leaves the workspace as it is.",
+    "Floating windows are left out, and nothing changes while a window is fullscreen.",
+    "In the Swaydesk session, turn it on with `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` limits it to some workspaces.",
+  ]
+  keys = "The move keys (`Super`+`Shift`+arrows)"
+  guide = "guide/config/#main-and-stack"
+  start_note = "The snippet is for plain Sway and does nothing inside the Swaydesk session. To arrange only some workspaces, add their numbers to the `exec` line (`swaydesk-main-stack -w 1 3`). Don't run it next to `autotiling`."
+  [components.es]
+  name = "Principal y pila"
+  text = "La ventana más nueva ocupa un área principal a la izquierda y las demás se apilan a la derecha."
+  features = [
+    "La ventana nueva pasa a ser la principal; al cerrar la principal, sube la primera de la pila.",
+    "El ancho que le des a la principal se conserva.",
+    "Las teclas de mover y el arrastre con el ratón entre la principal y la pila cambian el orden.",
+    "Una pila en pestañas o apilada se queda así.",
+    "Las pestañas o una división en el área principal pausan ese espacio de trabajo hasta que las deshagas.",
+    "Un grupo en pestañas o apilado que no sea la pila deja el espacio de trabajo como está.",
+    "Las ventanas flotantes quedan fuera, y con una ventana en pantalla completa no se mueve nada.",
+    "En la sesión de Swaydesk, actívalo con `auto_tiling = \"main-stack\"`; `auto_tiling_workspaces` lo limita a algunos espacios de trabajo.",
+  ]
+  keys = "Las teclas de mover (`Super`+`Shift`+flechas)"
+  guide = "guide/config/#principal-y-pila"
+  start_note = "El fragmento es para Sway puro y no hace nada dentro de la sesión de Swaydesk. Para organizar solo algunos espacios de trabajo, agrega sus números a la línea `exec` (`swaydesk-main-stack -w 1 3`). No lo ejecutes junto con `autotiling`."
+
+[[components]]
+id = "workspaces"
+group = "windows"
+icon = "perscreen"
+shot = ""
+bin = "swaydesk-workspaces"
+src = "rust/workspaces"
+tech = "rust"
+off = "workspaces_per_monitor"
+page = true
+package = "swaydesk-workspaces"
+arch_with = []
+optional = []
+start = "include /usr/share/swaydesk/sway/config.d/50-swaydesk-workspaces.conf"
+unit = true
+  [components.pt-br]
+  name = "Áreas de trabalho por monitor"
+  text = "Com dois monitores ou mais, cada um tem as suas áreas de trabalho de 1 a 9."
+  features = [
+    "`Super`+`1` a `9` e a barra ficam no monitor em uso.",
+    "Ao desconectar um monitor, as janelas dele vão para as áreas do que ficou, e voltam quando ele volta.",
+    "Com um monitor só, nada muda.",
+    "Vale a partir do próximo login; desligue em *Workspaces separados em cada monitor*, nas Configurações, na página Desktop.",
+    "O primeiro monitor é o marcado em *Monitor principal*, no app Telas.",
+    "Fica desligado se o seu config do Sway já fixa áreas de trabalho em saídas.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#areas-por-monitor"
+  start_note = "O trecho é para o Sway puro e também define `Super`+`1` a `9` para ir a uma área e `Super`+`Shift`+`1` a `9` para levar a janela. A sessão do Swaydesk já o inicia. `man swaydesk-workspaces` tem os detalhes."
+  [components.en-us]
+  name = "Workspaces per monitor"
+  text = "With two or more monitors, each one has its own workspaces 1 to 9."
+  features = [
+    "`Super`+`1` to `9` and the bar stay on the monitor in use.",
+    "Unplug a monitor and its windows join the workspaces of the one that stays; they go back when it returns.",
+    "With a single monitor nothing changes.",
+    "It starts at the next login; turn it off with *Separate workspaces on each monitor* in Settings, under Desktop.",
+    "The first monitor is the one marked *Main monitor* in Displays.",
+    "It stays off if your own Sway config already assigns workspaces to outputs.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#workspaces-per-monitor"
+  start_note = "The snippet is for plain Sway and also binds `Super`+`1` to `9` to go to a workspace and `Super`+`Shift`+`1` to `9` to move the window there. The Swaydesk session already starts it. `man swaydesk-workspaces` has the details."
+  [components.es]
+  name = "Espacios de trabajo por monitor"
+  text = "Con dos monitores o más, cada uno tiene sus propios espacios de trabajo del 1 al 9."
+  features = [
+    "`Super`+`1` a `9` y la barra se quedan en el monitor en uso.",
+    "Al desconectar un monitor, sus ventanas pasan a los espacios del que queda, y vuelven cuando regresa.",
+    "Con un solo monitor no cambia nada.",
+    "Empieza en el próximo inicio de sesión; desactívalo con *Espacios de trabajo separados en cada monitor* en Configuración, en la página Escritorio.",
+    "El primer monitor es el marcado como *Monitor principal* en Pantallas.",
+    "Queda desactivado si tu propia configuración de Sway ya asigna espacios de trabajo a salidas.",
+  ]
+  keys = "`Super`+`1`…`9`"
+  guide = "guide/config/#espacios-por-monitor"
+  start_note = "El fragmento es para Sway puro y también asigna `Super`+`1` a `9` para ir a un espacio de trabajo y `Super`+`Shift`+`1` a `9` para mover la ventana. La sesión de Swaydesk ya lo inicia. `man swaydesk-workspaces` tiene los detalles."
+
+[[components]]
 id = "notifications"
 group = "session"
 icon = "bell"
@@ -1821,6 +1943,7 @@ start = ""
     "O estilo em uso, *Claro* ou *Escuro*, aparece marcado na cor de destaque.",
     "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
     "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
+    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; com um tema claro, com um cujo fundo é claro demais para texto branco, ou sem uma cor legível no tema, fica o cinza.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -1847,6 +1970,7 @@ start = ""
     "The style in use, *Light* or *Dark*, is shown selected in the accent color.",
     "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
     "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
+    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; with a light theme, with one whose background is too light for white text, or when the theme's color can't be read, they stay grey.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -1873,6 +1997,7 @@ start = ""
     "El estilo en uso, *Claro* u *Oscuro*, aparece marcado en el color de acento.",
     "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
     "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
+    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; con un tema claro, con uno cuyo fondo es demasiado claro para texto blanco, o si el color del tema no se puede leer, quedan en gris.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
@@ -1961,6 +2086,7 @@ unit = true
     "Um layout que ficou sem resposta, porque o app foi fechado ou a sessão terminou, é desfeito no login, ao plugar ou desplugar uma tela e ao recarregar o Sway.",
     "Cada tela tem uma chave *Adaptive sync (VRR)* e uma de *Tearing*, as duas desligadas por padrão e guardadas no layout. No Sway 1.12 ou mais novo, a de VRR some nas telas que não anunciam suporte.",
     "O *Tearing* só deixa a tela aceitá-lo: a janela também precisa pedir, e só acontece em tela cheia.",
+    "Com dois monitores ou mais, *Monitor principal* escolhe o primeiro das áreas de trabalho por monitor; a escolha só é gravada ao *Aplicar* (ou em *Manter*, se o layout também mudou) e vale a partir do próximo login.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/#monitores"
@@ -1984,6 +2110,7 @@ unit = true
     "A layout left unanswered, because the app was killed or the session ended, is undone at login, when a screen is plugged or unplugged and on a Sway reload.",
     "Each screen has an *Adaptive sync (VRR)* switch and a *Tearing* switch, both off by default and saved in the layout. On Sway 1.12 or later, the VRR switch is hidden for a screen that doesn't announce support.",
     "*Tearing* only lets the screen accept it: the window has to ask too, and it only happens in full screen.",
+    "With two or more monitors, *Main monitor* chooses the first one for the per-monitor workspaces; the choice is saved only on *Apply* (or *Keep*, if the layout changed too) and applies from the next login.",
   ]
   keys = "In the app grid"
   guide = "guide/config/#displays"
@@ -2007,6 +2134,7 @@ unit = true
     "Una disposición que quedó sin respuesta, porque la aplicación se cerró o la sesión terminó, se deshace al iniciar sesión, al conectar o desconectar una pantalla y al recargar Sway.",
     "Cada pantalla tiene un interruptor de *Adaptive sync (VRR)* y uno de *Tearing*, los dos apagados por defecto y guardados en el diseño. En Sway 1.12 o posterior, el de VRR se oculta en las pantallas que no anuncian soporte.",
     "El *Tearing* solo deja que la pantalla lo acepte: la ventana también tiene que pedirlo, y solo ocurre a pantalla completa.",
+    "Con dos monitores o más, *Monitor principal* elige el primero para los espacios de trabajo por monitor; la elección solo se guarda al *Aplicar* (o al *Mantener*, si la distribución también cambió) y vale desde el próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/#pantallas"
@@ -2145,6 +2273,7 @@ start = "bindsym Shift+Print exec swaydesk-capture shot\nbindsym $mod+Shift+r ex
     "Os avisos vêm do *Swaydesk*; o de *Captura de tela* mostra uma miniatura e se ela foi copiada (precisa do wl-clipboard).",
     "Clicar no aviso de *Captura de tela* ou de *Gravação salva*, ou no item dele na central, abre o arquivo no app padrão, se houver.",
     "Uma captura de cada vez: um segundo `Print` enquanto você ainda escolhe a área não faz nada, e a tecla de gravação durante uma gravação só mostra um aviso.",
+    "A gravação usa o codificador H.264 da placa de vídeo onde ele existe; se ele não iniciar, segue pelo processador.",
   ]
   keys = "`Super`+`Shift`+`E`; `Print`"
   guide = "guide/desktop/#screenshots-e-gravação"
@@ -2165,6 +2294,7 @@ start = "bindsym Shift+Print exec swaydesk-capture shot\nbindsym $mod+Shift+r ex
     "Notices come from *Swaydesk*; the *Screenshot* one shows a thumbnail and whether it was copied (needs wl-clipboard).",
     "Clicking the *Screenshot* or *Recording saved* notice, or its center entry, opens the file in its default app, if any.",
     "One capture at a time: a second `Print` while you are still selecting an area does nothing, and the recording key during a recording only shows a notice.",
+    "Recording uses the graphics card's H.264 encoder where there is one; if it fails to start, the processor does the job.",
   ]
   keys = "`Super`+`Shift`+`E`; `Print`"
   guide = "guide/desktop/#screenshots-and-recording"
@@ -2185,6 +2315,7 @@ start = "bindsym Shift+Print exec swaydesk-capture shot\nbindsym $mod+Shift+r ex
     "Los avisos vienen de *Swaydesk*; el de *Captura de pantalla* muestra una miniatura y si se copió (necesita wl-clipboard).",
     "Hacer clic en el aviso de *Captura de pantalla* o de *Grabación guardada*, o en su entrada del centro, abre el archivo en su aplicación predeterminada, si la hay.",
     "Una captura a la vez: un segundo `Print` mientras aún eliges el área no hace nada, y la tecla de grabación durante una grabación solo muestra un aviso.",
+    "La grabación usa el codificador H.264 de la tarjeta gráfica donde existe; si no arranca, sigue con el procesador.",
   ]
   keys = "`Super`+`Shift`+`E`; `Print`"
   guide = "guide/desktop/#capturas-de-pantalla-y-grabación"

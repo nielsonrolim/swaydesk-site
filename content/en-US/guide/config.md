@@ -212,6 +212,14 @@ The easiest way to set up your screens is the **Displays** app, in the app grid.
 
 Each set of monitors (the laptop alone, the laptop with the office monitor…) keeps its own layout in `~/.config/swaydesk/displays.json`, applied by itself when you plug or unplug a screen. With the lid closed and an external monitor on, the laptop screen turns off. The last layout you kept also goes to `~/.config/sway/config.d/90-displays.conf`, read before `99-local.conf`, so an `output` line there wins over it: the profile service applies the layout lines of `99-local.conf` again after every check (start, reload, a new set of screens). Don't edit that file by hand: the next **Keep** rewrites it.
 
+### Workspaces per monitor {#workspaces-per-monitor}
+
+With two or more monitors, each one has its own workspaces 1 to 9. To turn it off, use the *Separate workspaces on each monitor* switch in Settings, under Desktop, or `workspaces_per_monitor = false` under `[enabled]` in `config.toml`. The details are on the [Workspaces per monitor](/en-us/components/workspaces/) page.
+
+### A monitor on the second graphics card {#second-card}
+
+On a computer with two graphics cards, such as an Intel and NVIDIA laptop, a monitor connected to a port of the second card can show up if you put `external_gpu = true` under `[enabled]` in `~/.config/swaydesk/config.toml` and log in again. It is off by default. The card of the internal screen still draws the desktop; the other one may stay awake and use more battery, even without a monitor. If it cannot show the desktop, its monitor stays off, the main screen keeps working and a notification says so.
+
 ## Automatic window arrangement {#auto-tiling}
 
 Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml`, `autotiling` alternates the split between side by side and one above the other with each new window, forming a spiral; `"none"` goes back to manual tiling. Apply with `swaymsg reload`. The same from the terminal: `swaydesk-desktop-config set auto_tiling spiral`. The Sway Tweaks app offers this choice too.
@@ -219,6 +227,12 @@ Off by default. With `auto_tiling = "spiral"` in `~/.config/swaydesk/config.toml
 - The `autotiling` package is the distro's: recommended on Debian and Ubuntu, optional on Arch (`sudo pacman -S autotiling`) and already installed on the ISOs. Without it, the key does nothing but log a warning.
 - With the spiral on, `autotiling` picks the split from the focused window's shape, so a split you chose by hand can be undone at the next window. It doesn't split inside tabbed or stacked groups.
 - If you already have `exec autotiling` in your config, leave `auto_tiling = "none"`; with the spiral on, don't start your own.
+
+To arrange only some workspaces, list them in `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3`, then `swaymsg reload`; `all` goes back to every workspace).
+
+### Main and stack {#main-and-stack}
+
+With `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack`, then `swaymsg reload`), the newest window takes a main area on the left and the others are stacked on the right; the move keys and mouse drags reorder them. It honors `auto_tiling_workspaces`. The details are on the [Main and stack](/en-us/components/main-stack/) page.
 
 ## The dock
 
@@ -282,3 +296,5 @@ With `swaydesk-greeter`, the login screen has its own settings, for the whole ma
 
 - `/etc/swaydesk-greeter/config.toml` takes the accent color and the language, in the same format as the desktop settings (`accent = "#8e44ad"`, `locale = "en_US"`);
 - files in `/etc/swaydesk-greeter/sway.d/*.conf` take Sway commands for the login screen's displays, such as `output eDP-1 scale 1.25`.
+
+The login screen uses the main graphics card only: a monitor connected only to a second card shows no login screen.

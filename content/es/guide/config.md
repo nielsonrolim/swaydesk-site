@@ -212,6 +212,14 @@ La forma más fácil de configurar tus pantallas es la aplicación **Pantallas**
 
 Cada conjunto de monitores (la laptop sola, la laptop con el monitor de la oficina…) guarda su propia disposición en `~/.config/swaydesk/displays.json`, que se aplica sola cuando conectas o desconectas una pantalla. Con la tapa cerrada y un monitor externo encendido, la pantalla de la laptop se apaga. La última disposición que mantuviste también va a `~/.config/sway/config.d/90-displays.conf`, que se lee antes de `99-local.conf`, así que una línea `output` de ahí tiene prioridad: el servicio de perfiles aplica de nuevo las líneas de disposición de `99-local.conf` después de cada comprobación (inicio, recarga, un nuevo conjunto de pantallas). No edites ese archivo a mano: el siguiente **Mantener** lo vuelve a escribir.
 
+### Espacios de trabajo por monitor {#espacios-por-monitor}
+
+Con dos monitores o más, cada uno tiene sus propios espacios del 1 al 9. Para desactivarlo, usa el interruptor *Espacios de trabajo separados en cada monitor* en Configuración, en la página Escritorio, o `workspaces_per_monitor = false` en `[enabled]` del `config.toml`. Los detalles están en la página [Espacios de trabajo por monitor](/es/components/workspaces/).
+
+### Un monitor en la segunda tarjeta gráfica {#segunda-tarjeta}
+
+En una computadora con dos tarjetas gráficas, como un portátil con Intel y NVIDIA, un monitor conectado a un puerto de la segunda tarjeta puede aparecer si pones `external_gpu = true` en `[enabled]` de `~/.config/swaydesk/config.toml` y vuelves a iniciar sesión. Viene desactivado. La tarjeta de la pantalla interna sigue dibujando el escritorio; la otra puede quedar despierta y gastar más batería, incluso sin monitor. Si no puede mostrar el escritorio, su monitor queda apagado, la pantalla principal sigue funcionando y un aviso lo explica.
+
 ## Organización automática de ventanas {#organizacion-automatica}
 
 Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/swaydesk/config.toml`, `autotiling` alterna la división entre lado a lado y una sobre otra con cada ventana nueva, formando una espiral; `"none"` vuelve al mosaico manual. Aplica con `swaymsg reload`. Lo mismo desde la terminal: `swaydesk-desktop-config set auto_tiling spiral`. La aplicación Sway Tweaks también ofrece esta elección.
@@ -219,6 +227,12 @@ Desactivada de forma predeterminada. Con `auto_tiling = "spiral"` en `~/.config/
 - El paquete `autotiling` es el de la distribución: recomendado en Debian y Ubuntu, opcional en Arch (`sudo pacman -S autotiling`) y ya instalado en las ISO. Sin él, la clave no hace más que dejar un aviso en el registro.
 - Con la espiral activada, `autotiling` elige la división según la forma de la ventana enfocada, así que una división elegida a mano puede deshacerse con la siguiente ventana. No divide dentro de grupos en pestañas o apilados.
 - Si ya tienes `exec autotiling` en tu configuración, deja `auto_tiling = "none"`; con la espiral activada, no inicies el tuyo.
+
+Para organizar solo algunos espacios de trabajo, ponlos en `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3` y luego `swaymsg reload`; `all` vuelve a todos).
+
+### Principal y pila {#principal-y-pila}
+
+Con `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack` y luego `swaymsg reload`), la ventana más nueva queda en un área principal a la izquierda y las demás apiladas a la derecha; las teclas de mover y el arrastre con el ratón cambian el orden. Respeta `auto_tiling_workspaces`. Los detalles están en la página [Principal y pila](/es/components/main-stack/).
 
 ## La dock
 
@@ -282,3 +296,5 @@ Con `swaydesk-greeter`, la pantalla de inicio de sesión tiene su propia configu
 
 - `/etc/swaydesk-greeter/config.toml` acepta el color de acento y el idioma, en el mismo formato que la configuración del escritorio (`accent = "#8e44ad"`, `locale = "en_US"`);
 - los archivos de `/etc/swaydesk-greeter/sway.d/*.conf` aceptan comandos de Sway para las pantallas de la pantalla de inicio de sesión, como `output eDP-1 scale 1.25`.
+
+La pantalla de inicio de sesión usa solo la tarjeta gráfica principal: un monitor conectado únicamente a la segunda tarjeta no la muestra.

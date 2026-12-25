@@ -93,7 +93,7 @@ Swaydesk guarda un historial de lo que copias: texto, imágenes y otro contenido
 
 ## Menú de la sesión
 
-`Ctrl`+`Alt`+`Delete`, o el botón de apagado de la barra, abre el menú de la sesión en el centro de la pantalla: **Bloquear**, **Cerrar sesión**, **Suspender**, **Reiniciar** y **Apagar**, también con las teclas `L`, `E`, `S`, `R` y `P`. Las flechas y `Tab` pasan de un botón a otro, y `Esc` o un clic afuera cierra el menú. No hay confirmación: hacer clic en **Apagar** apaga. Cuando una aplicación pide reiniciar o apagar, como el **Reiniciar y actualizar** de la tienda, Swaydesk pregunta antes, con una cuenta regresiva de 60 segundos y un botón para cancelar; si cancelas no se instala nada y la actualización queda descargada.
+`Ctrl`+`Alt`+`Delete`, o el botón de apagado de la barra, abre el menú de la sesión en el centro de la pantalla: **Bloquear**, **Cerrar sesión**, **Suspender**, **Reiniciar** y **Apagar**, también con las teclas `L`, `E`, `S`, `R` y `P`. Las flechas y `Tab` pasan de un botón a otro, y `Esc` o un clic afuera cierra el menú. No hay confirmación: hacer clic en **Apagar** apaga. Cuando una aplicación pide reiniciar o apagar, como el **Reiniciar y actualizar** de la tienda, Swaydesk pregunta antes, con una cuenta regresiva de 60 segundos y un botón para cancelar; si cancelas no se instala nada y la actualización queda descargada. La cuenta regresiva solo avanza con la pantalla encendida y desbloqueada. Si el monitor de la confirmación desaparece, puede que se cancele; pídelo de nuevo.
 
 ## Pantalla de bloqueo e inactividad
 

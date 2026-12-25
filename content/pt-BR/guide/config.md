@@ -212,6 +212,14 @@ O jeito mais fácil de acertar as telas é o app **Telas**, na grade de apps. Ar
 
 Cada conjunto de monitores (o notebook sozinho, o notebook com o monitor do escritório…) guarda o seu layout em `~/.config/swaydesk/displays.json`, aplicado sozinho quando você pluga ou despluga uma tela. Com a tampa fechada e um monitor ligado, a tela do notebook desliga. O último layout mantido também vai para `~/.config/sway/config.d/90-displays.conf`, lido antes do `99-local.conf`, então uma linha `output` de lá vale mais: o serviço de perfis aplica de novo as linhas de layout do `99-local.conf` depois de cada verificação (início, recarga, um novo conjunto de telas). Não edite esse arquivo à mão, porque o próximo **Manter** o regrava.
 
+### Áreas de trabalho por monitor {#areas-por-monitor}
+
+Com dois monitores ou mais, cada um tem as suas áreas de 1 a 9. Para desligar, use a chave *Workspaces separados em cada monitor*, nas Configurações, na página Desktop, ou `workspaces_per_monitor = false` no `[enabled]` do `config.toml`. Os detalhes estão na página [Áreas de trabalho por monitor](/pt-br/components/workspaces/).
+
+### Monitor na segunda placa de vídeo {#segunda-placa}
+
+Num computador com duas placas, como um notebook com Intel e NVIDIA, um monitor ligado a uma porta da segunda placa pode aparecer se você puser `external_gpu = true` no `[enabled]` do `~/.config/swaydesk/config.toml` e entrar de novo. Vem desligado. A placa da tela interna continua a desenhar a área de trabalho; a outra pode ficar acordada e gastar mais bateria, mesmo sem monitor. Se ela não conseguir mostrar a área de trabalho, o monitor dela fica desligado, a tela principal continua funcionando e um aviso explica.
+
 ## Organização automática das janelas {#organizacao-automatica}
 
 Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/config.toml`, o `autotiling` alterna a divisão entre lado a lado e uma sobre a outra a cada janela nova, formando uma espiral; `"none"` volta ao tiling manual. Aplique com `swaymsg reload`. O mesmo pelo terminal: `swaydesk-desktop-config set auto_tiling spiral`. O app Sway Tweaks também faz essa escolha.
@@ -219,6 +227,12 @@ Desligada por padrão. Com `auto_tiling = "spiral"` no `~/.config/swaydesk/confi
 - O pacote `autotiling` é o da distro: recomendado no Debian e no Ubuntu, opcional no Arch (`sudo pacman -S autotiling`) e já instalado nas ISOs. Sem ele, a chave não faz nada além de um aviso no log.
 - Com a espiral ligada, o `autotiling` escolhe a divisão pelo formato da janela em foco, então uma divisão escolhida à mão pode ser desfeita na próxima janela. Dentro de abas e de grupos empilhados ele não divide.
 - Se você já tem `exec autotiling` no seu config, deixe `auto_tiling = "none"`; com a espiral ligada, não inicie o seu.
+
+Para organizar só algumas áreas de trabalho, liste-as em `auto_tiling_workspaces` (`swaydesk-desktop-config set auto_tiling_workspaces 1,3` e depois `swaymsg reload`; `all` volta a todas).
+
+### Principal e pilha {#principal-e-pilha}
+
+Com `auto_tiling = "main-stack"` (`swaydesk-desktop-config set auto_tiling main-stack` e depois `swaymsg reload`), a janela mais nova fica numa área principal à esquerda e as outras empilhadas à direita; as teclas de mover e o arrasto com o mouse mudam a ordem. Respeita o `auto_tiling_workspaces`. Os detalhes estão na página [Principal e pilha](/pt-br/components/main-stack/).
 
 ## A dock
 
@@ -282,3 +296,5 @@ Com o `swaydesk-greeter`, a tela de login tem os próprios ajustes, para a máqu
 
 - `/etc/swaydesk-greeter/config.toml` aceita a cor de destaque e o idioma, no mesmo formato da configuração do desktop (`accent = "#8e44ad"`, `locale = "pt_BR"`);
 - os arquivos `/etc/swaydesk-greeter/sway.d/*.conf` recebem comandos do Sway para as telas da tela de login, como `output eDP-1 scale 1.25`.
+
+A tela de login usa só a placa de vídeo principal: um monitor ligado só à segunda placa não a mostra.
