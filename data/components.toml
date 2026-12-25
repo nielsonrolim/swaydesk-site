@@ -2085,7 +2085,7 @@ unit = true
     "Um layout que ficou sem resposta, porque o app foi fechado ou a sessão terminou, é desfeito no login, ao plugar ou desplugar uma tela e ao recarregar o Sway.",
     "Cada tela tem uma chave *Adaptive sync (VRR)* e uma de *Tearing*, as duas desligadas por padrão e guardadas no layout. No Sway 1.12 ou mais novo, a de VRR some nas telas que não anunciam suporte.",
     "O *Tearing* só deixa a tela aceitá-lo: a janela também precisa pedir, e só acontece em tela cheia.",
-    "Com dois monitores ou mais, *Monitor principal* escolhe o primeiro das áreas de trabalho por monitor; a escolha só é gravada ao *Aplicar* e vale a partir do próximo login.",
+    "Com dois monitores ou mais, *Monitor principal* escolhe o primeiro das áreas de trabalho por monitor; a escolha só é gravada ao *Aplicar* (ou em *Manter*, se o layout também mudou) e vale a partir do próximo login.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/#monitores"
@@ -2109,7 +2109,7 @@ unit = true
     "A layout left unanswered, because the app was killed or the session ended, is undone at login, when a screen is plugged or unplugged and on a Sway reload.",
     "Each screen has an *Adaptive sync (VRR)* switch and a *Tearing* switch, both off by default and saved in the layout. On Sway 1.12 or later, the VRR switch is hidden for a screen that doesn't announce support.",
     "*Tearing* only lets the screen accept it: the window has to ask too, and it only happens in full screen.",
-    "With two or more monitors, *Main monitor* chooses the first one for the per-monitor workspaces; the choice is saved only on *Apply* and applies from the next login.",
+    "With two or more monitors, *Main monitor* chooses the first one for the per-monitor workspaces; the choice is saved only on *Apply* (or *Keep*, if the layout changed too) and applies from the next login.",
   ]
   keys = "In the app grid"
   guide = "guide/config/#displays"
@@ -2133,7 +2133,7 @@ unit = true
     "Una disposición que quedó sin respuesta, porque la aplicación se cerró o la sesión terminó, se deshace al iniciar sesión, al conectar o desconectar una pantalla y al recargar Sway.",
     "Cada pantalla tiene un interruptor de *Adaptive sync (VRR)* y uno de *Tearing*, los dos apagados por defecto y guardados en el diseño. En Sway 1.12 o posterior, el de VRR se oculta en las pantallas que no anuncian soporte.",
     "El *Tearing* solo deja que la pantalla lo acepte: la ventana también tiene que pedirlo, y solo ocurre a pantalla completa.",
-    "Con dos monitores o más, *Monitor principal* elige el primero para los espacios de trabajo por monitor; la elección solo se guarda al *Aplicar* y vale desde el próximo inicio de sesión.",
+    "Con dos monitores o más, *Monitor principal* elige el primero para los espacios de trabajo por monitor; la elección solo se guarda al *Aplicar* (o al *Mantener*, si la distribución también cambió) y vale desde el próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/#pantallas"
