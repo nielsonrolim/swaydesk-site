@@ -144,6 +144,8 @@ La pantalla de inicio de sesión propia de Swaydesk es opcional si ya tienes una
 | `swaydesk-greeter` | La pantalla de inicio de sesión de Swaydesk, sobre greetd: opcional con otro gestor de inicio de sesión, necesaria para un inicio de sesión gráfico sin uno |
 | `swaydesk-archive-keyring` | Solo Debian, Ubuntu y Mint: la clave y el repositorio, siempre al día |
 
-Los paquetes son de la versión 0.2.3, estable: mira las [notas de la versión](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.3) y el [registro de cambios](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). Las versiones nuevas llegan como actualizaciones: en Debian y Ubuntu con `sudo apt upgrade`, `sudo apt full-upgrade` o la tienda de aplicaciones (GNOME Software), no con `apt-get upgrade`, que retiene los paquetes que añade una versión nueva; en Arch con un `sudo pacman -Syu` completo.
+Los paquetes son de la versión 0.2.4, estable: mira las [notas de la versión](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.4) y el [registro de cambios](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). Las versiones nuevas llegan como actualizaciones: en Debian y Ubuntu con `sudo apt upgrade`, `sudo apt full-upgrade` o la tienda de aplicaciones (GNOME Software), no con `apt-get upgrade`, que retiene los paquetes que añade una versión nueva; en Arch con un `sudo pacman -Syu` completo.
+
+**Si estás en la 0.2.3 o en una versión anterior, actualiza:** la 0.2.4 corrige un problema por el que los menús y las ventanas emergentes de Swaydesk podían recibir lo que escribías en la pantalla de bloqueo, incluida la contraseña. Cierra la sesión y vuelve a entrar después de actualizar.
 
 El código fuente está en GitHub: [github.com/nielsonrolim/swaydesk](https://github.com/nielsonrolim/swaydesk).

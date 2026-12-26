@@ -51,6 +51,7 @@ unit = false
   ]
   keys = "No dwm, `Alt`+`B` mostra ou esconde a barra"
   guide = "guide/desktop/#a-barra"
+  note = "A bandeja não desenha ícones XPM, TIFF, TGA ou PNM."
   start_note = "A linha é para o Sway puro; tire o bloco `bar { }` da sua config para não ficar com duas barras. Na sessão do Swaydesk, a barra já vem ligada."
   [components.en-us]
   name = "Top bar"
@@ -64,6 +65,7 @@ unit = false
   ]
   keys = "In the dwm profile, `Alt`+`B` shows or hides the bar"
   guide = "guide/desktop/#the-bar"
+  note = "The tray doesn't draw XPM, TIFF, TGA or PNM icons."
   start_note = "The line is for plain Sway; remove the `bar { }` block from your config so you don't get two bars. The Swaydesk session already starts it."
   [components.es]
   name = "Barra superior"
@@ -77,6 +79,7 @@ unit = false
   ]
   keys = "En el perfil dwm, `Alt`+`B` muestra u oculta la barra"
   guide = "guide/desktop/#la-barra"
+  note = "La bandeja no dibuja iconos XPM, TIFF, TGA ni PNM."
   start_note = "La línea es para Sway puro; quita el bloque `bar { }` de tu configuración para no tener dos barras. La sesión de Swaydesk ya la inicia."
 
 [[components]]

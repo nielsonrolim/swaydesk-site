@@ -31,6 +31,10 @@ greetd goes back to `/etc/greetd/config.toml` on the next boot. If you used GDM 
 
 Yes, once, on Debian 13. Its gnome-keyring 48 creates the keyring on the first login but doesn't make it available to apps; Swaydesk reopens it, and to do that it shows a notice and asks for your login password once. After that, the keyring unlocks on its own. Ubuntu 26.04 and Arch don't ask. See [the first steps](/en-us/guide/first-steps/#what-the-first-login-sets-up).
 
+### Should I update to 0.2.4? {#update-0-2-4}
+
+Yes. Before 0.2.4, if the session menu, the app grid, the dock's menu, the clipboard list, the screenshot panel, the window switcher or a bar popup was open when the screen locked, it could receive what was typed there, your password included, and act on it. Update (`sudo apt upgrade` or `sudo pacman -Syu`), then log out and back in. The fix covers Swaydesk's own windows, its launcher and its region selection; menus of other programs, other launchers and a lock command of your own aren't covered.
+
 ## Screen and power
 
 ### The screen stays black after turning off when idle
@@ -39,7 +43,7 @@ Press `Super`+`Shift`+`O`: it turns the screens back on, even while locked.
 
 ### Where did my Waybar changes go? {#waybar-changes}
 
-Since 0.2.4, the Swaydesk session uses its own bar, `swaydesk-topbar`, which doesn't read Waybar's `config.jsonc` or `style.css`, and there is no option to go back to Waybar. Items turned off in Settings, under Desktop, or in `[enabled.bar]` stay off. Waybar stays installed but unused; if you don't use it elsewhere, you can remove it with `sudo apt remove waybar` or `sudo pacman -Rs waybar`.
+Since 0.2.4, the Swaydesk session uses its own bar, `swaydesk-topbar`, which doesn't read Waybar's `config.jsonc` or `style.css`, and there is no option to go back to Waybar. Items turned off in Settings, under Desktop, or in `[enabled.bar]` stay off. The new bar starts at the first login after the update. Waybar stays installed but unused. If you use it elsewhere on Debian, Ubuntu or Mint, run `sudo apt-mark manual waybar`, or `apt autoremove` may remove it; if you don't, you can remove it with `sudo apt remove waybar` or `sudo pacman -Rs waybar`.
 
 ### After the monitor goes off and on, no window takes the keyboard {#no-window-has-the-keyboard}
 

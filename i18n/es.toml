@@ -209,7 +209,7 @@ other = "En Arch, pacman no instala las dependencias opcionales; las habituales,
 other = "Funciona como una unidad de usuario de systemd, que se reinicia si falla, y no hace nada dentro de la sesión de Swaydesk. Pon el include después del <code>set $mod</code> de tu config. Sin una sesión de usuario de systemd, usa en su lugar la línea exec del último comentario del archivo."
 
 [comp_start_by_waybar]
-other = "Se abre desde su módulo de Waybar, justo abajo."
+other = "En la sesión de Swaydesk, su barra ya lo muestra. En tu propia Waybar, usa el módulo de abajo."
 
 [comp_waybar_lead]
 other = "En <code>~/.config/waybar/config.jsonc</code>, añade <code>\"{{ .module }}\"</code> a <code>modules-left</code>, <code>modules-center</code> o <code>modules-right</code>, y pega el módulo de este archivo junto a tus otros módulos:"
