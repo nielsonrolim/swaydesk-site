@@ -9,7 +9,7 @@ Cada pieza de Swaydesk es un programa propio, con el mismo aspecto y el mismo co
 
 ## La barra
 
-La barra está en la parte superior de cada monitor. Los espacios de trabajo del 1 al 9 están a la izquierda, y los vacíos aparecen atenuados. El clima y el reloj están en el centro, y los iconos del sistema, a la derecha.
+La barra es la propia de Swaydesk (`swaydesk-topbar`). Si falla, vuelve a abrirse sola, y una notificación avisa si sigue pasando. La barra está en la parte superior de cada monitor. Los espacios de trabajo del 1 al 9 están a la izquierda, y los vacíos aparecen atenuados. El clima y el reloj están en el centro, y los iconos del sistema, a la derecha.
 
 Los iconos abren ventanas emergentes justo debajo de la barra. Abrir una cierra cualquier otra, y se cierra al hacer clic otra vez en el icono, al presionar `Esc`, al hacer clic afuera o al cambiar de espacio de trabajo. Pasa el puntero sobre un icono para ver un resumen rápido.
 

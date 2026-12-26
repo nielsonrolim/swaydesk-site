@@ -173,7 +173,7 @@ other = "Instalar"
 other = "Iniciarlo en Sway puro"
 
 [comp_waybar]
-other = "En Waybar"
+other = "En tu propia Waybar"
 
 [comp_shortcuts]
 other = "Atajos"

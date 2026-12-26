@@ -173,7 +173,7 @@ other = "Install"
 other = "Start it on plain Sway"
 
 [comp_waybar]
-other = "In Waybar"
+other = "In your own Waybar"
 
 [comp_shortcuts]
 other = "Shortcuts"

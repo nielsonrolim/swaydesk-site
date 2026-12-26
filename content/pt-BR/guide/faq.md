@@ -37,20 +37,13 @@ Sim, uma vez, no Debian 13. O gnome-keyring 48 dele cria o chaveiro no primeiro 
 
 Aperte `Super`+`Shift`+`O`: o atalho liga as telas de novo, mesmo com a tela bloqueada.
 
-### A barra não voltou depois que o monitor foi desligado e ligado {#barra-nao-voltou}
+### Para onde foram as minhas mudanças na Waybar? {#mudancas-na-waybar}
 
-É uma limitação conhecida, que a 0.2.2 também tem. Saia da sessão e entre de novo, ou reinicie só a barra, num terminal:
-
-```sh
-/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
-/usr/lib/swaydesk/sway-waybar restart       # Arch
-```
-
-No Debian 13, ela muitas vezes volta sozinha depois de cerca de um minuto.
+Desde a 0.2.4, a sessão do Swaydesk usa a própria barra, a `swaydesk-topbar`, que não lê o `config.jsonc` nem o `style.css` da Waybar, e não há opção para voltar à Waybar. Os itens desligados nas Configurações, na página Desktop, ou em `[enabled.bar]` continuam desligados. A Waybar continua instalada, sem uso; se você não a usa em outro lugar, pode removê-la com `sudo apt remove waybar` ou `sudo pacman -Rs waybar`.
 
 ### Depois de desligar e ligar o monitor, nenhuma janela responde ao teclado {#teclado-sem-janela}
 
-Pode acontecer quando o monitor é desligado e ligado com um menu, um popup ou o alternador de janelas aberto. Clique numa janela para continuar a digitar; se não bastar, vá a outra área de trabalho e volte. É uma limitação conhecida, que a 0.2.2 também tem.
+Pode acontecer quando o monitor é desligado e ligado com um menu, um popup ou o alternador de janelas aberto. Clique numa janela para continuar a digitar; se não bastar, vá a outra área de trabalho e volte. É uma limitação conhecida, que a 0.2.3 também tem.
 
 ### As teclas de brilho não fazem nada
 

@@ -37,20 +37,13 @@ Sí, una vez, en Debian 13. Su gnome-keyring 48 crea el llavero en el primer ini
 
 Presiona `Super`+`Shift`+`O`: vuelve a encender las pantallas, incluso con la sesión bloqueada.
 
-### La barra no volvió después de apagar y encender el monitor {#la-barra-no-volvio}
+### ¿Qué pasó con mis cambios en Waybar? {#cambios-en-waybar}
 
-Es una limitación conocida, que la 0.2.2 también tiene. Cierra la sesión y vuelve a iniciarla, o reinicia solo la barra, en una terminal:
-
-```sh
-/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
-/usr/lib/swaydesk/sway-waybar restart       # Arch
-```
-
-En Debian 13, muchas veces vuelve sola después de cerca de un minuto.
+Desde la 0.2.4, la sesión de Swaydesk usa su propia barra, `swaydesk-topbar`, que no lee el `config.jsonc` ni el `style.css` de Waybar, y no hay opción para volver a Waybar. Los elementos desactivados en Configuración, en la página Escritorio, o en `[enabled.bar]` siguen desactivados. Waybar queda instalada, sin uso; si no la usas en otra parte, puedes quitarla con `sudo apt remove waybar` o `sudo pacman -Rs waybar`.
 
 ### Después de apagar y encender el monitor, ninguna ventana responde al teclado {#teclado-sin-ventana}
 
-Puede pasar cuando el monitor se apaga y se enciende con un menú, una ventana emergente o el selector de ventanas abierto. Haz clic en una ventana para seguir escribiendo; si no basta, ve a otro espacio de trabajo y vuelve. Es una limitación conocida, que la 0.2.2 también tiene.
+Puede pasar cuando el monitor se apaga y se enciende con un menú, una ventana emergente o el selector de ventanas abierto. Haz clic en una ventana para seguir escribiendo; si no basta, ve a otro espacio de trabajo y vuelve. Es una limitación conocida, que la 0.2.3 también tiene.
 
 ### Las teclas de brillo no hacen nada
 

@@ -113,7 +113,7 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instale o Swaydesk junto com duas partes do PipeWire. `pipewire-jack`: a Waybar e o gravador de tela precisam de uma biblioteca JACK, e esta leva o JACK pelo PipeWire; se você já usa o `jack2`, fique com ele e tire este do comando. `pipewire-pulse`: o popup de áudio, a gravação de tela com som e a maioria dos apps falam PulseAudio, e este leva isso pelo PipeWire; se você usa o PulseAudio de verdade, tire este." >}}
+{{< step text="Instale o Swaydesk junto com duas partes do PipeWire. `pipewire-jack`: o gravador de tela precisa de uma biblioteca JACK, e esta leva o JACK pelo PipeWire; se você já usa o `jack2`, fique com ele e tire este do comando. `pipewire-pulse`: o popup de áudio, a gravação de tela com som e a maioria dos apps falam PulseAudio, e este leva isso pelo PipeWire; se você usa o PulseAudio de verdade, tire este." >}}
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /step >}}
 {{< /steps >}}

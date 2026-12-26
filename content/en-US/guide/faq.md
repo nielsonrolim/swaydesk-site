@@ -37,20 +37,13 @@ Yes, once, on Debian 13. Its gnome-keyring 48 creates the keyring on the first l
 
 Press `Super`+`Shift`+`O`: it turns the screens back on, even while locked.
 
-### The bar didn't come back after the monitor went off and on {#bar-did-not-come-back}
+### Where did my Waybar changes go? {#waybar-changes}
 
-This is a known limitation, which 0.2.2 has too. Log out and back in, or restart only the bar, in a terminal:
-
-```sh
-/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
-/usr/lib/swaydesk/sway-waybar restart       # Arch
-```
-
-On Debian 13, it often comes back by itself after about a minute.
+Since 0.2.4, the Swaydesk session uses its own bar, `swaydesk-topbar`, which doesn't read Waybar's `config.jsonc` or `style.css`, and there is no option to go back to Waybar. Items turned off in Settings, under Desktop, or in `[enabled.bar]` stay off. Waybar stays installed but unused; if you don't use it elsewhere, you can remove it with `sudo apt remove waybar` or `sudo pacman -Rs waybar`.
 
 ### After the monitor goes off and on, no window takes the keyboard {#no-window-has-the-keyboard}
 
-This can happen when the monitor goes off and on with a menu, popup or the window switcher open. Click a window to go on typing; if that isn't enough, switch to another workspace and back. This is a known limitation, which 0.2.2 has too.
+This can happen when the monitor goes off and on with a menu, popup or the window switcher open. Click a window to go on typing; if that isn't enough, switch to another workspace and back. This is a known limitation, which 0.2.3 has too.
 
 ### The brightness keys do nothing
 

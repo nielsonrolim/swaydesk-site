@@ -9,7 +9,7 @@ Each piece of Swaydesk is its own program, with the same look and the same accen
 
 ## The bar
 
-The bar sits at the top of each monitor. Workspaces 1 to 9 are on the left, and the empty ones are dimmed. The weather and the clock are in the middle, and the system icons are on the right.
+The bar is Swaydesk's own (`swaydesk-topbar`). If it crashes, it opens again by itself, and a notification tells you if that keeps happening. The bar sits at the top of each monitor. Workspaces 1 to 9 are on the left, and the empty ones are dimmed. The weather and the clock are in the middle, and the system icons are on the right.
 
 The icons open popups right under the bar. Opening one closes any other, and clicking the icon again, pressing `Esc`, clicking outside or switching workspaces closes it. Hover over an icon for a quick summary.
 
