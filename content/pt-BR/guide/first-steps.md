@@ -32,6 +32,8 @@ Ela roda sobre o greetd. No Debian e no Ubuntu, o greetd se liga sozinho só qua
 sudo apt install swaydesk-greeter
 ```
 
+Antes, tenha o pacote `swaydesk-desktop` instalado: ele traz a sessão do Swaydesk, e sem ele esta tela pré-seleciona outra sessão.
+
 Depois, troque. Com o GDM no Debian e no Ubuntu, use [os comandos para o GDM](#gdm). Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, não testamos a troca nem a volta, e voltar só com o `systemctl` pode deixar o computador apenas com o login em texto: recomendamos manter a tela de login que você tem. No Arch, com [o repositório adicionado](/pt-br/install/#arch), os comandos são estes, que não testamos (com `sddm` ou `lightdm` no lugar de `gdm`, se for o seu):
 
 ```
@@ -46,7 +48,7 @@ Para voltar à tela de login de antes: com o GDM no Debian ou no Ubuntu, use [os
 
 #### GDM no Debian e no Ubuntu {#gdm}
 
-Estes comandos foram testados no Debian 13 e no Ubuntu 26.04. Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Antes de remover o `swaydesk-greeter`, volte ao GDM com os comandos abaixo, ou o computador pode ficar sem tela de login gráfica. Para voltar, o pacote `gdm3` precisa continuar instalado. Antes, tenha o pacote `swaydesk-desktop` instalado: ele traz a sessão do Swaydesk, e sem ele esta tela oferece o GNOME. Para trocar para a tela de login do Swaydesk, rode estes e reinicie:
+Estes comandos foram testados no Debian 13 e no Ubuntu 26.04. Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Antes de remover o `swaydesk-greeter`, volte ao GDM com os comandos abaixo, ou o computador pode ficar sem tela de login gráfica. Para voltar, o pacote `gdm3` precisa continuar instalado. Antes, tenha o pacote `swaydesk-desktop` instalado: ele traz a sessão do Swaydesk, e sem ele esta tela pré-seleciona outra sessão. Para trocar para a tela de login do Swaydesk, rode estes e reinicie:
 
 ```
 sudo apt install swaydesk-greeter &&
@@ -55,7 +57,7 @@ sudo systemctl enable greetd &&
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**Para voltar ao GDM no Debian 13**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema. Ele também pode mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que também não é problema.
+**Para voltar ao GDM no Debian 13**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema. Ele também pode mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que também não é problema. Se aparecer qualquer outro erro, rode o comando de novo antes de reiniciar.
 
 ```
 sudo systemctl disable greetd
