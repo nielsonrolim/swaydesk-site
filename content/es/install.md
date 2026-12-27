@@ -35,6 +35,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "2527bebb378c926e631fb367f2ccb18120cea26617c3a90b859c633cb2845700  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
+<p class="distro__note">En Debian con GDM, cambiar a la pantalla de inicio de sesión de Swaydesk solo con <code>systemctl</code> no dura: mira <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
 {{< /distro >}}
 {{< distro id="debian-testing" name="Debian testing" >}}
 <p class="distro__note">Rolling release: Swaydesk se prueba en ella en cada versión, pero las actualizaciones de la propia distribución pueden requerir correcciones después.</p>
@@ -64,6 +65,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "0fa0971606384baf62a634376006c5b01e52a095795f88c730dc8e07104cb664  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
+<p class="distro__note">En Debian con GDM, cambiar a la pantalla de inicio de sesión de Swaydesk solo con <code>systemctl</code> no dura: mira <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a> (probados en Debian 13, no en testing).</p>
 {{< /distro >}}
 {{< distro id="ubuntu" name="Ubuntu 26.04 / Mint 27" >}}
 <p class="distro__note">No hay ISO de Swaydesk para Ubuntu ni para Linux Mint: en una instalación desde cero, instala primero Ubuntu 26.04 o Linux Mint 27 y luego sigue estos pasos.</p>
@@ -94,21 +96,18 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
 
-**En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.** Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, ejecuta estos tres comandos y reinicia; el último la mantiene cuando `gdm3` se reinstala o se reconfigura:
-
-```sh
+<p id="gdm-login"><strong>En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, ejecuta estos tres comandos y reinicia; el último la mantiene cuando <code>gdm3</code> se reinstala o se reconfigura:</p>
+{{< cmd >}}
 sudo systemctl disable gdm3
 sudo systemctl enable greetd
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
-```
-
-Para volver a GDM más adelante, ejecuta estos y reinicia:
-
-```sh
+{{< /cmd >}}
+<p>Para volver a GDM más adelante, ejecuta estos y reinicia:</p>
+{{< cmd >}}
 sudo systemctl disable greetd
 echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo systemctl enable gdm3
-```
+{{< /cmd >}}
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}

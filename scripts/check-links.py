@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""Checks the site's internal links in the built HTML. Usage: check-links.py public
+"""Checks the site's internal links, and the text for raw Markdown, in the built HTML. Usage: check-links.py public
 
 - Every href and src starting with "/" must point to a file in the output folder (a folder counts if it has an
   index.html).
 - An #anchor on a page link ("/es/guide/config/#pantallas", "#los-paquetes") must be an id on that page.
 - A page under /<lang>/ links only to its own language: an <a> to another language's pages is an error, except
   the language switcher's links, which carry hreflang.
+- No "**", backtick or "](" in the visible text (outside <code>, <pre> and the like): that's Markdown Hugo didn't
+  render, as inside a shortcode that prints its inner text as it is.
 - A missing or empty output folder is an error (the build failed), never a pass.
 """
 import html.parser
 import pathlib
+import re
 import sys
 import urllib.parse
 
 LANGS = ("pt-br", "en-us", "es")
+LITERAL = ("code", "pre", "kbd", "script", "style", "textarea")  # where those characters are meant
+RAW_MARKDOWN = re.compile(r"\*\*|`|\]\(")
 
 
 class Links(html.parser.HTMLParser):
@@ -21,8 +26,19 @@ class Links(html.parser.HTMLParser):
         super().__init__()
         self.found = []  # (tag, link, has hreflang)
         self.ids = set()
+        self.raw = []  # text with Markdown left in it
+        self.literal = 0
+
+    def handle_data(self, data):
+        if not self.literal and RAW_MARKDOWN.search(data):
+            self.raw.append(" ".join(data.split())[:80])
+
+    def handle_endtag(self, tag):
+        if tag in LITERAL and self.literal:
+            self.literal -= 1
 
     def handle_starttag(self, tag, attrs):
+        self.literal += tag in LITERAL
         attrs = dict(attrs)
         if attrs.get("id"):
             self.ids.add(attrs["id"])
@@ -59,6 +75,8 @@ def target_of(root, page, link):
 
 def problems(root, page):
     lang = page.relative_to(root).parts[0]
+    for text in parse(page).raw:
+        yield f"raw Markdown: {text}"
     for tag, link, has_hreflang in parse(page).found:
         target = target_of(root, page, link)
         if target is None:

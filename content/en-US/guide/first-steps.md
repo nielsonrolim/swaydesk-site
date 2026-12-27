@@ -26,17 +26,56 @@ Swaydesk also has a login screen of its own, the `swaydesk-greeter` package, wit
 - after the password, it asks whatever else the system needs, such as a code or a new password when the old one has expired;
 - it uses the system keyboard layout and language, and has suspend, restart and shut down buttons.
 
-It runs on top of greetd. On Debian and Ubuntu, greetd only turns itself on when the machine has no other login screen; with GDM, SDDM or LightDM, nothing changes until you switch:
+It runs on top of greetd. On Debian and Ubuntu, greetd only turns itself on when the machine has no other login screen; with GDM, SDDM or LightDM, nothing changes until you switch. Install it first:
 
 ```
 sudo apt install swaydesk-greeter
-sudo systemctl disable gdm      # or sddm, or lightdm
+```
+
+Then switch. With GDM on Debian and Ubuntu, use [the commands for GDM](#gdm). With SDDM or LightDM on Debian, Ubuntu or Mint, we haven't tested the switch or the way back, and going back with `systemctl` alone may leave the computer with only a text login: we recommend keeping the login screen you have. On Arch, these are the commands, which we haven't tested (with `sddm` or `lightdm` in place of `gdm`, if that's yours):
+
+```
+sudo systemctl disable gdm
 sudo systemctl enable greetd
 ```
 
 On Arch, pacman doesn't enable services: after installing, run `sudo systemctl enable greetd`. On every distro, the sessions you open from this login screen use the package's own PAM service, `/etc/pam.d/swaydesk-greeter`, which also unlocks your keyring when you log in. If you customized `/etc/pam.d/greetd` (a fingerprint reader, a security key), make that change in `/etc/pam.d/swaydesk-greeter`.
 
-To go back to the login screen you had, disable greetd and enable the other one (`sudo systemctl disable greetd` and `sudo systemctl enable gdm`, for example). See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
+To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the commands for GDM](#gdm), not just `systemctl`. On Arch (not tested), run `sudo systemctl disable greetd`, enable the old one again (`sudo systemctl enable gdm`, `sddm` or `lightdm`) and restart. With SDDM or LightDM on Debian, Ubuntu or Mint, the way back isn't tested, and `systemctl` alone may leave only a text login. See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
+
+#### GDM on Debian and Ubuntu {#gdm}
+
+These commands were tested on Debian 13 and Ubuntu 26.04. With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. Before you remove `swaydesk-greeter`, go back to GDM with the commands below, or the computer may be left without a graphical login screen. To switch to Swaydesk's login screen, run these and restart:
+
+```
+sudo apt install swaydesk-greeter &&
+sudo systemctl disable gdm3 &&
+sudo systemctl enable greetd &&
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+**To go back to GDM on Debian 13**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless. It may also print `invoke-rc.d: initscript gdm3, action "reload" failed.`, just as harmless.
+
+```
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo dpkg-reconfigure gdm3
+```
+
+**To go back to GDM on Ubuntu**, run these and restart:
+
+```
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
+**Only a text login on Debian?** If, after switching between GDM and Swaydesk's login screen, the computer starts with just a text login, log in there with your user name and password, run these to get GDM back and then `sudo reboot`:
+
+```
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo dpkg-reconfigure gdm3
+```
 
 ## What you'll see
 

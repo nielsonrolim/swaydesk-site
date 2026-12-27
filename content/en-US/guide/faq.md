@@ -17,7 +17,9 @@ Log in to your other session (GNOME, KDE or whatever you have) and look for the 
 
 ### How do I go back to the login screen I used before?
 
-Without removing the `swaydesk-greeter` package:
+With GDM on Debian or Ubuntu, don't rely on `systemctl` alone: use [the commands for GDM](/en-us/guide/first-steps/#gdm), which also repair a Debian computer that starts with only a text login. On Arch (not tested), disable greetd, enable your old login screen again with `systemctl` and restart. With SDDM or LightDM on Debian, Ubuntu or Mint, the way back isn't tested, and `systemctl` alone may leave only a text login.
+
+Only if you keep greetd and want its previous greeter back, without removing the `swaydesk-greeter` package:
 
 ```
 sudo mkdir -p /etc/systemd/system/greetd.service.d
@@ -25,7 +27,12 @@ sudo ln -s /dev/null /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
 sudo systemctl daemon-reload
 ```
 
-greetd goes back to `/etc/greetd/config.toml` on the next boot. If you used GDM or SDDM, disable greetd and enable the other one again with `systemctl`.
+greetd goes back to `/etc/greetd/config.toml` on the next boot. To undo it:
+
+```
+sudo rm /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
+sudo systemctl daemon-reload
+```
 
 ### The session asked for my keyring password on the first login. Is that normal?
 

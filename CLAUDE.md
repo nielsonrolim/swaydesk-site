@@ -51,7 +51,8 @@ python3 -I -m unittest discover -s scripts -p 'test_*.py'
 - `--panicOnWarning` turns any Hugo warning (a missing page, a bad shortcode) into a failure.
 - `check-links.py` checks that every root-relative `href`/`src` (starting with `/`) in `public/` points to a
   file that exists, that every `#anchor` on a page link is an id on that page, and that a page links only to its
-  own language (the switcher's links, with `hreflang`, are the exception). Relative and external links aren't
+  own language (the switcher's links, with `hreflang`, are the exception), and that no page shows raw Markdown
+  (`**`, a backtick or `](` outside code: `distro.html` prints its inner text as it is). Relative and external links aren't
   checked: open those by hand when you change them. A missing or empty `public/` fails it (a failed build).
 - `check-layout.py` opens Install and three component pages (dock, greeter, screenshot) in the three languages
   in a headless Chrome at 1200 and 390 px, clicks every distro tab, and fails when a panel opens at a different
