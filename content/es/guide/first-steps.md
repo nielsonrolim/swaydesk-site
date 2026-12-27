@@ -26,15 +26,19 @@ Swaydesk también tiene una pantalla de inicio de sesión propia, el paquete `sw
 - después de la contraseña, pide lo que el sistema necesite, como un código o una contraseña nueva cuando la anterior venció;
 - usa la distribución del teclado y el idioma del sistema, y tiene botones para suspender, reiniciar y apagar.
 
-Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo cuando la computadora no tiene otra pantalla de inicio de sesión; con GDM, SDDM o LightDM, nada cambia hasta que hagas el cambio. Primero, instálala:
+Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo cuando la computadora no tiene otra pantalla de inicio de sesión; con GDM, SDDM o LightDM, nada cambia hasta que hagas el cambio. Antes, ten instalado el paquete `swaydesk-desktop` ([cómo instalarlo](/es/install/)): trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión:
+
+```
+sudo apt install swaydesk-desktop
+```
+
+Después, instala la pantalla de inicio de sesión:
 
 ```
 sudo apt install swaydesk-greeter
 ```
 
-Antes, ten instalado el paquete `swaydesk-desktop`: trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión.
-
-Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con SDDM o LightDM en Debian, Ubuntu o Mint, no probamos el cambio ni la vuelta, y volver solo con `systemctl` puede dejar la computadora solo con el inicio de sesión en texto: recomendamos conservar la pantalla de inicio de sesión que tienes. En Arch, con [el repositorio agregado](/es/install/#arch), los comandos son estos, que no probamos (con `sddm` o `lightdm` en lugar de `gdm`, si es el tuyo):
+Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con SDDM o LightDM en Debian, Ubuntu o Mint, no probamos el cambio ni la vuelta, y volver solo con `systemctl` puede dejar la computadora solo con el inicio de sesión en texto: recomendamos conservar la pantalla de inicio de sesión que tienes. En Arch, con [el repositorio agregado](/es/install/#arch), los comandos son estos, que no probamos (con `sddm` o `lightdm` en lugar de `gdm`, si es el tuyo; sin otra pantalla de inicio de sesión, omite la línea del `disable`):
 
 ```
 sudo pacman -Syu swaydesk-greeter &&
@@ -42,13 +46,13 @@ sudo systemctl disable gdm &&
 sudo systemctl enable greetd
 ```
 
-En Arch, pacman no activa servicios: después de instalar, ejecuta `sudo systemctl enable greetd`. En todas las distribuciones, las sesiones que abres desde esta pantalla de inicio de sesión usan el servicio PAM propio del paquete, `/etc/pam.d/swaydesk-greeter`, que también desbloquea tu llavero cuando inicias sesión. Si personalizaste `/etc/pam.d/greetd` (un lector de huellas, una llave de seguridad), haz ese cambio en `/etc/pam.d/swaydesk-greeter`.
+Si alguno se detiene con un error, no reinicies antes de activar de nuevo la pantalla de inicio de sesión anterior (`sudo systemctl enable gdm`, `sddm` o `lightdm`). En Arch, pacman no activa servicios: después de instalar, ejecuta `sudo systemctl enable greetd`. En todas las distribuciones, las sesiones que abres desde esta pantalla de inicio de sesión usan el servicio PAM propio del paquete, `/etc/pam.d/swaydesk-greeter`, que también desbloquea tu llavero cuando inicias sesión. Si personalizaste `/etc/pam.d/greetd` (un lector de huellas, una llave de seguridad), haz ese cambio en `/etc/pam.d/swaydesk-greeter`.
 
 Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o Ubuntu, usa [los comandos para GDM](#gdm), no solo `systemctl`. En Arch (no probado), ejecuta `sudo systemctl disable greetd`, activa de nuevo la anterior (`sudo systemctl enable gdm`, `sddm` o `lightdm`) y reinicia. Con SDDM o LightDM en Debian, Ubuntu o Mint, la vuelta no está probada, y solo con `systemctl` puede quedar únicamente el inicio de sesión en texto. Mira también las [preguntas frecuentes](/es/guide/faq/#cómo-vuelvo-a-la-pantalla-de-inicio-de-sesión-que-usaba-antes).
 
 #### GDM en Debian y Ubuntu {#gdm}
 
-Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica. Para volver, el paquete `gdm3` debe seguir instalado. Antes, ten instalado el paquete `swaydesk-desktop`: trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia:
+Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica. Para volver, el paquete `gdm3` debe seguir instalado. Antes, ten instalado el paquete `swaydesk-desktop`: trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia. Si alguno se detiene con un error, no reinicies antes de volver a GDM con los comandos de más abajo:
 
 ```
 sudo apt install swaydesk-greeter &&
@@ -65,7 +69,7 @@ echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo dpkg-reconfigure gdm3
 ```
 
-**Para volver a GDM en Ubuntu**, ejecuta estos y reinicia:
+**Para volver a GDM en Ubuntu**, ejecuta estos y reinicia. Si el último comando muestra un error, no reinicies: ejecuta `sudo apt install gdm3` y después estos de nuevo.
 
 ```
 sudo systemctl disable greetd
