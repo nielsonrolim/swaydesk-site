@@ -17,19 +17,17 @@ packages = "0.2.4"
 sums = "SHA256SUMS"
 
 [debian]
-tag = "v0.2.3"
 published = true
 name = "Debian 13"
-file = "swaydesk-0.2.3-debian13-amd64.iso"
+file = "swaydesk-0.2.4-debian13-amd64.iso"
 size = "1.8 GB"
-sha256 = "2a8e60b025f5f6d71ef60e43e7466931e91ab45970a27c17223ad6cb59abd510"
+sha256 = "7a5b5c17134c7b987a73eb2a0051552bbd582da38feaade8442986be23e0c15c"
 secure_boot = true
 
 [arch]
-tag = "v0.2.3"
 published = true
 name = "Arch Linux"
-file = "swaydesk-0.2.3-arch-x86_64.iso"
+file = "swaydesk-0.2.4-arch-x86_64.iso"
 size = "1.8 GB"
-sha256 = "d8cf9931909f39a4e3f66899c581cd48ef39be0e945eef41ef01c3ecb9f6fb58"
+sha256 = "4dc81ec6cfa7fbce1d72b5a97928797400dec1612d0289944479cbd51aa7e2f4"
 secure_boot = false
