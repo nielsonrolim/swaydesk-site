@@ -94,21 +94,18 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
 
-**En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.** Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, ejecuta estos tres comandos y reinicia; el último la mantiene cuando `gdm3` se reinstala o se reconfigura:
-
-```sh
+<p id="gdm-login"><strong>En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, ejecuta estos tres comandos y reinicia; el último la mantiene cuando <code>gdm3</code> se reinstala o se reconfigura:</p>
+{{< cmd >}}
 sudo systemctl disable gdm3
 sudo systemctl enable greetd
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
-```
-
-Para volver a GDM más adelante, ejecuta estos y reinicia:
-
-```sh
+{{< /cmd >}}
+<p>Para volver a GDM más adelante, ejecuta estos y reinicia:</p>
+{{< cmd >}}
 sudo systemctl disable greetd
 echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo systemctl enable gdm3
-```
+{{< /cmd >}}
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}

@@ -66,6 +66,20 @@ class CheckLinksTests(unittest.TestCase):
         page(self.root, "es/index.html", '<a href="/pt-br/" hreflang="pt-BR">pt</a>')
         self.assertEqual(run(self.root).returncode, 0)
 
+    def test_raw_markdown_in_the_text_fails(self):
+        for raw in ("**bold** text", "the `gdm3` package", "```sh", "see [the guide](/es/guide/)"):
+            page(self.root, "es/index.html", f"<p>{raw}</p>")
+            result = run(self.root)
+            self.assertEqual(result.returncode, 1, raw)
+            self.assertIn("raw Markdown", result.stdout, raw)
+
+    def test_markdown_characters_in_code_pass(self):
+        page(self.root, "es/index.html",
+             "<p><code>a ** b</code></p><pre><code>x=`date`</code></pre><script>`t`</script>"
+             "<style>/** c */</style><textarea>`</textarea><p>## a kicker of the home page</p>")
+        result = run(self.root)
+        self.assertEqual(result.returncode, 0, result.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()

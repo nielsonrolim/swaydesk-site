@@ -27,6 +27,8 @@ sudo systemctl daemon-reload
 
 O greetd volta a usar o `/etc/greetd/config.toml` no próximo boot. Se você usava o GDM ou o SDDM, desligue o greetd e ligue o outro de novo com o `systemctl`.
 
+No Ubuntu 26.04, se você rodou [os comandos que mantêm a tela de login do Swaydesk](/pt-br/install/#gdm-login), volte ao GDM com os comandos da mesma nota: eles também gravam o `/etc/X11/default-display-manager`, e sem essa linha a próxima atualização do `gdm3` traz a tela do Swaydesk de volta.
+
 ### A sessão pediu a senha do chaveiro no primeiro login. Isso é normal?
 
 Sim, uma vez, no Debian 13. O gnome-keyring 48 dele cria o chaveiro no primeiro login, mas não o deixa disponível para os apps; o Swaydesk o reabre e, para isso, mostra um aviso e pede a senha do login uma vez. Nos logins seguintes, o chaveiro abre sozinho. O Ubuntu 26.04 e o Arch não pedem. Veja [os primeiros passos](/pt-br/guide/first-steps/#o-que-o-primeiro-login-prepara).

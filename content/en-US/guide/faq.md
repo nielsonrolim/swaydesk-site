@@ -27,6 +27,8 @@ sudo systemctl daemon-reload
 
 greetd goes back to `/etc/greetd/config.toml` on the next boot. If you used GDM or SDDM, disable greetd and enable the other one again with `systemctl`.
 
+On Ubuntu 26.04, if you ran [the commands that keep Swaydesk's login screen](/en-us/install/#gdm-login), go back to GDM with the commands in that same note instead: they also write `/etc/X11/default-display-manager`, and without that line the next `gdm3` update brings Swaydesk's screen back.
+
 ### The session asked for my keyring password on the first login. Is that normal?
 
 Yes, once, on Debian 13. Its gnome-keyring 48 creates the keyring on the first login but doesn't make it available to apps; Swaydesk reopens it, and to do that it shows a notice and asks for your login password once. After that, the keyring unlocks on its own. Ubuntu 26.04 and Arch don't ask. See [the first steps](/en-us/guide/first-steps/#what-the-first-login-sets-up).

@@ -1,0 +1,3 @@
+{{- /* Um bloco de comando solto, com o botão de copiar: {{< cmd >}}comandos{{< /cmd >}}. O texto em volta, dentro de um
+  distro, é HTML: o distro.html não converte Markdown. */ -}}
+{{ partial "cmd.html" (strings.Trim .Inner "\n") }}
