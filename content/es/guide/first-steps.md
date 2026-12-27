@@ -32,18 +32,16 @@ Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo c
 sudo apt install swaydesk-greeter
 ```
 
-Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con GDM en Arch:
+Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con SDDM o LightDM en Debian, Ubuntu o Mint, no probamos el cambio ni la vuelta, y volver solo con `systemctl` puede dejar la computadora solo con el inicio de sesión en texto: recomendamos conservar la pantalla de inicio de sesión que tienes. En Arch, los comandos son estos, que no probamos (con `sddm` o `lightdm` en lugar de `gdm`, si es el tuyo):
 
 ```
 sudo systemctl disable gdm
 sudo systemctl enable greetd
 ```
 
-Con SDDM o LightDM, los mismos dos comandos con `sddm` o `lightdm` en lugar de `gdm` son la forma habitual, pero no los probamos.
-
 En Arch, pacman no activa servicios: después de instalar, ejecuta `sudo systemctl enable greetd`. En todas las distribuciones, las sesiones que abres desde esta pantalla de inicio de sesión usan el servicio PAM propio del paquete, `/etc/pam.d/swaydesk-greeter`, que también desbloquea tu llavero cuando inicias sesión. Si personalizaste `/etc/pam.d/greetd` (un lector de huellas, una llave de seguridad), haz ese cambio en `/etc/pam.d/swaydesk-greeter`.
 
-Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o Ubuntu, usa [los comandos para GDM](#gdm), no solo `systemctl`. Con GDM en Arch, ejecuta `sudo systemctl disable greetd` y `sudo systemctl enable gdm`, y reinicia. Con SDDM o LightDM, desactiva greetd y activa la anterior de la misma forma; eso no lo probamos. Mira también las [preguntas frecuentes](/es/guide/faq/#cómo-vuelvo-a-la-pantalla-de-inicio-de-sesión-que-usaba-antes).
+Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o Ubuntu, usa [los comandos para GDM](#gdm), no solo `systemctl`. En Arch (no probado), ejecuta `sudo systemctl disable greetd`, activa de nuevo la anterior (`sudo systemctl enable gdm`, `sddm` o `lightdm`) y reinicia. Con SDDM o LightDM en Debian, Ubuntu o Mint, la vuelta no está probada, y solo con `systemctl` puede quedar únicamente el inicio de sesión en texto. Mira también las [preguntas frecuentes](/es/guide/faq/#cómo-vuelvo-a-la-pantalla-de-inicio-de-sesión-que-usaba-antes).
 
 #### GDM en Debian y Ubuntu {#gdm}
 
@@ -55,7 +53,7 @@ sudo systemctl enable greetd
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**Para volver a GDM en Debian**, ejecuta estos y reinicia. Ahí no uses `systemctl enable gdm3`: no hace nada, y la computadora arrancaría sin pantalla de inicio de sesión gráfica. El último comando puede mostrar `gdm.service is not active, cannot reload`, que no es un problema.
+**Para volver a GDM en Debian**, ejecuta estos y reinicia. Ahí no uses `systemctl enable gdm3`: no hace nada, y la computadora arrancaría sin pantalla de inicio de sesión gráfica. El último comando puede mostrar `gdm.service is not active, cannot reload`, que no es un problema. También puede mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que tampoco es un problema.
 
 ```
 sudo systemctl disable greetd

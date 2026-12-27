@@ -32,18 +32,16 @@ Ela roda sobre o greetd. No Debian e no Ubuntu, o greetd se liga sozinho só qua
 sudo apt install swaydesk-greeter
 ```
 
-Depois, troque. Com o GDM no Debian e no Ubuntu, use [os comandos para o GDM](#gdm). Com o GDM no Arch:
+Depois, troque. Com o GDM no Debian e no Ubuntu, use [os comandos para o GDM](#gdm). Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, não testamos a troca nem a volta, e voltar só com o `systemctl` pode deixar o computador apenas com o login em texto: recomendamos manter a tela de login que você tem. No Arch, os comandos são estes, que não testamos (com `sddm` ou `lightdm` no lugar de `gdm`, se for o seu):
 
 ```
 sudo systemctl disable gdm
 sudo systemctl enable greetd
 ```
 
-Com o SDDM ou o LightDM, os mesmos dois comandos com `sddm` ou `lightdm` no lugar de `gdm` são o caminho usual, mas não os testamos.
-
 No Arch, o pacman não liga serviços: depois de instalar, rode `sudo systemctl enable greetd`. Em todas as distros, as sessões abertas por esta tela de login usam o serviço PAM do próprio pacote, o `/etc/pam.d/swaydesk-greeter`, que também abre o chaveiro junto com o login. Se você personalizou o `/etc/pam.d/greetd` (um leitor de digital, uma chave de segurança), faça essa mudança no `/etc/pam.d/swaydesk-greeter`.
 
-Para voltar à tela de login de antes: com o GDM no Debian ou no Ubuntu, use [os comandos para o GDM](#gdm), e não só o `systemctl`. Com o GDM no Arch, rode `sudo systemctl disable greetd` e `sudo systemctl enable gdm`, e reinicie. Com o SDDM ou o LightDM, desligue o greetd e ligue o anterior do mesmo jeito; isso não foi testado. Veja também as [perguntas frequentes](/pt-br/guide/faq/#como-volto-para-a-tela-de-login-que-eu-usava-antes).
+Para voltar à tela de login de antes: com o GDM no Debian ou no Ubuntu, use [os comandos para o GDM](#gdm), e não só o `systemctl`. No Arch (não testado), rode `sudo systemctl disable greetd`, ligue a anterior de novo (`sudo systemctl enable gdm`, `sddm` ou `lightdm`) e reinicie. Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, a volta não foi testada, e só o `systemctl` pode deixar apenas o login em texto. Veja também as [perguntas frequentes](/pt-br/guide/faq/#como-volto-para-a-tela-de-login-que-eu-usava-antes).
 
 #### GDM no Debian e no Ubuntu {#gdm}
 
@@ -55,7 +53,7 @@ sudo systemctl enable greetd
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**Para voltar ao GDM no Debian**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema.
+**Para voltar ao GDM no Debian**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema. Ele também pode mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que também não é problema.
 
 ```
 sudo systemctl disable greetd

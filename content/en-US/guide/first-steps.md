@@ -32,18 +32,16 @@ It runs on top of greetd. On Debian and Ubuntu, greetd only turns itself on when
 sudo apt install swaydesk-greeter
 ```
 
-Then switch. With GDM on Debian and Ubuntu, use [the commands for GDM](#gdm). With GDM on Arch:
+Then switch. With GDM on Debian and Ubuntu, use [the commands for GDM](#gdm). With SDDM or LightDM on Debian, Ubuntu or Mint, we haven't tested the switch or the way back, and going back with `systemctl` alone may leave the computer with only a text login: we recommend keeping the login screen you have. On Arch, these are the commands, which we haven't tested (with `sddm` or `lightdm` in place of `gdm`, if that's yours):
 
 ```
 sudo systemctl disable gdm
 sudo systemctl enable greetd
 ```
 
-With SDDM or LightDM, the same two commands with `sddm` or `lightdm` in place of `gdm` are the usual way, but we haven't tested them.
-
 On Arch, pacman doesn't enable services: after installing, run `sudo systemctl enable greetd`. On every distro, the sessions you open from this login screen use the package's own PAM service, `/etc/pam.d/swaydesk-greeter`, which also unlocks your keyring when you log in. If you customized `/etc/pam.d/greetd` (a fingerprint reader, a security key), make that change in `/etc/pam.d/swaydesk-greeter`.
 
-To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the commands for GDM](#gdm), not just `systemctl`. With GDM on Arch, run `sudo systemctl disable greetd` and `sudo systemctl enable gdm`, then restart. With SDDM or LightDM, disable greetd and enable the old one the same way; we haven't tested that. See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
+To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the commands for GDM](#gdm), not just `systemctl`. On Arch (not tested), run `sudo systemctl disable greetd`, enable the old one again (`sudo systemctl enable gdm`, `sddm` or `lightdm`) and restart. With SDDM or LightDM on Debian, Ubuntu or Mint, the way back isn't tested, and `systemctl` alone may leave only a text login. See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
 
 #### GDM on Debian and Ubuntu {#gdm}
 
@@ -55,7 +53,7 @@ sudo systemctl enable greetd
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**To go back to GDM on Debian**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless.
+**To go back to GDM on Debian**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless. It may also print `invoke-rc.d: initscript gdm3, action "reload" failed.`, just as harmless.
 
 ```
 sudo systemctl disable greetd

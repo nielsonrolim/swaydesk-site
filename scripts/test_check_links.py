@@ -73,6 +73,10 @@ class CheckLinksTests(unittest.TestCase):
             self.assertEqual(result.returncode, 1, raw)
             self.assertIn("raw Markdown", result.stdout, raw)
 
+    def test_raw_markdown_after_code_fails(self):
+        page(self.root, "es/index.html", "<p><code>x</code></p><pre>y</pre><p>**bold**</p>")
+        self.assertIn("raw Markdown", run(self.root).stdout)
+
     def test_markdown_characters_in_code_pass(self):
         page(self.root, "es/index.html",
              "<p><code>a ** b</code></p><pre><code>x=`date`</code></pre><script>`t`</script>"

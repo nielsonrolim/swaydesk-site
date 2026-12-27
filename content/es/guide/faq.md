@@ -17,7 +17,9 @@ Inicia sesión en tu otra sesión (GNOME, KDE o la que tengas) y busca el error 
 
 ### ¿Cómo vuelvo a la pantalla de inicio de sesión que usaba antes?
 
-Sin quitar el paquete `swaydesk-greeter`:
+Con GDM en Debian o Ubuntu, no uses solo `systemctl`: sigue [los comandos para GDM](/es/guide/first-steps/#gdm), que también reparan un Debian que arranca solo con el inicio de sesión en texto. En Arch (no probado), desactiva greetd, activa de nuevo tu pantalla de inicio de sesión anterior con `systemctl` y reinicia. Con SDDM o LightDM en Debian, Ubuntu o Mint, la vuelta no está probada, y solo con `systemctl` puede quedar únicamente el inicio de sesión en texto.
+
+Solo si vas a seguir con greetd y quieres recuperar su greeter anterior, sin quitar el paquete `swaydesk-greeter`:
 
 ```
 sudo mkdir -p /etc/systemd/system/greetd.service.d
@@ -25,7 +27,12 @@ sudo ln -s /dev/null /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
 sudo systemctl daemon-reload
 ```
 
-greetd vuelve a `/etc/greetd/config.toml` en el siguiente arranque. Con GDM en Debian o Ubuntu, no uses solo `systemctl`: sigue [los comandos para GDM](/es/guide/first-steps/#gdm), que también reparan un Debian que arranca solo con el inicio de sesión en texto. Con GDM en Arch, desactiva greetd y vuelve a activar `gdm` con `systemctl`. Con SDDM o LightDM debería valer lo mismo, pero no lo probamos.
+greetd vuelve a `/etc/greetd/config.toml` en el siguiente arranque. Para deshacerlo:
+
+```
+sudo rm /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
+sudo systemctl daemon-reload
+```
 
 ### La sesión me pidió la contraseña del llavero en el primer inicio de sesión. ¿Es normal?
 

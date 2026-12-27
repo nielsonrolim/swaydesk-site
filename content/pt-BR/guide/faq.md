@@ -17,7 +17,9 @@ Entre na sua outra sessão (GNOME, KDE ou a que você tiver) e veja o erro em `~
 
 ### Como volto para a tela de login que eu usava antes?
 
-Sem remover o pacote `swaydesk-greeter`:
+Com o GDM no Debian ou no Ubuntu, não use só o `systemctl`: siga [os comandos para o GDM](/pt-br/guide/first-steps/#gdm), que também consertam um Debian que está ligando só com o login em texto. No Arch (não testado), desligue o greetd, ligue a sua tela de login anterior de novo com o `systemctl` e reinicie. Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, a volta não foi testada, e só o `systemctl` pode deixar apenas o login em texto.
+
+Só se você vai continuar com o greetd e quer de volta o greeter anterior dele, sem remover o pacote `swaydesk-greeter`:
 
 ```
 sudo mkdir -p /etc/systemd/system/greetd.service.d
@@ -25,7 +27,12 @@ sudo ln -s /dev/null /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
 sudo systemctl daemon-reload
 ```
 
-O greetd volta a usar o `/etc/greetd/config.toml` no próximo boot. Com o GDM no Debian ou no Ubuntu, não use só o `systemctl`: siga [os comandos para o GDM](/pt-br/guide/first-steps/#gdm), que também consertam um Debian que está ligando só com o login em texto. Com o GDM no Arch, desligue o greetd e ligue o `gdm` de novo com o `systemctl`. Com o SDDM ou o LightDM, deve valer o mesmo, mas não testamos.
+O greetd volta a usar o `/etc/greetd/config.toml` no próximo boot. Para desfazer:
+
+```
+sudo rm /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
+sudo systemctl daemon-reload
+```
 
 ### A sessão pediu a senha do chaveiro no primeiro login. Isso é normal?
 
