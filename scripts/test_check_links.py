@@ -77,6 +77,11 @@ class CheckLinksTests(unittest.TestCase):
         page(self.root, "es/index.html", "<p><code>x</code></p><pre>y</pre><p>**bold**</p>")
         self.assertIn("raw Markdown", run(self.root).stdout)
 
+    def test_a_tag_closing_inside_code_keeps_it_literal(self):
+        page(self.root, "es/index.html", "<pre><span>x</span> `y`</pre><code><b>a</b> ** b</code>")
+        result = run(self.root)
+        self.assertEqual(result.returncode, 0, result.stdout)
+
     def test_markdown_characters_in_code_pass(self):
         page(self.root, "es/index.html",
              "<p><code>a ** b</code></p><pre><code>x=`date`</code></pre><script>`t`</script>"
