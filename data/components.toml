@@ -1984,15 +1984,15 @@ start = ""
   [components.pt-br]
   name = "Tema do Desktop"
   more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
-  shot_caption = "O app Tema, com os temas, a prévia, o estilo, os ícones e a cor de destaque"
+  shot_caption = "O app Tema, com a prévia da área de trabalho, Claro, Misto e Escuro ao lado, os temas em cartões e a cor de destaque"
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
-    "Os temas vêm agrupados por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), depois os outros; digitar filtra a lista.",
-    "Um clique mostra o tema numa prévia ao vivo do desktop; *Aplicar*, `Enter` ou um clique duplo o aplica.",
-    "*Estilo*: *Claro*, *Misto* ou *Escuro*, com um aviso quando o tema não tem todos. No *Claro*, a barra, a dock e os popups também são claros; no *Misto*, as janelas são claras e eles, escuros.",
-    "*Ícones* lista os temas de ícones instalados, cada um com uma faixa de ícones de exemplo.",
+    "Os temas vêm em cartões com miniatura, um por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) e depois os outros, com busca; *Ver todos* mostra o resto.",
+    "Um clique mostra o tema numa prévia grande da área de trabalho; *Aplicar*, `Enter` ou um clique duplo o aplica.",
+    "*Claro*, *Misto* e *Escuro* ficam ao lado da prévia, em miniatura. No *Claro*, a barra, a dock e os popups também são claros; no *Misto*, as janelas são claras e eles, escuros.",
+    "*Ícones* e *Cursor* mostram amostras do que vai valer.",
     "*Tamanho do cursor* oferece os tamanhos que o tema do cursor tem e aplica na hora, sem *Aplicar*.",
-    "As amostras de *Cor de destaque* são as cores do Papirus; com os ícones Papirus, as pastas ficam na mesma cor.",
+    "*Cor de destaque* é uma fileira de cores; *Mais cores* mostra as outras e uma *Cor personalizada* (seletor ou código). Com os ícones Papirus, as pastas ficam na mesma cor, ou na mais próxima.",
     "Uma cor de destaque nova chega às bordas das janelas, à barra, à dock e aos outros componentes sem recarregar o Sway: a tela não pisca, nem quando o papel do dia traz outra cor.",
     "Ao lado de *Usar a cor do papel de parede*, um ponto mostra a cor que ele escolheria agora.",
     "*Será aplicado:* resume a mudança antes de aplicar; *Voltar ao tema em uso* desfaz a seleção.",
@@ -2011,15 +2011,15 @@ start = ""
   [components.en-us]
   name = "Desktop Theme"
   more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
-  shot_caption = "The Theme app, with the themes, the preview, the style, the icons and the accent color"
+  shot_caption = "The Theme app, with the preview of the desktop, Light, Mixed and Dark beside it, the theme cards and the accent color"
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
-    "Themes are grouped by family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), then the others; typing filters the list.",
-    "A click shows the theme in a live preview of the desktop; *Apply*, `Enter` or a double click applies it.",
-    "*Style*: *Light*, *Mixed* or *Dark*, with a note when a theme doesn't have them all. In *Light*, the bar, the dock and the popups are light too; in *Mixed*, windows are light and those are dark.",
-    "*Icons* lists the installed icon themes, each with a strip of sample icons.",
+    "Themes are cards with thumbnails, one per family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) and then the others, with a search; *See all* shows the rest.",
+    "A click shows the theme in a large preview of the desktop; *Apply*, `Enter` or a double click applies it.",
+    "*Light*, *Mixed* and *Dark* sit beside the preview, as thumbnails. In *Light*, the bar, the dock and the popups are light too; in *Mixed*, windows are light and those are dark.",
+    "*Icons* and *Cursor* show samples of what you'll get.",
     "*Cursor size* offers the sizes the cursor theme has and applies at once, without *Apply*.",
-    "*Accent color* swatches are the Papirus colors; with Papirus icons, the folders take the same color.",
+    "*Accent color* is one row of colors; *More colors* shows the others and a *Custom color* (picker or code). With Papirus icons, the folders take the same color, or the closest one.",
     "A new accent color reaches the window borders, the bar, the dock and the other components without reloading Sway: the screen doesn't flicker, not even when the daily wallpaper brings a new color.",
     "Next to *Use the wallpaper's color*, a dot shows the color it would pick now.",
     "*Will apply:* sums up the change before you apply it; *Back to the theme in use* drops the selection.",
@@ -2038,15 +2038,15 @@ start = ""
   [components.es]
   name = "Tema del escritorio"
   more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
-  shot_caption = "La app Tema, con los temas, la vista previa, el estilo, los iconos y el color de acento"
+  shot_caption = "La app Tema, con la vista previa del escritorio, Claro, Mixto y Oscuro al lado, los temas en tarjetas y el color de acento"
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
-    "Los temas vienen agrupados por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru), luego los demás; escribir filtra la lista.",
-    "Un clic muestra el tema en una vista previa en vivo del escritorio; *Aplicar*, `Enter` o un doble clic lo aplica.",
-    "*Estilo*: *Claro*, *Mixto* u *Oscuro*, con un aviso cuando el tema no los tiene todos. En *Claro*, la barra, la dock y las ventanas emergentes también son claras; en *Mixto*, las ventanas son claras y esas, oscuras.",
-    "*Iconos* lista los temas de iconos instalados, cada uno con una tira de iconos de ejemplo.",
+    "Los temas vienen en tarjetas con miniatura, una por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) y luego los demás, con búsqueda; *Ver todos* muestra el resto.",
+    "Un clic muestra el tema en una vista previa grande del escritorio; *Aplicar*, `Enter` o un doble clic lo aplica.",
+    "*Claro*, *Mixto* y *Oscuro* están al lado de la vista previa, en miniatura. En *Claro*, la barra, la dock y las ventanas emergentes también son claras; en *Mixto*, las ventanas son claras y esas, oscuras.",
+    "*Iconos* y *Cursor* muestran ejemplos de lo que tendrás.",
     "*Tamaño del cursor* ofrece los tamaños que tiene el tema del cursor y se aplica al momento, sin *Aplicar*.",
-    "Las muestras de *Color de acento* son los colores de Papirus; con los iconos Papirus, las carpetas toman el mismo color.",
+    "*Color de acento* es una fila de colores; *Más colores* muestra los demás y un *Color personalizado* (selector o código). Con los iconos Papirus, las carpetas toman el mismo color, o el más cercano.",
     "Un color de acento nuevo llega a los bordes de las ventanas, la barra, el dock y los demás componentes sin recargar Sway: la pantalla no parpadea, ni siquiera cuando el fondo del día trae otro color.",
     "Junto a *Usar el color del fondo de pantalla*, un punto muestra el color que elegiría ahora.",
     "*Se aplicará:* resume el cambio antes de aplicarlo; *Volver al tema en uso* descarta la selección.",
