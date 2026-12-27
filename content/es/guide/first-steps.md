@@ -114,7 +114,7 @@ También aplica el tema y el color de acento a las aplicaciones GTK, la barra, l
 
 ## Lo primero que hacer
 
-- **Tema y color de acento:** abre la aplicación **Tema del escritorio** desde la cuadrícula de aplicaciones. Elige una familia de temas, clara u oscura, y un color; **Aplicar** cambia todo de una vez, y la ventana sigue abierta para que pruebes otra combinación.
+- **Tema y color de acento:** abre la aplicación **Tema del escritorio** desde la cuadrícula de aplicaciones. Elige una familia de temas, un modo (Claro, Mixto u Oscuro) y un color; **Aplicar** cambia todo de una vez, y la ventana sigue abierta para que pruebes otra combinación.
 - **Pantallas:** abre la aplicación **Pantallas** desde la cuadrícula de aplicaciones para ajustar la posición, la resolución y la escala de tus pantallas. Cada conjunto de monitores guarda tu elección, que vuelve sola cuando conectas las mismas pantallas.
 - **Teclado:** Swaydesk empieza con la distribución del sistema. Para usar dos distribuciones, por ejemplo US y US International, edita `99-local.conf` (mira [Configuración](/es/guide/config/)). `Super`+`Space` cambia entre ellas, y el icono del teclado de la barra muestra la actual.
 - **Wi-Fi:** haz clic en el icono de red de la barra, elige la red y escribe la contraseña.
