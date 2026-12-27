@@ -45,7 +45,7 @@ Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o 
 
 #### GDM en Debian y Ubuntu {#gdm}
 
-Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia: Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica.
+Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia:
 
 ```
 sudo apt install swaydesk-greeter &&
