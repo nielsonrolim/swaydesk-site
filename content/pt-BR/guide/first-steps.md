@@ -45,15 +45,16 @@ Para voltar à tela de login de antes: com o GDM no Debian ou no Ubuntu, use [os
 
 #### GDM no Debian e no Ubuntu {#gdm}
 
-Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Para trocar para a tela de login do Swaydesk, rode estes e reinicie:
+Estes comandos foram testados no Debian 13 e no Ubuntu 26.04. Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Para trocar para a tela de login do Swaydesk, rode estes e reinicie: Antes de remover o `swaydesk-greeter`, volte ao GDM com os comandos abaixo, ou o computador pode ficar sem tela de login gráfica.
 
 ```
-sudo systemctl disable gdm3
-sudo systemctl enable greetd
+sudo apt install swaydesk-greeter &&
+sudo systemctl disable gdm3 &&
+sudo systemctl enable greetd &&
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**Para voltar ao GDM no Debian**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema. Ele também pode mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que também não é problema.
+**Para voltar ao GDM no Debian 13**, rode estes e reinicie. Ali, não use `systemctl enable gdm3`: ele não faz nada, e o computador ligaria sem tela de login gráfica. O último comando pode mostrar `gdm.service is not active, cannot reload`, o que não é problema. Ele também pode mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que também não é problema.
 
 ```
 sudo systemctl disable greetd
@@ -69,7 +70,7 @@ echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo systemctl enable gdm3
 ```
 
-**Só aparece o login em texto no Debian?** Se você voltou com `systemctl enable gdm` ou `gdm3` e o computador agora liga só com o login em texto, entre ali com o seu usuário e senha, rode estes e depois `sudo reboot`:
+**Só aparece o login em texto no Debian?** Se, depois de trocar entre o GDM e a tela de login do Swaydesk, o computador liga só com o login em texto, entre ali com o seu usuário e senha, rode estes para ter o GDM de volta e depois `sudo reboot`:
 
 ```
 echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager

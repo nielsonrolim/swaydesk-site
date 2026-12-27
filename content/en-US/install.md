@@ -65,7 +65,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "0fa0971606384baf62a634376006c5b01e52a095795f88c730dc8e07104cb664  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
-<p class="distro__note">On Debian with GDM, switching to Swaydesk’s login screen with <code>systemctl</code> alone doesn’t last: see <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a>.</p>
+<p class="distro__note">On Debian with GDM, switching to Swaydesk’s login screen with <code>systemctl</code> alone doesn’t last: see <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a> (tested on Debian 13, not on testing).</p>
 {{< /distro >}}
 {{< distro id="ubuntu" name="Ubuntu 26.04 / Mint 27" >}}
 <p class="distro__note">There is no Swaydesk ISO for Ubuntu or Linux Mint: for a new install, install Ubuntu 26.04 or Linux Mint 27 first, then follow these steps.</p>

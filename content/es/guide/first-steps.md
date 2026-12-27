@@ -45,15 +45,16 @@ Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o 
 
 #### GDM en Debian y Ubuntu {#gdm}
 
-Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia:
+Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia: Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica.
 
 ```
-sudo systemctl disable gdm3
-sudo systemctl enable greetd
+sudo apt install swaydesk-greeter &&
+sudo systemctl disable gdm3 &&
+sudo systemctl enable greetd &&
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**Para volver a GDM en Debian**, ejecuta estos y reinicia. Ahí no uses `systemctl enable gdm3`: no hace nada, y la computadora arrancaría sin pantalla de inicio de sesión gráfica. El último comando puede mostrar `gdm.service is not active, cannot reload`, que no es un problema. También puede mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que tampoco es un problema.
+**Para volver a GDM en Debian 13**, ejecuta estos y reinicia. Ahí no uses `systemctl enable gdm3`: no hace nada, y la computadora arrancaría sin pantalla de inicio de sesión gráfica. El último comando puede mostrar `gdm.service is not active, cannot reload`, que no es un problema. También puede mostrar `invoke-rc.d: initscript gdm3, action "reload" failed.`, que tampoco es un problema.
 
 ```
 sudo systemctl disable greetd
@@ -69,7 +70,7 @@ echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo systemctl enable gdm3
 ```
 
-**¿Solo aparece el inicio de sesión en texto en Debian?** Si volviste con `systemctl enable gdm` o `gdm3` y la computadora ahora arranca solo con el inicio de sesión en texto, entra ahí con tu usuario y contraseña, ejecuta estos y luego `sudo reboot`:
+**¿Solo aparece el inicio de sesión en texto en Debian?** Si, después de cambiar entre GDM y la pantalla de inicio de sesión de Swaydesk, la computadora arranca solo con el inicio de sesión en texto, entra ahí con tu usuario y contraseña, ejecuta estos para recuperar GDM y luego `sudo reboot`:
 
 ```
 echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager

@@ -45,15 +45,16 @@ To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the c
 
 #### GDM on Debian and Ubuntu {#gdm}
 
-With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. To switch to Swaydesk's login screen, run these and restart:
+These commands were tested on Debian 13 and Ubuntu 26.04. With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. To switch to Swaydesk's login screen, run these and restart: Before you remove `swaydesk-greeter`, go back to GDM with the commands below, or the computer may be left without a graphical login screen.
 
 ```
-sudo systemctl disable gdm3
-sudo systemctl enable greetd
+sudo apt install swaydesk-greeter &&
+sudo systemctl disable gdm3 &&
+sudo systemctl enable greetd &&
 echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
 ```
 
-**To go back to GDM on Debian**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless. It may also print `invoke-rc.d: initscript gdm3, action "reload" failed.`, just as harmless.
+**To go back to GDM on Debian 13**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless. It may also print `invoke-rc.d: initscript gdm3, action "reload" failed.`, just as harmless.
 
 ```
 sudo systemctl disable greetd
@@ -69,7 +70,7 @@ echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
 sudo systemctl enable gdm3
 ```
 
-**Only a text login on Debian?** If you went back with `systemctl enable gdm` or `gdm3` and the computer now starts with just a text login, log in there with your user name and password, run these and then `sudo reboot`:
+**Only a text login on Debian?** If, after switching between GDM and Swaydesk's login screen, the computer starts with just a text login, log in there with your user name and password, run these to get GDM back and then `sudo reboot`:
 
 ```
 echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
