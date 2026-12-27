@@ -28,11 +28,19 @@ Swaydesk también tiene una pantalla de inicio de sesión propia, el paquete `sw
 
 Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo cuando la computadora no tiene otra pantalla de inicio de sesión; con GDM, SDDM o LightDM, nada cambia hasta que hagas el cambio. Antes, ten instalado el paquete `swaydesk-desktop` ([cómo instalarlo](/es/install/)): trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión:
 
+En Debian, Ubuntu y Mint:
+
 ```
 sudo apt install swaydesk-desktop
 ```
 
-Después, instala la pantalla de inicio de sesión:
+En Arch:
+
+```
+sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
+```
+
+Después, instala la pantalla de inicio de sesión (en Debian, Ubuntu y Mint; el comando de Arch está más abajo):
 
 ```
 sudo apt install swaydesk-greeter

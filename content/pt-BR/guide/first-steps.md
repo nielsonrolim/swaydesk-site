@@ -28,11 +28,19 @@ O Swaydesk também tem uma tela de login própria, o pacote `swaydesk-greeter`, 
 
 Ela roda sobre o greetd. No Debian e no Ubuntu, o greetd se liga sozinho só quando a máquina não tem outra tela de login; com o GDM, o SDDM ou o LightDM, nada muda até você trocar. Antes, tenha o pacote `swaydesk-desktop` instalado ([como instalar](/pt-br/install/)): ele traz a sessão do Swaydesk, e sem ele esta tela pré-seleciona outra sessão:
 
+No Debian, no Ubuntu e no Mint:
+
 ```
 sudo apt install swaydesk-desktop
 ```
 
-Depois, instale a tela de login:
+No Arch:
+
+```
+sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
+```
+
+Depois, instale a tela de login (no Debian, no Ubuntu e no Mint; o comando do Arch está mais abaixo):
 
 ```
 sudo apt install swaydesk-greeter
