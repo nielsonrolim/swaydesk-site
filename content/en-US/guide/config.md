@@ -5,7 +5,7 @@ crumb: guide/config
 weight: 3
 description: The files you edit to fit Swaydesk to your machine and your taste.
 ---
-The Sway and bar configuration comes with the package and is updated with it. What's yours lives in a few files in your home folder, which the first login creates and updates never overwrite.
+The Sway configuration comes with the package and is updated with it. What's yours lives in a few files in your home folder, which the first login creates and updates never overwrite.
 
 | File | What it holds |
 | --- | --- |

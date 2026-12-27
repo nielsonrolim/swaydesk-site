@@ -93,6 +93,23 @@ echo "a34f455e495c69a2c5dd94ff8ce6dd0618ec569d6b010010c2360432f6029020  $HOME/sw
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
+
+**En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.** Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, ejecuta estos tres comandos y reinicia; el último la mantiene cuando `gdm3` se reinstala o se reconfigura:
+
+```sh
+sudo systemctl disable gdm3
+sudo systemctl enable greetd
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+Para volver a GDM más adelante, ejecuta estos y reinicia:
+
+```sh
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Rolling release: Swaydesk se prueba en ella en cada versión, pero las actualizaciones de la propia distribución pueden requerir correcciones después.</p>
@@ -113,7 +130,7 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instala Swaydesk junto con dos partes de PipeWire. `pipewire-jack`: Waybar y el grabador de pantalla necesitan una biblioteca JACK, y esta lleva JACK por PipeWire; si ya usas `jack2`, consérvalo y quita este del comando. `pipewire-pulse`: la ventana de audio, la grabación de pantalla con sonido y la mayoría de las aplicaciones hablan PulseAudio, y este lo lleva por PipeWire; si usas el propio PulseAudio, quita este." >}}
+{{< step text="Instala Swaydesk junto con dos partes de PipeWire. `pipewire-jack`: el grabador de pantalla necesita una biblioteca JACK, y esta lleva JACK por PipeWire; si ya usas `jack2`, consérvalo y quita este del comando. `pipewire-pulse`: la ventana de audio, la grabación de pantalla con sonido y la mayoría de las aplicaciones hablan PulseAudio, y este lo lleva por PipeWire; si usas el propio PulseAudio, quita este." >}}
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /step >}}
 {{< /steps >}}
@@ -144,6 +161,8 @@ La pantalla de inicio de sesión propia de Swaydesk es opcional si ya tienes una
 | `swaydesk-greeter` | La pantalla de inicio de sesión de Swaydesk, sobre greetd: opcional con otro gestor de inicio de sesión, necesaria para un inicio de sesión gráfico sin uno |
 | `swaydesk-archive-keyring` | Solo Debian, Ubuntu y Mint: la clave y el repositorio, siempre al día |
 
-Los paquetes son de la versión 0.2.3, estable: mira las [notas de la versión](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.3) y el [registro de cambios](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). Las versiones nuevas llegan como actualizaciones: en Debian y Ubuntu con `sudo apt upgrade`, `sudo apt full-upgrade` o la tienda de aplicaciones (GNOME Software), no con `apt-get upgrade`, que retiene los paquetes que añade una versión nueva; en Arch con un `sudo pacman -Syu` completo.
+Los paquetes son de la versión 0.2.4, estable: mira las [notas de la versión](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.4) y el [registro de cambios](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). Las versiones nuevas llegan como actualizaciones: en Debian y Ubuntu con `sudo apt upgrade`, `sudo apt full-upgrade` o la tienda de aplicaciones (GNOME Software), no con `apt-get upgrade`, que retiene los paquetes que añade una versión nueva; en Arch con un `sudo pacman -Syu` completo.
+
+**Si estás en la 0.2.3 o en una versión anterior, actualiza:** la 0.2.4 corrige un problema por el que los menús y las ventanas emergentes de Swaydesk podían recibir lo que escribías en la pantalla de bloqueo, incluida la contraseña. Cierra la sesión y vuelve a entrar después de actualizar.
 
 El código fuente está en GitHub: [github.com/nielsonrolim/swaydesk](https://github.com/nielsonrolim/swaydesk).

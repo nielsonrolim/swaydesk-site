@@ -94,7 +94,7 @@
 {{- else if and (eq $c.group "bar") $c.waybar }}<p>{{ i18n "comp_start_by_waybar" }}</p>
 {{- else }}{{ $soon }}{{ end }}
 
-{{- if eq $c.group "bar" }}
+{{- if and (eq $c.group "bar") (ne $c.id "topbar") }}
 <h2 id="waybar">{{ i18n "comp_waybar" }}</h2>
 {{- with $c.waybar }}
 <p>{{ i18n "comp_waybar_lead" (dict "module" (printf "custom/%s" .)) | safeHTML }}</p>

@@ -25,6 +25,64 @@
 #   optional dependencies, in one pacman --asdeps line), and per language its text
 
 [[components]]
+id = "topbar"
+group = "bar"
+icon = "topbar"
+shot = ""
+bin = "swaydesk-topbar"
+src = "rust/topbar"
+tech = "rust"
+off = ""
+page = true
+package = "swaydesk-topbar"
+arch_with = []
+optional = []
+start = "exec swaydesk-topbar"
+unit = false
+  [components.pt-br]
+  name = "Barra superior"
+  text = "A barra do Swaydesk no topo de cada tela: áreas de trabalho, bandeja e os itens dos componentes instalados."
+  features = [
+    "Uma barra em cada tela, que acompanha os monitores ligados e desligados.",
+    "Áreas de trabalho à esquerda; tempo e relógio no meio; bandeja e ícones à direita.",
+    "Cada item vem com o seu componente; o que não está instalado não aparece.",
+    "Um item desligado em `[enabled.bar]` não aparece; cores e tema mudam sem reiniciar a barra.",
+    "Na sessão do Swaydesk, se ela cair, abre de novo sozinha.",
+  ]
+  keys = "No dwm, `Alt`+`B` mostra ou esconde a barra"
+  guide = "guide/desktop/#a-barra"
+  note = "A bandeja não desenha ícones XPM, TIFF, TGA ou PNM."
+  start_note = "A linha é para o Sway puro; tire o bloco `bar { }` da sua config para não ficar com duas barras. Na sessão do Swaydesk, a barra já vem ligada."
+  [components.en-us]
+  name = "Top bar"
+  text = "The Swaydesk bar at the top of every screen: workspaces, tray and the items of the installed components."
+  features = [
+    "A bar on each screen, following monitors as they come and go.",
+    "Workspaces on the left; weather and clock in the middle; tray and icons on the right.",
+    "Each item comes with its component; one that isn't installed isn't shown.",
+    "An item turned off in `[enabled.bar]` isn't shown; colors and theme change without restarting the bar.",
+    "In the Swaydesk session, it opens again by itself if it crashes.",
+  ]
+  keys = "In the dwm profile, `Alt`+`B` shows or hides the bar"
+  guide = "guide/desktop/#the-bar"
+  note = "The tray doesn't draw XPM, TIFF, TGA or PNM icons."
+  start_note = "The line is for plain Sway; remove the `bar { }` block from your config so you don't get two bars. The Swaydesk session already starts it."
+  [components.es]
+  name = "Barra superior"
+  text = "La barra de Swaydesk en la parte superior de cada pantalla: espacios de trabajo, bandeja y los elementos de los componentes instalados."
+  features = [
+    "Una barra en cada pantalla, que sigue los monitores que se conectan y desconectan.",
+    "Espacios de trabajo a la izquierda; clima y reloj en el centro; bandeja e iconos a la derecha.",
+    "Cada elemento viene con su componente; el que no está instalado no aparece.",
+    "Un elemento desactivado en `[enabled.bar]` no aparece; los colores y el tema cambian sin reiniciar la barra.",
+    "En la sesión de Swaydesk, si falla, vuelve a abrirse sola.",
+  ]
+  keys = "En el perfil dwm, `Alt`+`B` muestra u oculta la barra"
+  guide = "guide/desktop/#la-barra"
+  note = "La bandeja no dibuja iconos XPM, TIFF, TGA ni PNM."
+  start_note = "La línea es para Sway puro; quita el bloque `bar { }` de tu configuración para no tener dos barras. La sesión de Swaydesk ya la inicia."
+
+[[components]]
 id = "network"
 group = "bar"
 icon = "wifi"
@@ -854,7 +912,7 @@ waybar = "swaydesk-language"
     "`Super`+`Espaço` também troca (`Super`+`Ctrl`+`Espaço` nos perfis dwm e i3).",
     "Dois layouts com o mesmo nome curto ganham números, como `us1` e `us2`.",
     "Atualiza assim que o layout muda, também depois que o Sway recarrega a config.",
-    "Cada layout ganha a sua própria classe de estilo, para você colori-lo no CSS da Waybar.",
+    "Na sua própria Waybar, cada layout ganha uma classe de estilo, para você colori-lo no CSS.",
   ]
   keys = "Clique nele, ou `Super`+`Espaço`"
   guide = "guide/config/#teclado-e-acentos"
@@ -867,7 +925,7 @@ waybar = "swaydesk-language"
     "`Super`+`Space` switches too (`Super`+`Ctrl`+`Space` in the dwm and i3 profiles).",
     "Two layouts with the same short name get numbers, like `us1` and `us2`.",
     "Updates as soon as the layout changes, also after Sway reloads its config.",
-    "Each layout gets its own style class, so you can color it in Waybar's CSS.",
+    "In your own Waybar, each layout gets a style class, so you can color it in the CSS.",
   ]
   keys = "Click it, or `Super`+`Space`"
   guide = "guide/config/#keyboard-and-accents"
@@ -880,7 +938,7 @@ waybar = "swaydesk-language"
     "`Super`+`Espacio` también la cambia (`Super`+`Ctrl`+`Espacio` en los perfiles dwm e i3).",
     "Dos distribuciones con el mismo nombre corto llevan números, como `us1` y `us2`.",
     "Se actualiza en cuanto cambia la distribución, también después de que Sway recargue su config.",
-    "Cada distribución tiene su propia clase de estilo, para que la colorees en el CSS de Waybar.",
+    "En tu propia Waybar, cada distribución tiene una clase de estilo, para que la colorees en el CSS.",
   ]
   keys = "Haz clic en él, o `Super`+`Espacio`"
   guide = "guide/config/#teclado-y-acentos"

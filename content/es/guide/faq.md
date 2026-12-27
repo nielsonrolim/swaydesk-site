@@ -31,26 +31,23 @@ greetd vuelve a `/etc/greetd/config.toml` en el siguiente arranque. Si usabas GD
 
 Sí, una vez, en Debian 13. Su gnome-keyring 48 crea el llavero en el primer inicio de sesión, pero no lo pone a disposición de las aplicaciones; Swaydesk lo vuelve a abrir y, para eso, muestra un aviso y te pide una vez tu contraseña de inicio de sesión. Después, el llavero se desbloquea solo. Ubuntu 26.04 y Arch no la piden. Mira [los primeros pasos](/es/guide/first-steps/#lo-que-prepara-el-primer-inicio-de-sesión).
 
+### ¿Tengo que actualizar a la 0.2.4? {#actualizar-0-2-4}
+
+Sí. Antes de la 0.2.4, si el menú de sesión, la cuadrícula de aplicaciones, el menú de la dock, la lista del portapapeles, el panel de captura, el selector de ventanas o una ventana emergente de la barra estaba abierto cuando se bloqueaba la pantalla, podía recibir lo que se escribía allí, incluida la contraseña, y actuar en consecuencia. Actualiza (`sudo apt upgrade` o `sudo pacman -Syu`), cierra la sesión y vuelve a entrar. La corrección cubre las ventanas del propio Swaydesk, su lanzador y su selección de región; los menús de otros programas, otros lanzadores y un comando de bloqueo propio no quedan cubiertos.
+
 ## Pantalla y energía
 
 ### La pantalla se queda negra después de apagarse por inactividad
 
 Presiona `Super`+`Shift`+`O`: vuelve a encender las pantallas, incluso con la sesión bloqueada.
 
-### La barra no volvió después de apagar y encender el monitor {#la-barra-no-volvio}
+### ¿Qué pasó con mis cambios en Waybar? {#cambios-en-waybar}
 
-Es una limitación conocida, que la 0.2.2 también tiene. Cierra la sesión y vuelve a iniciarla, o reinicia solo la barra, en una terminal:
-
-```sh
-/usr/libexec/swaydesk/sway-waybar restart   # Debian, Ubuntu, Mint
-/usr/lib/swaydesk/sway-waybar restart       # Arch
-```
-
-En Debian 13, muchas veces vuelve sola después de cerca de un minuto.
+Desde la 0.2.4, la sesión de Swaydesk usa su propia barra, `swaydesk-topbar`, que no lee el `config.jsonc` ni el `style.css` de Waybar, y no hay opción para volver a Waybar. Los elementos desactivados en Configuración, en la página Escritorio, o en `[enabled.bar]` siguen desactivados. La barra nueva empieza en el primer inicio de sesión después de actualizar. Waybar queda instalada, sin uso. Si la usas en otra parte en Debian, Ubuntu o Mint, ejecuta `sudo apt-mark manual waybar`, o `apt autoremove` puede quitarla; si no, puedes quitarla con `sudo apt remove waybar` o `sudo pacman -Rs waybar`.
 
 ### Después de apagar y encender el monitor, ninguna ventana responde al teclado {#teclado-sin-ventana}
 
-Puede pasar cuando el monitor se apaga y se enciende con un menú, una ventana emergente o el selector de ventanas abierto. Haz clic en una ventana para seguir escribiendo; si no basta, ve a otro espacio de trabajo y vuelve. Es una limitación conocida, que la 0.2.2 también tiene.
+Puede pasar cuando el monitor se apaga y se enciende con un menú, una ventana emergente o el selector de ventanas abierto. Haz clic en una ventana para seguir escribiendo; si no basta, ve a otro espacio de trabajo y vuelve. Es una limitación conocida, que la 0.2.3 también tiene.
 
 ### Las teclas de brillo no hacen nada
 

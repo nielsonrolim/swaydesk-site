@@ -5,7 +5,7 @@ crumb: guide/config
 weight: 3
 description: Los archivos que editas para ajustar Swaydesk a tu computadora y a tu gusto.
 ---
-La configuración de Sway y de la barra viene con el paquete y se actualiza con él. Lo tuyo vive en unos pocos archivos de tu carpeta personal, que el primer inicio de sesión crea y que las actualizaciones nunca sobrescriben.
+La configuración de Sway viene con el paquete y se actualiza con él. Lo tuyo vive en unos pocos archivos de tu carpeta personal, que el primer inicio de sesión crea y que las actualizaciones nunca sobrescriben.
 
 | Archivo | Qué guarda |
 | --- | --- |

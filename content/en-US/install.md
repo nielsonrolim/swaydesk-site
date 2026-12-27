@@ -93,6 +93,23 @@ echo "a34f455e495c69a2c5dd94ff8ce6dd0618ec569d6b010010c2360432f6029020  $HOME/sw
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">On Ubuntu and Mint, GTK’s own windows (such as the file chooser) need your language’s GNOME language pack. Swaydesk shows a one-time notice with the command; you can also install it now, for example for Portuguese: <code>sudo apt install language-pack-gnome-pt</code>.</p>
+
+**On Ubuntu 26.04, GDM can come back as the login screen.** If you replaced GDM with Swaydesk's login screen, an update of the `gdm3` package puts GDM back at the next restart. You can still log in: choose "Sway Desktop" in GDM's session list. It isn't new in 0.2.4: 0.2.3 is affected too. To get Swaydesk's login screen back, run these three commands and restart; the last one keeps it there when `gdm3` is reinstalled or reconfigured:
+
+```sh
+sudo systemctl disable gdm3
+sudo systemctl enable greetd
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+To go back to GDM later, run these and restart:
+
+```sh
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Rolling release: Swaydesk is tested on it at every release, but updates to the distribution itself may need fixes afterwards.</p>
@@ -113,7 +130,7 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Install Swaydesk, together with two parts of PipeWire. `pipewire-jack`: Waybar and the screen recorder need a JACK library, and this one routes JACK through PipeWire; if you already use `jack2`, keep it and leave this out. `pipewire-pulse`: the audio popup, screen recording with sound and most apps speak PulseAudio, and this routes it through PipeWire; if you use PulseAudio itself, leave this out." >}}
+{{< step text="Install Swaydesk, together with two parts of PipeWire. `pipewire-jack`: the screen recorder needs a JACK library, and this one routes JACK through PipeWire; if you already use `jack2`, keep it and leave this out. `pipewire-pulse`: the audio popup, screen recording with sound and most apps speak PulseAudio, and this routes it through PipeWire; if you use PulseAudio itself, leave this out." >}}
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /step >}}
 {{< /steps >}}
@@ -144,6 +161,8 @@ Swaydesk's own login screen is optional if you already have one (GDM, SDDM, Ligh
 | `swaydesk-greeter` | Swaydesk's login screen, on top of greetd: optional with another display manager, needed for a graphical login without one |
 | `swaydesk-archive-keyring` | Debian, Ubuntu and Mint only: the key and the repository, kept up to date |
 
-The packages are version 0.2.3, stable: see the [release notes](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.3) and the [changelog](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). New versions come as updates: on Debian and Ubuntu through `sudo apt upgrade`, `sudo apt full-upgrade` or the app store (GNOME Software), not `apt-get upgrade`, which holds back the packages a new version adds; on Arch through a full `sudo pacman -Syu`.
+The packages are version 0.2.4, stable: see the [release notes](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.4) and the [changelog](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). New versions come as updates: on Debian and Ubuntu through `sudo apt upgrade`, `sudo apt full-upgrade` or the app store (GNOME Software), not `apt-get upgrade`, which holds back the packages a new version adds; on Arch through a full `sudo pacman -Syu`.
+
+**If you are on 0.2.3 or older, update:** 0.2.4 fixes a problem where Swaydesk's menus and popups could receive what you typed on the lock screen, your password included. Log out and back in after updating.
 
 The source code is on GitHub: [github.com/nielsonrolim/swaydesk](https://github.com/nielsonrolim/swaydesk).

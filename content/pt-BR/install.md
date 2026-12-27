@@ -93,6 +93,23 @@ echo "a34f455e495c69a2c5dd94ff8ce6dd0618ec569d6b010010c2360432f6029020  $HOME/sw
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">No Ubuntu e no Mint, as janelas do próprio GTK (como o seletor de arquivos) precisam do pacote de idioma do GNOME da sua língua. O Swaydesk mostra um aviso, uma vez, com o comando; você também pode instalá-lo já, por exemplo para o português: <code>sudo apt install language-pack-gnome-pt</code>.</p>
+
+**No Ubuntu 26.04, o GDM pode voltar a ser a tela de login.** Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Sway Desktop" na lista de sessões do GDM. Não é novidade da 0.2.4: a 0.2.3 também é afetada. Para ter de volta a tela de login do Swaydesk, rode estes três comandos e reinicie; o último a mantém quando o `gdm3` é reinstalado ou reconfigurado:
+
+```sh
+sudo systemctl disable gdm3
+sudo systemctl enable greetd
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+Para voltar ao GDM depois, rode estes e reinicie:
+
+```sh
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Distribuição contínua: o Swaydesk é testado nela a cada lançamento, mas atualizações da própria distribuição podem exigir correções depois.</p>
@@ -113,7 +130,7 @@ sudo pacman-key --add ~/swaydesk.key &&
 sudo pacman-key --lsign-key 71A5E6CB39B9844E42CE42D35815F0B65BE1CFB9 &&
 rm ~/swaydesk.key
 {{< /step >}}
-{{< step text="Instale o Swaydesk junto com duas partes do PipeWire. `pipewire-jack`: a Waybar e o gravador de tela precisam de uma biblioteca JACK, e esta leva o JACK pelo PipeWire; se você já usa o `jack2`, fique com ele e tire este do comando. `pipewire-pulse`: o popup de áudio, a gravação de tela com som e a maioria dos apps falam PulseAudio, e este leva isso pelo PipeWire; se você usa o PulseAudio de verdade, tire este." >}}
+{{< step text="Instale o Swaydesk junto com duas partes do PipeWire. `pipewire-jack`: o gravador de tela precisa de uma biblioteca JACK, e esta leva o JACK pelo PipeWire; se você já usa o `jack2`, fique com ele e tire este do comando. `pipewire-pulse`: o popup de áudio, a gravação de tela com som e a maioria dos apps falam PulseAudio, e este leva isso pelo PipeWire; se você usa o PulseAudio de verdade, tire este." >}}
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 {{< /step >}}
 {{< /steps >}}
@@ -144,6 +161,8 @@ A tela de login do Swaydesk é opcional se você já tem uma (GDM, SDDM, LightDM
 | `swaydesk-greeter` | A tela de login do Swaydesk, sobre o greetd: opcional com outro gerenciador de login, necessária para entrar no modo gráfico sem um |
 | `swaydesk-archive-keyring` | Só Debian, Ubuntu e Mint: a chave e o repositório, sempre em dia |
 
-Os pacotes estão na versão 0.2.3, estável: veja as [notas do lançamento](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.3) e o [histórico de mudanças](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). As versões novas chegam como atualizações: no Debian e no Ubuntu pelo `sudo apt upgrade`, pelo `sudo apt full-upgrade` ou pela loja de apps (GNOME Software), não pelo `apt-get upgrade`, que segura os pacotes que uma versão nova acrescenta; no Arch por um `sudo pacman -Syu` completo.
+Os pacotes estão na versão 0.2.4, estável: veja as [notas do lançamento](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.4) e o [histórico de mudanças](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). As versões novas chegam como atualizações: no Debian e no Ubuntu pelo `sudo apt upgrade`, pelo `sudo apt full-upgrade` ou pela loja de apps (GNOME Software), não pelo `apt-get upgrade`, que segura os pacotes que uma versão nova acrescenta; no Arch por um `sudo pacman -Syu` completo.
+
+**Se você está na 0.2.3 ou numa versão anterior, atualize:** a 0.2.4 corrige um problema em que menus e popups do Swaydesk podiam receber o que você digitava na tela de bloqueio, inclusive a senha. Saia e entre de novo depois de atualizar.
 
 O código-fonte está no GitHub: [github.com/nielsonrolim/swaydesk](https://github.com/nielsonrolim/swaydesk).

@@ -4,7 +4,7 @@ prompt: "sha256sum -c --ignore-missing SHA256SUMS"
 crumb: download
 description: Las ISO live de Swaydesk, versión estable 0.2.3, con instalador.
 ---
-Cada ISO arranca una sesión live de Swaydesk: pruébala sin tocar el disco y, si te gusta, instálala con el icono **Instalar Swaydesk** de la dock. Son ISO estables, de la versión 0.2.3. ¿Ya tienes Debian 13 o testing, Ubuntu 26.04, Linux Mint 27 o Arch? Entonces no necesitas una ISO: [instala los paquetes](/es/install/) en el sistema que tienes. Debian testing, Ubuntu 26.04 y Linux Mint 27 no tienen ISO de Swaydesk; allí, Swaydesk llega solo por los paquetes.
+Cada ISO arranca una sesión live de Swaydesk: pruébala sin tocar el disco y, si te gusta, instálala con el icono **Instalar Swaydesk** de la dock. Son ISO estables, de la versión 0.2.3: después de instalar, actualiza el sistema para tener la 0.2.4 (las ISO de la 0.2.4 llegan pronto). ¿Ya tienes Debian 13 o testing, Ubuntu 26.04, Linux Mint 27 o Arch? Entonces no necesitas una ISO: [instala los paquetes](/es/install/) en el sistema que tienes. Debian testing, Ubuntu 26.04 y Linux Mint 27 no tienen ISO de Swaydesk; allí, Swaydesk llega solo por los paquetes.
 
 ## Requisitos
 

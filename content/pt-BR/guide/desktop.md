@@ -9,7 +9,7 @@ Cada peça do Swaydesk é um programa próprio, com o mesmo visual e a mesma cor
 
 ## A barra
 
-A barra fica no topo de cada monitor. À esquerda estão os workspaces de 1 a 9: os vazios ficam apagados. No centro, o tempo e o relógio. À direita, os ícones do sistema.
+A barra é do próprio Swaydesk (`swaydesk-topbar`). Se ela cair, abre de novo sozinha, e uma notificação avisa se isso continuar acontecendo. A barra fica no topo de cada monitor. À esquerda estão os workspaces de 1 a 9: os vazios ficam apagados. No centro, o tempo e o relógio. À direita, os ícones do sistema.
 
 Os ícones abrem popups logo abaixo da barra. Abrir um popup fecha o que estiver aberto, e clicar de novo no ícone, apertar `Esc`, clicar fora ou trocar de workspace fecha o popup. Passar o mouse num ícone mostra um resumo.
 
