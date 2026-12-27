@@ -93,6 +93,23 @@ echo "a34f455e495c69a2c5dd94ff8ce6dd0618ec569d6b010010c2360432f6029020  $HOME/sw
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">No Ubuntu e no Mint, as janelas do próprio GTK (como o seletor de arquivos) precisam do pacote de idioma do GNOME da sua língua. O Swaydesk mostra um aviso, uma vez, com o comando; você também pode instalá-lo já, por exemplo para o português: <code>sudo apt install language-pack-gnome-pt</code>.</p>
+
+**No Ubuntu 26.04, o GDM pode voltar a ser a tela de login.** Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Sway Desktop" na lista de sessões do GDM. Não é novidade da 0.2.4: a 0.2.3 também é afetada. Para ter de volta a tela de login do Swaydesk, rode estes três comandos e reinicie; o último a mantém quando o `gdm3` é reinstalado ou reconfigurado:
+
+```sh
+sudo systemctl disable gdm3
+sudo systemctl enable greetd
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+Para voltar ao GDM depois, rode estes e reinicie:
+
+```sh
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
 <p class="distro__note">Distribuição contínua: o Swaydesk é testado nela a cada lançamento, mas atualizações da própria distribuição podem exigir correções depois.</p>
