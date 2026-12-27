@@ -46,7 +46,7 @@ To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the c
 
 #### GDM on Debian and Ubuntu {#gdm}
 
-These commands were tested on Debian 13 and Ubuntu 26.04. With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. Before you remove `swaydesk-greeter`, go back to GDM with the commands below, or the computer may be left without a graphical login screen. The ways back need the `gdm3` package still installed. To switch to Swaydesk's login screen, run these and restart:
+These commands were tested on Debian 13 and Ubuntu 26.04. With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. Before you remove `swaydesk-greeter`, go back to GDM with the commands below, or the computer may be left without a graphical login screen. The ways back need the `gdm3` package still installed. Install `swaydesk-desktop` first: it brings the Swaydesk session, and without it this screen offers GNOME. To switch to Swaydesk's login screen, run these and restart:
 
 ```
 sudo apt install swaydesk-greeter &&
