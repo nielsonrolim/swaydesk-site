@@ -32,10 +32,11 @@ Ela roda sobre o greetd. No Debian e no Ubuntu, o greetd se liga sozinho só qua
 sudo apt install swaydesk-greeter
 ```
 
-Depois, troque. Com o GDM no Debian e no Ubuntu, use [os comandos para o GDM](#gdm). Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, não testamos a troca nem a volta, e voltar só com o `systemctl` pode deixar o computador apenas com o login em texto: recomendamos manter a tela de login que você tem. No Arch, os comandos são estes, que não testamos (com `sddm` ou `lightdm` no lugar de `gdm`, se for o seu):
+Depois, troque. Com o GDM no Debian e no Ubuntu, use [os comandos para o GDM](#gdm). Com o SDDM ou o LightDM no Debian, no Ubuntu ou no Mint, não testamos a troca nem a volta, e voltar só com o `systemctl` pode deixar o computador apenas com o login em texto: recomendamos manter a tela de login que você tem. No Arch, com [o repositório adicionado](/pt-br/install/#arch), os comandos são estes, que não testamos (com `sddm` ou `lightdm` no lugar de `gdm`, se for o seu):
 
 ```
-sudo systemctl disable gdm
+sudo pacman -Syu swaydesk-greeter &&
+sudo systemctl disable gdm &&
 sudo systemctl enable greetd
 ```
 
@@ -45,7 +46,7 @@ Para voltar à tela de login de antes: com o GDM no Debian ou no Ubuntu, use [os
 
 #### GDM no Debian e no Ubuntu {#gdm}
 
-Estes comandos foram testados no Debian 13 e no Ubuntu 26.04. Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Antes de remover o `swaydesk-greeter`, volte ao GDM com os comandos abaixo, ou o computador pode ficar sem tela de login gráfica. Para trocar para a tela de login do Swaydesk, rode estes e reinicie:
+Estes comandos foram testados no Debian 13 e no Ubuntu 26.04. Só com o `systemctl`, uma atualização do pacote `gdm3` traz o GDM de volta na próxima reinicialização. Antes de remover o `swaydesk-greeter`, volte ao GDM com os comandos abaixo, ou o computador pode ficar sem tela de login gráfica. Para voltar, o pacote `gdm3` precisa continuar instalado. Para trocar para a tela de login do Swaydesk, rode estes e reinicie:
 
 ```
 sudo apt install swaydesk-greeter &&

@@ -32,10 +32,11 @@ Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo c
 sudo apt install swaydesk-greeter
 ```
 
-Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con SDDM o LightDM en Debian, Ubuntu o Mint, no probamos el cambio ni la vuelta, y volver solo con `systemctl` puede dejar la computadora solo con el inicio de sesión en texto: recomendamos conservar la pantalla de inicio de sesión que tienes. En Arch, los comandos son estos, que no probamos (con `sddm` o `lightdm` en lugar de `gdm`, si es el tuyo):
+Después, haz el cambio. Con GDM en Debian y Ubuntu, usa [los comandos para GDM](#gdm). Con SDDM o LightDM en Debian, Ubuntu o Mint, no probamos el cambio ni la vuelta, y volver solo con `systemctl` puede dejar la computadora solo con el inicio de sesión en texto: recomendamos conservar la pantalla de inicio de sesión que tienes. En Arch, con [el repositorio agregado](/es/install/#arch), los comandos son estos, que no probamos (con `sddm` o `lightdm` en lugar de `gdm`, si es el tuyo):
 
 ```
-sudo systemctl disable gdm
+sudo pacman -Syu swaydesk-greeter &&
+sudo systemctl disable gdm &&
 sudo systemctl enable greetd
 ```
 
@@ -45,7 +46,7 @@ Para volver a la pantalla de inicio de sesión que tenías: con GDM en Debian o 
 
 #### GDM en Debian y Ubuntu {#gdm}
 
-Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia:
+Estos comandos se probaron en Debian 13 y Ubuntu 26.04. Solo con `systemctl`, una actualización del paquete `gdm3` vuelve a poner GDM en el siguiente reinicio. Antes de quitar `swaydesk-greeter`, vuelve a GDM con los comandos de abajo, o la computadora puede quedarse sin pantalla de inicio de sesión gráfica. Para volver, el paquete `gdm3` debe seguir instalado. Para cambiar a la pantalla de inicio de sesión de Swaydesk, ejecuta estos y reinicia:
 
 ```
 sudo apt install swaydesk-greeter &&
