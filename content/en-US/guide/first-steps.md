@@ -26,17 +26,57 @@ Swaydesk also has a login screen of its own, the `swaydesk-greeter` package, wit
 - after the password, it asks whatever else the system needs, such as a code or a new password when the old one has expired;
 - it uses the system keyboard layout and language, and has suspend, restart and shut down buttons.
 
-It runs on top of greetd. On Debian and Ubuntu, greetd only turns itself on when the machine has no other login screen; with GDM, SDDM or LightDM, nothing changes until you switch:
+It runs on top of greetd. On Debian and Ubuntu, greetd only turns itself on when the machine has no other login screen; with GDM, SDDM or LightDM, nothing changes until you switch. Install it first:
 
 ```
 sudo apt install swaydesk-greeter
-sudo systemctl disable gdm      # or sddm, or lightdm
+```
+
+Then switch. With GDM on Debian and Ubuntu, use [the commands for GDM](#gdm). With GDM on Arch:
+
+```
+sudo systemctl disable gdm
 sudo systemctl enable greetd
 ```
 
+With SDDM or LightDM, the same two commands with `sddm` or `lightdm` in place of `gdm` are the usual way, but we haven't tested them.
+
 On Arch, pacman doesn't enable services: after installing, run `sudo systemctl enable greetd`. On every distro, the sessions you open from this login screen use the package's own PAM service, `/etc/pam.d/swaydesk-greeter`, which also unlocks your keyring when you log in. If you customized `/etc/pam.d/greetd` (a fingerprint reader, a security key), make that change in `/etc/pam.d/swaydesk-greeter`.
 
-To go back to the login screen you had, disable greetd and enable the other one (`sudo systemctl disable greetd` and `sudo systemctl enable gdm`, for example). See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
+To go back to the login screen you had: with GDM on Debian or Ubuntu, use [the commands for GDM](#gdm), not just `systemctl`. With GDM on Arch, run `sudo systemctl disable greetd` and `sudo systemctl enable gdm`, then restart. With SDDM or LightDM, disable greetd and enable the old one the same way; we haven't tested that. See also the [FAQ](/en-us/guide/faq/#how-do-i-go-back-to-the-login-screen-i-used-before).
+
+#### GDM on Debian and Ubuntu {#gdm}
+
+With `systemctl` alone, an update of the `gdm3` package brings GDM back at the next restart. To switch to Swaydesk's login screen, run these and restart:
+
+```
+sudo systemctl disable gdm3
+sudo systemctl enable greetd
+echo /usr/sbin/greetd | sudo tee /etc/X11/default-display-manager
+```
+
+**To go back to GDM on Debian**, run these and restart. Don't use `systemctl enable gdm3` there: it does nothing, and the computer would start without a graphical login screen. The last command may print `gdm.service is not active, cannot reload`, which is harmless.
+
+```
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo dpkg-reconfigure gdm3
+```
+
+**To go back to GDM on Ubuntu**, run these and restart:
+
+```
+sudo systemctl disable greetd
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo systemctl enable gdm3
+```
+
+**Only a text login on Debian?** If you went back with `systemctl enable gdm` or `gdm3` and the computer now starts with just a text login, log in there with your user name and password, run these and then `sudo reboot`:
+
+```
+echo /usr/sbin/gdm3 | sudo tee /etc/X11/default-display-manager
+sudo dpkg-reconfigure gdm3
+```
 
 ## What you'll see
 

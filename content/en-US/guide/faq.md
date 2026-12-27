@@ -25,9 +25,7 @@ sudo ln -s /dev/null /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
 sudo systemctl daemon-reload
 ```
 
-greetd goes back to `/etc/greetd/config.toml` on the next boot. If you used GDM or SDDM, disable greetd and enable the other one again with `systemctl`.
-
-On Ubuntu 26.04, if you ran [the commands that keep Swaydesk's login screen](/en-us/install/#gdm-login), go back to GDM with the commands in that same note instead: they also write `/etc/X11/default-display-manager`, and without that line the next `gdm3` update brings Swaydesk's screen back.
+greetd goes back to `/etc/greetd/config.toml` on the next boot. With GDM on Debian or Ubuntu, don't rely on `systemctl` alone: use [the commands for GDM](/en-us/guide/first-steps/#gdm), which also repair a Debian computer that starts with only a text login. With GDM on Arch, disable greetd and enable `gdm` again with `systemctl`. With SDDM or LightDM, the same should apply, but we haven't tested it.
 
 ### The session asked for my keyring password on the first login. Is that normal?
 

@@ -25,9 +25,7 @@ sudo ln -s /dev/null /etc/systemd/system/greetd.service.d/swaydesk-greeter.conf
 sudo systemctl daemon-reload
 ```
 
-greetd vuelve a `/etc/greetd/config.toml` en el siguiente arranque. Si usabas GDM o SDDM, desactiva greetd y vuelve a activar el otro con `systemctl`.
-
-En Ubuntu 26.04, si ejecutaste [los comandos que mantienen la pantalla de inicio de sesión de Swaydesk](/es/install/#gdm-login), vuelve a GDM con los comandos de esa misma nota: también escriben `/etc/X11/default-display-manager`, y sin esa línea la próxima actualización de `gdm3` vuelve a poner la pantalla de Swaydesk.
+greetd vuelve a `/etc/greetd/config.toml` en el siguiente arranque. Con GDM en Debian o Ubuntu, no uses solo `systemctl`: sigue [los comandos para GDM](/es/guide/first-steps/#gdm), que también reparan un Debian que arranca solo con el inicio de sesión en texto. Con GDM en Arch, desactiva greetd y vuelve a activar `gdm` con `systemctl`. Con SDDM o LightDM debería valer lo mismo, pero no lo probamos.
 
 ### La sesión me pidió la contraseña del llavero en el primer inicio de sesión. ¿Es normal?
 
