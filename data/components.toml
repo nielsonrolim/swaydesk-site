@@ -29,6 +29,7 @@ id = "topbar"
 group = "bar"
 icon = "topbar"
 shot = ""
+crop = true
 bin = "swaydesk-topbar"
 src = "rust/topbar"
 tech = "rust"
