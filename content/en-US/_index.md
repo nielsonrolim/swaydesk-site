@@ -15,7 +15,7 @@ hero:
   independent: "An independent project, not affiliated with, or endorsed by, the Sway project."
   alt: "The Swaydesk desktop on Debian 13: terminal, file manager and editor side by side, the bar on top and the dock at the bottom"
   caption_dark: "Debian 13 · Sway 1.10 · dark theme"
-  caption_light: "Debian 13 · Sway 1.10 · light theme"
+  caption_light: "Debian 13 · Sway 1.10 · Light mode"
   badge: "# opens the app grid"
 demo:
   kicker: "## see it in action"

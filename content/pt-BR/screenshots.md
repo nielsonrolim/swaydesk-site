@@ -14,7 +14,7 @@ O Swaydesk no Debian 13, com o tema Adwaita escuro e a cor de destaque padrão. 
 
 {{< gallery >}}
 {{< shot "desktop" "A área de trabalho: barra no topo, dock embaixo e três janelas lado a lado" >}}
-{{< shot "desktop-light" "O mesmo, com o tema claro e a cor de destaque laranja" >}}
+{{< shot "desktop-light" "O mesmo, no modo Claro, com a cor de destaque laranja" >}}
 {{< shot "drawer" "A grade de apps, aberta com Super" >}}
 {{< shot "switcher" "Alt+Tab: as janelas na ordem de uso" >}}
 {{< shot "notifications" "A central de notificações, com o Não perturbe" >}}
