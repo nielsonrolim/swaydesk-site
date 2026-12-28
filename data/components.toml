@@ -1984,7 +1984,7 @@ start = ""
   [components.pt-br]
   name = "Tema do Desktop"
   more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
-  shot_caption = "O app Tema, com a prévia da área de trabalho, Claro, Misto e Escuro ao lado, os temas em cartões e a cor de destaque"
+  shot_caption = "O app Tema, com os temas, a prévia, o estilo, os ícones e a cor de destaque"
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
     "Os temas vêm em cartões com miniatura, um por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) e depois os outros, com busca; *Ver todos* mostra o resto.",
@@ -2011,7 +2011,7 @@ start = ""
   [components.en-us]
   name = "Desktop Theme"
   more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
-  shot_caption = "The Theme app, with the preview of the desktop, Light, Mixed and Dark beside it, the theme cards and the accent color"
+  shot_caption = "The Theme app, with the themes, the preview, the style, the icons and the accent color"
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
     "Themes are cards with thumbnails, one per family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) and then the others, with a search; *See all* shows the rest.",
@@ -2038,7 +2038,7 @@ start = ""
   [components.es]
   name = "Tema del escritorio"
   more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
-  shot_caption = "La app Tema, con la vista previa del escritorio, Claro, Mixto y Oscuro al lado, los temas en tarjetas y el color de acento"
+  shot_caption = "La app Tema, con los temas, la vista previa, el estilo, los iconos y el color de acento"
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
     "Los temas vienen en tarjetas con miniatura, una por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) y luego los demás, con búsqueda; *Ver todos* muestra el resto.",
