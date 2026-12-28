@@ -35,7 +35,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "2527bebb378c926e631fb367f2ccb18120cea26617c3a90b859c633cb2845700  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
-<p class="distro__note">En Debian con GDM, cambiar a la pantalla de inicio de sesión de Swaydesk solo con <code>systemctl</code> no dura: mira <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
+<p class="distro__note"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
 {{< /distro >}}
 {{< distro id="debian-testing" name="Debian testing" >}}
 <p class="distro__note">Rolling release: Swaydesk se prueba en ella en cada versión, pero las actualizaciones de la propia distribución pueden requerir correcciones después.</p>
@@ -96,7 +96,7 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
 
-<p id="gdm-login"><strong>En Ubuntu 26.04, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. No es nuevo en la 0.2.4: la 0.2.3 también está afectada. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
+<p id="gdm-login"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}

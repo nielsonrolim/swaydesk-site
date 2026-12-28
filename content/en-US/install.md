@@ -35,7 +35,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "2527bebb378c926e631fb367f2ccb18120cea26617c3a90b859c633cb2845700  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
-<p class="distro__note">On Debian with GDM, switching to Swaydesk’s login screen with <code>systemctl</code> alone doesn’t last: see <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a>.</p>
+<p class="distro__note"><strong>On Ubuntu 26.04 and Debian 13, GDM can come back as the login screen.</strong> If you replaced GDM with Swaydesk's login screen, an update of the <code>gdm3</code> package puts GDM back at the next restart. You can still log in: choose "Sway Desktop" in GDM's session list. To get Swaydesk's login screen back, and to go back to GDM later, use <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a>.</p>
 {{< /distro >}}
 {{< distro id="debian-testing" name="Debian testing" >}}
 <p class="distro__note">Rolling release: Swaydesk is tested on it at every release, but updates to the distribution itself may need fixes afterwards.</p>
@@ -96,7 +96,7 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">On Ubuntu and Mint, GTK’s own windows (such as the file chooser) need your language’s GNOME language pack. Swaydesk shows a one-time notice with the command; you can also install it now, for example for Portuguese: <code>sudo apt install language-pack-gnome-pt</code>.</p>
 
-<p id="gdm-login"><strong>On Ubuntu 26.04, GDM can come back as the login screen.</strong> If you replaced GDM with Swaydesk's login screen, an update of the <code>gdm3</code> package puts GDM back at the next restart. You can still log in: choose "Sway Desktop" in GDM's session list. It isn't new in 0.2.4: 0.2.3 is affected too. To get Swaydesk's login screen back, and to go back to GDM later, use <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a>.</p>
+<p id="gdm-login"><strong>On Ubuntu 26.04 and Debian 13, GDM can come back as the login screen.</strong> If you replaced GDM with Swaydesk's login screen, an update of the <code>gdm3</code> package puts GDM back at the next restart. You can still log in: choose "Sway Desktop" in GDM's session list. To get Swaydesk's login screen back, and to go back to GDM later, use <a href="/en-us/guide/first-steps/#gdm">the commands for GDM</a>.</p>
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}

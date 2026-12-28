@@ -40,6 +40,8 @@ No Arch:
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 ```
 
+No Arch, deixe de fora o `pipewire-jack` se você usa o `jack2` (o CachyOS já vem com ele), e o `pipewire-pulse` se usa o PulseAudio.
+
 Depois, instale a tela de login (no Debian, no Ubuntu e no Mint; o comando do Arch está mais abaixo):
 
 ```
