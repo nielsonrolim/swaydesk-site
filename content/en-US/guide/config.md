@@ -24,7 +24,7 @@ Before 0.1.4, the `swaydesk` folders were called `sway-desktop`: `~/.config/sway
 
 ```
 swaydesk-theme families                  # the installed theme families
-swaydesk-theme pick Adwaita dark teal    # family, light or dark, and color
+swaydesk-theme pick Adwaita dark teal    # family; light, mixed or dark; and color
 swaydesk-theme current                   # the theme, icons and color in use
 swaydesk-theme cursor 32                 # the cursor size; with no number, the sizes the cursor theme has
 ```
@@ -32,6 +32,31 @@ swaydesk-theme cursor 32                 # the cursor size; with no number, the 
 The colors are the Papirus folder colors; `swaydesk-theme colors` lists them all.
 
 The cursor size is in the app too, in the **Cursor size** list below the icons, which shows only the sizes your cursor theme has. A choice applies at once, without **Apply**: GTK 4 and Qt 6 apps follow right away, and older ones (GTK 3, Qt 5, Electron and X11 apps) when you open them again. A `seat` line of your own in `~/.config/sway/config.d/99-local.conf` wins, and comes back at the next reload or login.
+
+## Light, Mixed and Dark
+
+The **Desktop Theme** app has three modes:
+
+| Mode | Windows | Bar, dock and popups |
+| --- | --- | --- |
+| Light | light | light |
+| Mixed | light | dark |
+| Dark | dark | dark |
+
+A theme with only a light or only a dark version offers only the modes it can. The lock screen and the login screen stay dark. In Light, the bar, the dock and the popups take the theme's background; if it can't be read from the theme's files, they stay dark grey.
+
+From a terminal:
+
+```
+swaydesk-theme pick Adwaita light teal   # light windows, bar, dock and popups
+swaydesk-theme pick Adwaita mixed teal   # light windows; dark bar, dock and popups
+swaydesk-theme pick Adwaita dark teal    # all dark
+swaydesk-theme components light          # only the bar, dock and popups; dark goes back
+```
+
+The `config.toml` key is `light_components = true` (Light). Without it, a light theme gives Mixed.
+
+## The file
 
 Here's a sample file with the keys you can change by hand:
 

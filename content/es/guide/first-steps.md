@@ -28,11 +28,19 @@ Swaydesk también tiene una pantalla de inicio de sesión propia, el paquete `sw
 
 Funciona sobre greetd. En Debian y Ubuntu, greetd se activa por sí mismo solo cuando la computadora no tiene otra pantalla de inicio de sesión; con GDM, SDDM o LightDM, nada cambia hasta que hagas el cambio. Antes, ten instalado el paquete `swaydesk-desktop` ([cómo instalarlo](/es/install/)): trae la sesión de Swaydesk, y sin él esta pantalla preselecciona otra sesión:
 
+En Debian, Ubuntu y Mint:
+
 ```
 sudo apt install swaydesk-desktop
 ```
 
-Después, instala la pantalla de inicio de sesión:
+En Arch:
+
+```
+sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
+```
+
+Después, instala la pantalla de inicio de sesión (en Debian, Ubuntu y Mint; el comando de Arch está más abajo):
 
 ```
 sudo apt install swaydesk-greeter
@@ -106,7 +114,7 @@ También aplica el tema y el color de acento a las aplicaciones GTK, la barra, l
 
 ## Lo primero que hacer
 
-- **Tema y color de acento:** abre la aplicación **Tema del escritorio** desde la cuadrícula de aplicaciones. Elige una familia de temas, clara u oscura, y un color; **Aplicar** cambia todo de una vez, y la ventana sigue abierta para que pruebes otra combinación.
+- **Tema y color de acento:** abre la aplicación **Tema del escritorio** desde la cuadrícula de aplicaciones. Elige una familia de temas, un modo (Claro, Mixto u Oscuro) y un color; **Aplicar** cambia todo de una vez, y la ventana sigue abierta para que pruebes otra combinación.
 - **Pantallas:** abre la aplicación **Pantallas** desde la cuadrícula de aplicaciones para ajustar la posición, la resolución y la escala de tus pantallas. Cada conjunto de monitores guarda tu elección, que vuelve sola cuando conectas las mismas pantallas.
 - **Teclado:** Swaydesk empieza con la distribución del sistema. Para usar dos distribuciones, por ejemplo US y US International, edita `99-local.conf` (mira [Configuración](/es/guide/config/)). `Super`+`Space` cambia entre ellas, y el icono del teclado de la barra muestra la actual.
 - **Wi-Fi:** haz clic en el icono de red de la barra, elige la red y escribe la contraseña.

@@ -24,7 +24,7 @@ O `~/.config/swaydesk/config.toml` vale para todas as peças do Swaydesk. O jeit
 
 ```
 swaydesk-theme families                  # as famílias de temas instaladas
-swaydesk-theme pick Adwaita dark teal    # família, claro ou escuro, e a cor
+swaydesk-theme pick Adwaita dark teal    # família, light, mixed ou dark, e a cor
 swaydesk-theme current                   # o tema, os ícones e a cor em uso
 swaydesk-theme cursor 32                 # o tamanho do cursor; sem número, os tamanhos que o tema do cursor tem
 ```
@@ -32,6 +32,31 @@ swaydesk-theme cursor 32                 # o tamanho do cursor; sem número, os 
 As cores aceitas são as das pastas do Papirus; `swaydesk-theme colors` lista todas.
 
 O tamanho do cursor também está no app, na lista **Tamanho do cursor** abaixo dos ícones, que só mostra os tamanhos que o tema do cursor tem. A escolha vale na hora, sem **Aplicar**: os apps GTK 4 e Qt 6 mudam na mesma hora, e os mais antigos (GTK 3, Qt 5, Electron e os apps X11) quando você os abre de novo. Uma linha `seat` sua no `~/.config/sway/config.d/99-local.conf` vale mais e volta no próximo reload ou login.
+
+## Claro, Misto e Escuro
+
+O app **Tema do Desktop** tem três modos:
+
+| Modo | Janelas | Barra, dock e popups |
+| --- | --- | --- |
+| Claro | claras | claros |
+| Misto | claras | escuros |
+| Escuro | escuras | escuros |
+
+Um tema que só tem a versão clara ou só a escura oferece apenas os modos possíveis. A tela de bloqueio e a de login continuam escuras. No Claro, a barra, a dock e os popups usam o fundo do tema; se ele não puder ser lido dos arquivos do tema, ficam em cinza escuro.
+
+No terminal:
+
+```
+swaydesk-theme pick Adwaita light teal   # janelas, barra, dock e popups claros
+swaydesk-theme pick Adwaita mixed teal   # janelas claras; barra, dock e popups escuros
+swaydesk-theme pick Adwaita dark teal    # tudo escuro
+swaydesk-theme components light          # só a barra, a dock e os popups; dark volta
+```
+
+A chave no `config.toml` é `light_components = true` (Claro). Sem ela, um tema claro dá o Misto.
+
+## O arquivo
 
 Um exemplo do arquivo, com as chaves que você pode mudar à mão:
 
