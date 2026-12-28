@@ -2002,7 +2002,7 @@ start = ""
     "O modo em uso aparece marcado na cor de destaque.",
     "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
     "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
-    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; no *Claro*, todos menos o bloqueio usam o fundo do tema claro. Sem uma cor que sirva no tema, fica o cinza escuro. No *Misto*, eles ficam no cinza escuro. O bloqueio e a tela de login são sempre escuros.",
+    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; no *Claro*, todos menos o bloqueio usam o fundo do tema claro. No *Misto*, e quando o tema não tem uma cor que sirva, eles ficam em cinza escuro. O bloqueio e a tela de login são sempre escuros.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -2029,7 +2029,7 @@ start = ""
     "The mode in use is shown selected in the accent color.",
     "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
     "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
-    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; in *Light*, all but the lock screen use the light theme's background. When the theme has no usable color, they stay dark grey. In *Mixed*, they stay dark grey. The lock and login screens are always dark.",
+    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; in *Light*, all but the lock screen use the light theme's background. In *Mixed*, and when the theme has no usable color, they are dark grey. The lock and login screens are always dark.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -2056,7 +2056,7 @@ start = ""
     "El modo en uso aparece marcado en el color de acento.",
     "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
     "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
-    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; en *Claro*, todos menos el bloqueo usan el fondo del tema claro. Si el tema no tiene un color que sirva, quedan en gris oscuro. En *Mixto*, quedan en gris oscuro. El bloqueo y la pantalla de inicio de sesión son siempre oscuros.",
+    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; en *Claro*, todos menos el bloqueo usan el fondo del tema claro. En *Mixto*, y cuando el tema no tiene un color que sirva, quedan en gris oscuro. El bloqueo y la pantalla de inicio de sesión son siempre oscuros.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
