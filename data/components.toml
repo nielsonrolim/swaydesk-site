@@ -1984,7 +1984,7 @@ start = ""
   [components.pt-br]
   name = "Tema do Desktop"
   more_alts = ["A seção Componentes: Cantos retos e a opacidade ligados", "Cantos retos: um popup, a dock e uma janela, todos retos"]
-  shot_caption = "O app Tema, com os temas, a prévia, o estilo, os ícones e a cor de destaque"
+  shot_caption = "O app Tema, com a prévia da área de trabalho, Claro, Misto e Escuro ao lado, os temas em cartões e a cor de destaque"
   text = "Escolhe o tema GTK, os ícones, a cor de destaque e o tamanho do cursor, e aplica tudo de uma vez, também nos apps GTK e libadwaita. Por padrão, a cor de destaque acompanha o papel de parede, inclusive o do dia (**Usar a cor do papel de parede**); escolher uma cor à mão desliga isso."
   features = [
     "Os temas vêm em cartões com miniatura, um por família (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) e depois os outros, com busca; *Ver todos* mostra o resto.",
@@ -2002,7 +2002,7 @@ start = ""
     "O modo em uso aparece marcado na cor de destaque.",
     "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
     "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
-    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; no *Claro*, todos menos o bloqueio usam o fundo do tema claro. Sem uma cor que sirva no tema, fica o cinza escuro. O bloqueio e a tela de login são sempre escuros.",
+    "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; no *Claro*, todos menos o bloqueio usam o fundo do tema claro. No *Misto*, e quando o tema não tem uma cor que sirva, eles ficam em cinza escuro. O bloqueio e a tela de login são sempre escuros.",
   ]
   keys = "Na grade de apps"
   guide = "guide/config/"
@@ -2011,7 +2011,7 @@ start = ""
   [components.en-us]
   name = "Desktop Theme"
   more_alts = ["The Components section, with Square corners and the opacity on", "Square corners: a popup, the dock and a window, all square"]
-  shot_caption = "The Theme app, with the themes, the preview, the style, the icons and the accent color"
+  shot_caption = "The Theme app, with the preview of the desktop, Light, Mixed and Dark beside it, the theme cards and the accent color"
   text = "Picks the GTK theme, the icons, the accent color and the cursor size, and applies them all at once, GTK and libadwaita apps included. By default the accent color follows the wallpaper, the daily one included (**Use the wallpaper's color**); picking a color yourself turns that off."
   features = [
     "Themes are cards with thumbnails, one per family (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) and then the others, with a search; *See all* shows the rest.",
@@ -2029,7 +2029,7 @@ start = ""
     "The mode in use is shown selected in the accent color.",
     "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
     "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
-    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; in *Light*, all but the lock screen use the light theme's background. When the theme has no usable color, they stay dark grey. The lock and login screens are always dark.",
+    "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; in *Light*, all but the lock screen use the light theme's background. In *Mixed*, and when the theme has no usable color, they are dark grey. The lock and login screens are always dark.",
   ]
   keys = "In the app grid"
   guide = "guide/config/"
@@ -2038,7 +2038,7 @@ start = ""
   [components.es]
   name = "Tema del escritorio"
   more_alts = ["La sección Componentes, con Esquinas rectas y la opacidad activadas", "Esquinas rectas: un popup, el dock y una ventana, todo recto"]
-  shot_caption = "La app Tema, con los temas, la vista previa, el estilo, los iconos y el color de acento"
+  shot_caption = "La app Tema, con la vista previa del escritorio, Claro, Mixto y Oscuro al lado, los temas en tarjetas y el color de acento"
   text = "Elige el tema GTK, los iconos, el color de acento y el tamaño del cursor, y los aplica todos a la vez, incluidas las aplicaciones GTK y libadwaita. De forma predeterminada, el color de acento sigue al fondo de pantalla, incluido el del día (**Usar el color del fondo de pantalla**); elegir un color tú mismo lo desactiva."
   features = [
     "Los temas vienen en tarjetas con miniatura, una por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) y luego los demás, con búsqueda; *Ver todos* muestra el resto.",
@@ -2056,7 +2056,7 @@ start = ""
     "El modo en uso aparece marcado en el color de acento.",
     "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
     "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
-    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; en *Claro*, todos menos el bloqueo usan el fondo del tema claro. Si el tema no tiene un color que sirva, quedan en gris oscuro. El bloqueo y la pantalla de inicio de sesión son siempre oscuros.",
+    "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; en *Claro*, todos menos el bloqueo usan el fondo del tema claro. En *Mixto*, y cuando el tema no tiene un color que sirva, quedan en gris oscuro. El bloqueo y la pantalla de inicio de sesión son siempre oscuros.",
   ]
   keys = "En la cuadrícula de aplicaciones"
   guide = "guide/config/"
@@ -2427,7 +2427,8 @@ start = ""
   text = "Aplica o tema GTK, os ícones e a cor de destaque pela linha de comando (`swaydesk-theme`) e grava, do `~/.config/swaydesk/config.toml`, os arquivos que o Sway, a barra e os apps leem: depois de editá-lo à mão, rode `swaydesk-desktop-config apply`."
   features = [
     "`swaydesk-theme list`, `current`, `families` e `colors` mostram os temas instalados, o em uso e as cores de pasta do Papirus.",
-    "`swaydesk-theme set` ou `pick` (família, claro ou escuro, cor) troca o tema, com `--accent`, `--folders` e `--icons` opcionais.",
+    "`swaydesk-theme set` ou `pick` (família; `light`, `mixed` ou `dark`; cor) troca o tema, com `--accent`, `--folders` e `--icons` opcionais.",
+    "`swaydesk-theme components light` deixa claros a barra, a dock e os popups; `dark` volta.",
     "`swaydesk-theme icons` e `cursor` trocam só o tema de ícones ou o tamanho do cursor (de 16 a 96).",
     "`swaydesk-theme accent-auto` aplica a cor do Papirus mais próxima da do papel de parede; `--print` só diz qual é.",
     "O `accent_auto` fica ligado quando vale true, ou quando está ausente e existe um arquivo de papel de parede.",
@@ -2448,7 +2449,8 @@ start = ""
   text = "Sets the GTK theme, the icons and the accent color from the terminal (`swaydesk-theme`), and writes the files Sway, the bar and the apps read from `~/.config/swaydesk/config.toml`: run `swaydesk-desktop-config apply` after editing it by hand."
   features = [
     "`swaydesk-theme list`, `current`, `families` and `colors` show the installed themes, the one in use and the Papirus folder colors.",
-    "`swaydesk-theme set` or `pick` (family, light or dark, color) switches the theme, with optional `--accent`, `--folders` and `--icons`.",
+    "`swaydesk-theme set` or `pick` (family; `light`, `mixed` or `dark`; color) switches the theme, with optional `--accent`, `--folders` and `--icons`.",
+    "`swaydesk-theme components light` makes the bar, dock and popups light; `dark` turns them back.",
     "`swaydesk-theme icons` and `cursor` change only the icon theme or the cursor size (16 to 96).",
     "`swaydesk-theme accent-auto` applies the wallpaper's nearest Papirus color; `--print` only names it.",
     "`accent_auto` is on when set to true, or when it's absent and there's a wallpaper file.",
@@ -2469,7 +2471,8 @@ start = ""
   text = "Aplica el tema GTK, los iconos y el color de acento desde la línea de comandos (`swaydesk-theme`) y escribe, desde `~/.config/swaydesk/config.toml`, los archivos que leen Sway, la barra y las aplicaciones: después de editarlo a mano, ejecuta `swaydesk-desktop-config apply`."
   features = [
     "`swaydesk-theme list`, `current`, `families` y `colors` muestran los temas instalados, el que está en uso y los colores de carpeta de Papirus.",
-    "`swaydesk-theme set` o `pick` (familia, claro u oscuro, color) cambia el tema, con `--accent`, `--folders` e `--icons` opcionales.",
+    "`swaydesk-theme set` o `pick` (familia; `light`, `mixed` o `dark`; color) cambia el tema, con `--accent`, `--folders` e `--icons` opcionales.",
+    "`swaydesk-theme components light` pone claros la barra, el dock y las ventanas emergentes; `dark` los devuelve.",
     "`swaydesk-theme icons` y `cursor` cambian solo el tema de iconos o el tamaño del cursor (de 16 a 96).",
     "`swaydesk-theme accent-auto` aplica el color de Papirus más cercano al del fondo de pantalla; `--print` solo dice cuál es.",
     "`accent_auto` está activado cuando vale true, o cuando falta y existe un archivo de fondo de pantalla.",

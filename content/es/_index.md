@@ -15,7 +15,7 @@ hero:
   independent: "Proyecto independiente, sin afiliación ni respaldo del proyecto Sway."
   alt: "Escritorio de Swaydesk en Debian 13: terminal, gestor de archivos y editor lado a lado, la barra arriba y la dock abajo"
   caption_dark: "Debian 13 · Sway 1.10 · tema oscuro"
-  caption_light: "Debian 13 · Sway 1.10 · tema claro"
+  caption_light: "Debian 13 · Sway 1.10 · modo Claro"
   badge: "# abre la cuadrícula de aplicaciones"
 demo:
   kicker: "## míralo en acción"

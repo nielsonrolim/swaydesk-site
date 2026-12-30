@@ -14,7 +14,7 @@ Swaydesk on Debian 13, with the dark Adwaita theme and the default accent color.
 
 {{< gallery >}}
 {{< shot "desktop" "The desktop: the bar on top, the dock at the bottom and three windows side by side" >}}
-{{< shot "desktop-light" "The same, with the light theme and the orange accent color" >}}
+{{< shot "desktop-light" "The same, in Light, with the orange accent color" >}}
 {{< shot "drawer" "The app grid, opened with Super" >}}
 {{< shot "switcher" "Alt+Tab: windows in the order of use" >}}
 {{< shot "notifications" "The notification center, with Do Not Disturb" >}}

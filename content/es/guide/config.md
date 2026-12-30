@@ -31,7 +31,7 @@ swaydesk-theme cursor 32                 # el tamaño del cursor; sin número, l
 
 Los colores son los de las carpetas de Papirus; `swaydesk-theme colors` los muestra todos.
 
-El tamaño del cursor también está en la aplicación, en la lista **Tamaño del cursor** debajo de los iconos, que solo muestra los tamaños que tiene el tema del cursor. La elección se aplica al instante, sin **Aplicar**: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/99-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
+El tamaño del cursor también está en la aplicación, en la tarjeta **Cursor**, al lado de los iconos, que solo muestra los tamaños que tiene el tema del cursor. La elección se aplica al instante, sin **Aplicar**: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/99-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
 
 ## Claro, Mixto y Oscuro
 
@@ -44,6 +44,8 @@ La aplicación **Tema del escritorio** tiene tres modos:
 | Oscuro | oscuras | oscuras |
 
 Un tema que solo tiene la versión clara o solo la oscura ofrece únicamente los modos posibles. La pantalla de bloqueo y la de inicio de sesión siguen oscuras. En Claro, la barra, la dock y las ventanas emergentes usan el fondo del tema; si no se puede leer en los archivos del tema, se quedan en gris oscuro.
+
+Después de actualizar desde una versión anterior a la 0.2.5, cierra la sesión y vuelve a entrar antes de usar el Claro.
 
 Desde una terminal:
 

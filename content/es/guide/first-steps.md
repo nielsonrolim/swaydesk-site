@@ -40,6 +40,8 @@ En Arch:
 sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 ```
 
+En Arch, omite `pipewire-jack` si usas `jack2` (CachyOS ya lo trae), y `pipewire-pulse` si usas PulseAudio.
+
 Después, instala la pantalla de inicio de sesión (en Debian, Ubuntu y Mint; el comando de Arch está más abajo):
 
 ```
