@@ -35,7 +35,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "2527bebb378c926e631fb367f2ccb18120cea26617c3a90b859c633cb2845700  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
-<p class="distro__note"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
+<p class="distro__note"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Swaydesk" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
 {{< /distro >}}
 {{< distro id="debian-testing" name="Debian testing" >}}
 <p class="distro__note">Rolling release: Swaydesk se prueba en ella en cada versión, pero las actualizaciones de la propia distribución pueden requerir correcciones después.</p>
@@ -96,7 +96,7 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">En Ubuntu y Mint, las ventanas propias de GTK (como el selector de archivos) necesitan el paquete de idioma de GNOME de tu idioma. Swaydesk muestra un aviso, una sola vez, con el comando; también puedes instalarlo ahora, por ejemplo para el español: <code>sudo apt install language-pack-gnome-es</code>.</p>
 
-<p id="gdm-login"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Sway Desktop" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
+<p id="gdm-login"><strong>En Ubuntu 26.04 y Debian 13, GDM puede volver a ser la pantalla de inicio de sesión.</strong> Si reemplazaste GDM por la pantalla de inicio de sesión de Swaydesk, una actualización del paquete <code>gdm3</code> vuelve a poner GDM en el siguiente reinicio. Aún puedes entrar: elige "Swaydesk" en la lista de sesiones de GDM. Para recuperar la pantalla de inicio de sesión de Swaydesk, y para volver a GDM más adelante, usa <a href="/es/guide/first-steps/#gdm">los comandos para GDM</a>.</p>
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
@@ -137,7 +137,7 @@ sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 
 ## Después de instalar
 
-Cierra la sesión y elige **Sway Desktop** en la pantalla de inicio de sesión que ya usas. Los [primeros pasos](/es/guide/first-steps/) explican el resto.
+Cierra la sesión y elige **Swaydesk** en la pantalla de inicio de sesión que ya usas. Los [primeros pasos](/es/guide/first-steps/) explican el resto.
 
 La pantalla de inicio de sesión propia de Swaydesk es opcional si ya tienes una (GDM, SDDM, LightDM). Sin un gestor de inicio de sesión, como en una instalación mínima o de servidor, el sistema arranca en una consola de texto, y es `swaydesk-greeter` el que te da un inicio de sesión gráfico: mira [cómo instalarlo y cómo volver atrás](/es/guide/first-steps/#la-pantalla-de-inicio-de-sesión-de-swaydesk).
 
@@ -145,7 +145,7 @@ La pantalla de inicio de sesión propia de Swaydesk es opcional si ya tienes una
 
 | Paquete | Qué trae |
 | --- | --- |
-| `swaydesk-desktop` | La sesión completa, "Sway Desktop" en la pantalla de inicio de sesión, con todos los componentes |
+| `swaydesk-desktop` | La sesión completa, "Swaydesk" en la pantalla de inicio de sesión, con todos los componentes |
 | `swaydesk-greeter` | La pantalla de inicio de sesión de Swaydesk, sobre greetd: opcional con otro gestor de inicio de sesión, necesaria para un inicio de sesión gráfico sin uno |
 | `swaydesk-archive-keyring` | Solo Debian, Ubuntu y Mint: la clave y el repositorio, siempre al día |
 

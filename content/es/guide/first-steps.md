@@ -15,14 +15,14 @@ Si ya usas una pantalla de inicio de sesión, como la de GNOME (GDM), la de KDE 
 - **SDDM:** usa el menú de sesión de la esquina inferior izquierda;
 - **LightDM:** usa el icono o el menú de sesión (en Mint, junto a tu nombre; en otros temas, en el panel superior).
 
-Elige **Sway Desktop** y escribe tu contraseña. La pantalla de inicio de sesión recuerda la elección para la próxima vez. Si también ves una sesión llamada solo **Sway**, esa viene del paquete de Sway y no tiene nada de Swaydesk: usa **Sway Desktop**.
+Elige **Swaydesk** y escribe tu contraseña. La pantalla de inicio de sesión recuerda la elección para la próxima vez. Si también ves una sesión llamada solo **Sway**, esa viene del paquete de Sway y no tiene nada de Swaydesk: usa **Swaydesk**.
 
 ### La pantalla de inicio de sesión de Swaydesk
 
 Swaydesk también tiene una pantalla de inicio de sesión propia, el paquete `swaydesk-greeter`, con el mismo aspecto que la pantalla de bloqueo. Con GDM, SDDM o LightDM es opcional. Sin un gestor de inicio de sesión, como en una instalación mínima o de servidor, el sistema arranca en una consola de texto, y es la que te da un inicio de sesión gráfico. Lo que hace:
 
 - lista las cuentas de la computadora con sus imágenes, además de **Otro usuario…** para escribir un nombre;
-- recuerda la última cuenta y la sesión de cada persona, con **Sway Desktop** al principio de la lista;
+- recuerda la última cuenta y la sesión de cada persona, con **Swaydesk** al principio de la lista;
 - después de la contraseña, pide lo que el sistema necesite, como un código o una contraseña nueva cuando la anterior venció;
 - usa la distribución del teclado y el idioma del sistema, y tiene botones para suspender, reiniciar y apagar.
 

@@ -11,9 +11,9 @@ description: Problemas conocidos y qué hacer con cada uno.
 
 Inicia sesión en tu otra sesión (GNOME, KDE o la que tengas) y busca el error en `~/.local/state/sway/sway.log`. El registro del intento anterior está al lado, en `sway.log.old`.
 
-### La pantalla de inicio de sesión muestra "Sway" y "Sway Desktop". ¿Cuál elijo?
+### La pantalla de inicio de sesión muestra "Sway" y "Swaydesk". ¿Cuál elijo?
 
-**Sway Desktop**. La sesión **Sway** viene del paquete de Sway e inicia Sway sin más, sin el entorno que prepara Swaydesk.
+**Swaydesk**. La sesión **Sway** viene del paquete de Sway e inicia Sway sin más, sin el entorno que prepara Swaydesk.
 
 ### ¿Cómo vuelvo a la pantalla de inicio de sesión que usaba antes?
 

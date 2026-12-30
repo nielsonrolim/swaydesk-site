@@ -35,7 +35,7 @@ curl -fsSL https://download.opensuse.org/repositories/home:/nielsonrolim/Debian_
 echo "2527bebb378c926e631fb367f2ccb18120cea26617c3a90b859c633cb2845700  $HOME/swaydesk-archive-keyring_2026.11.20_all.deb" | sha256sum -c && sudo dpkg -i ~/swaydesk-archive-keyring_2026.11.20_all.deb && rm ~/swaydesk-archive-keyring_2026.11.20_all.deb &&
 sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
-<p class="distro__note"><strong>No Ubuntu 26.04 e no Debian 13, o GDM pode voltar a ser a tela de login.</strong> Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote <code>gdm3</code> traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Sway Desktop" na lista de sessões do GDM. Para ter de volta a tela de login do Swaydesk, e para voltar ao GDM depois, use <a href="/pt-br/guide/first-steps/#gdm">os comandos para o GDM</a>.</p>
+<p class="distro__note"><strong>No Ubuntu 26.04 e no Debian 13, o GDM pode voltar a ser a tela de login.</strong> Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote <code>gdm3</code> traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Swaydesk" na lista de sessões do GDM. Para ter de volta a tela de login do Swaydesk, e para voltar ao GDM depois, use <a href="/pt-br/guide/first-steps/#gdm">os comandos para o GDM</a>.</p>
 {{< /distro >}}
 {{< distro id="debian-testing" name="Debian testing" >}}
 <p class="distro__note">Distribuição contínua: o Swaydesk é testado nela a cada lançamento, mas atualizações da própria distribuição podem exigir correções depois.</p>
@@ -96,7 +96,7 @@ sudo apt update && sudo apt install swaydesk-desktop
 {{< /oneline >}}
 <p class="distro__note">No Ubuntu e no Mint, as janelas do próprio GTK (como o seletor de arquivos) precisam do pacote de idioma do GNOME da sua língua. O Swaydesk mostra um aviso, uma vez, com o comando; você também pode instalá-lo já, por exemplo para o português: <code>sudo apt install language-pack-gnome-pt</code>.</p>
 
-<p id="gdm-login"><strong>No Ubuntu 26.04 e no Debian 13, o GDM pode voltar a ser a tela de login.</strong> Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote <code>gdm3</code> traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Sway Desktop" na lista de sessões do GDM. Para ter de volta a tela de login do Swaydesk, e para voltar ao GDM depois, use <a href="/pt-br/guide/first-steps/#gdm">os comandos para o GDM</a>.</p>
+<p id="gdm-login"><strong>No Ubuntu 26.04 e no Debian 13, o GDM pode voltar a ser a tela de login.</strong> Se você trocou o GDM pela tela de login do Swaydesk, uma atualização do pacote <code>gdm3</code> traz o GDM de volta na próxima reinicialização. Ainda dá para entrar: escolha "Swaydesk" na lista de sessões do GDM. Para ter de volta a tela de login do Swaydesk, e para voltar ao GDM depois, use <a href="/pt-br/guide/first-steps/#gdm">os comandos para o GDM</a>.</p>
 
 {{< /distro >}}
 {{< distro id="arch" name="Arch Linux" >}}
@@ -137,7 +137,7 @@ sudo pacman -Syu swaydesk-desktop pipewire-jack pipewire-pulse
 
 ## Depois de instalar
 
-Saia da sessão e, na tela de login de sempre, escolha **Sway Desktop**. Os [primeiros passos](/pt-br/guide/first-steps/) explicam o resto.
+Saia da sessão e, na tela de login de sempre, escolha **Swaydesk**. Os [primeiros passos](/pt-br/guide/first-steps/) explicam o resto.
 
 A tela de login do Swaydesk é opcional se você já tem uma (GDM, SDDM, LightDM). Sem um gerenciador de login, como numa instalação mínima ou de servidor, o sistema abre num console de texto, e é o `swaydesk-greeter` que dá o login gráfico: veja [como instalar e como voltar](/pt-br/guide/first-steps/#a-tela-de-login-do-swaydesk).
 
@@ -145,7 +145,7 @@ A tela de login do Swaydesk é opcional se você já tem uma (GDM, SDDM, LightDM
 
 | Pacote | O que traz |
 | --- | --- |
-| `swaydesk-desktop` | A sessão completa, "Sway Desktop" na tela de login, com todos os componentes |
+| `swaydesk-desktop` | A sessão completa, "Swaydesk" na tela de login, com todos os componentes |
 | `swaydesk-greeter` | A tela de login do Swaydesk, sobre o greetd: opcional com outro gerenciador de login, necessária para entrar no modo gráfico sem um |
 | `swaydesk-archive-keyring` | Só Debian, Ubuntu e Mint: a chave e o repositório, sempre em dia |
 
