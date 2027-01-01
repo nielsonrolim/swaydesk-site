@@ -1103,17 +1103,17 @@ off = ""
 page = false
   [components.pt-br]
   name = "Lançador"
-  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`), e a tela atrás fica escurecida, como na grade. Digitar *Bloquear*, *Sair*, *Suspender*, *Reiniciar* ou *Desligar* acha as ações de sessão; sair, reiniciar e desligar pedem confirmação."
+  text = "O rofi com quatro abas: apps, janelas abertas, área de transferência e busca na web (com prefixos como `w` para a Wikipédia). Um clique abre o item, e um clique fora fecha (pelo `swaydesk-click-catcher`), e a tela atrás fica escurecida, como na grade. Ele segue a opacidade escolhida para os componentes. Digitar *Bloquear*, *Sair*, *Suspender*, *Reiniciar* ou *Desligar* acha as ações de sessão; sair, reiniciar e desligar pedem confirmação."
   keys = "`Alt`+`Espaço`"
   guide = "guide/desktop/#o-lançador"
   [components.en-us]
   name = "Launcher"
-  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`), and the screen behind is dimmed, as behind the app grid. Typing *Lock*, *Log out*, *Suspend*, *Restart* or *Shut down* finds the session actions; log out, restart and shut down ask first."
+  text = "rofi with four tabs: apps, open windows, clipboard and web search (with prefixes such as `w` for Wikipedia). One click opens an entry, and a click outside closes it (through `swaydesk-click-catcher`), and the screen behind is dimmed, as behind the app grid. It follows the opacity you choose for the components. Typing *Lock*, *Log out*, *Suspend*, *Restart* or *Shut down* finds the session actions; log out, restart and shut down ask first."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#the-launcher"
   [components.es]
   name = "Lanzador"
-  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`), y la pantalla de atrás se oscurece, como detrás de la cuadrícula. Escribir *Bloquear*, *Cerrar sesión*, *Suspender*, *Reiniciar* o *Apagar* encuentra las acciones de sesión; cerrar sesión, reiniciar y apagar piden confirmación."
+  text = "rofi con cuatro pestañas: aplicaciones, ventanas abiertas, portapapeles y búsqueda web (con prefijos como `w` para Wikipedia). Un clic abre una entrada, y un clic afuera lo cierra (con `swaydesk-click-catcher`), y la pantalla de atrás se oscurece, como detrás de la cuadrícula. Sigue la opacidad que elijas para los componentes. Escribir *Bloquear*, *Cerrar sesión*, *Suspender*, *Reiniciar* o *Apagar* encuentra las acciones de sesión; cerrar sesión, reiniciar y apagar piden confirmación."
   keys = "`Alt`+`Space`"
   guide = "guide/desktop/#el-lanzador"
 
@@ -1389,6 +1389,7 @@ unit = true
   name = "Indicador de volume e brilho"
   text = "Ícone, barra e porcentagem embaixo na tela, acima da dock, por um segundo."
   features = [
+    "Quando um atalho muda a organização das janelas, o indicador mostra por um segundo um desenho pequeno dela e o nome.",
     "As teclas de volume mudam o volume de 5% em 5%, na cor de destaque.",
     "No mudo, o ícone vira um alto-falante cortado e a barra fica cinza.",
     "As teclas de brilho o mudam de 5% em 5%, nunca abaixo de 1%, com a barra branca.",
@@ -1404,6 +1405,7 @@ unit = true
   name = "Volume and brightness indicator"
   text = "Icon, bar and percentage at the bottom of the screen, above the dock, for a second."
   features = [
+    "When a shortcut changes the window layout, the indicator shows a small drawing of it and its name for a second.",
     "The volume keys change the volume 5% at a time, shown in the accent color.",
     "Muted, the icon becomes a crossed-out speaker and the bar turns grey.",
     "The brightness keys change it 5% at a time, never below 1%, with a white bar.",
@@ -1419,6 +1421,7 @@ unit = true
   name = "Indicador de volumen y brillo"
   text = "Icono, barra y porcentaje en la parte inferior de la pantalla, sobre la dock, durante un segundo."
   features = [
+    "Cuando un atajo cambia la disposición de las ventanas, el indicador muestra durante un segundo un pequeño dibujo de ella y su nombre.",
     "Las teclas de volumen lo cambian de 5% en 5%, en el color de acento.",
     "En silencio, el icono pasa a un altavoz tachado y la barra se vuelve gris.",
     "Las teclas de brillo lo cambian de 5% en 5%, nunca por debajo del 1%, con la barra blanca.",
@@ -1876,7 +1879,7 @@ optional = ["blueman", "pavucontrol", "power-profiles-daemon"]
 start = ""
   [components.pt-br]
   name = "Configurações"
-  text = "Uma janela só, com um painel para cada parte do desktop numa barra lateral: **Aparência**, **Telas**, **Teclado**, **Mouse e touchpad**, **Energia e bloqueio**, **Desktop**, **Apps padrão**, **Região** e **Sobre**. Cada painel grava só as chaves dele, nos mesmos arquivos que você editaria à mão, e mantém os seus comentários."
+  text = "Uma janela só, com um painel para cada parte do desktop numa barra lateral: **Desktop**, **Aparência**, **Telas**, **Janelas**, **Teclado**, **Mouse e touchpad**, **Energia e bloqueio**, **Apps padrão**, **Região** e **Sobre**. Cada painel grava só as chaves dele, nos mesmos arquivos que você editaria à mão, e mantém os seus comentários. A janela abre no painel **Desktop**."
   more_alts = [
     "O painel Teclado, com dois layouts na ordem em que o Super+Espaço os troca",
     "O painel Apps padrão, com o navegador, o e-mail e os visualizadores de cada tipo de arquivo",
@@ -1888,7 +1891,8 @@ start = ""
   shot_caption = "O painel Desktop: os componentes da sessão e os módulos da barra"
   features = [
     "*Aparência* e *Telas* são as páginas dos apps [Tema do Desktop](/pt-br/components/theme/) e [Telas](/pt-br/components/displays/), que continuam apps próprios, cada um com o seu pacote; cada painel aparece só com o app dele instalado.",
-    "*Teclado*: os layouts e a ordem deles, a *Tecla de troca*, o atraso e a velocidade da repetição e o *Num Lock ligado* no login; *Usar o teclado do sistema* volta ao teclado da instalação. A tela de login sempre usa o do sistema.",
+    "*Teclado*: os layouts e a ordem deles, a *Tecla de troca*, o que o *Caps Lock* faz, a tecla *Compose*, o atraso e a velocidade da repetição e o *Num Lock ligado* no login; *Usar o teclado do sistema* volta ao teclado da instalação. A tela de login sempre usa o do sistema.",
+    "*Janelas*: a organização automática, as bordas, os espaçamentos, a opacidade das janelas dos apps, o foco que segue o mouse e a tecla que move e redimensiona com ele. São os valores do Sway Tweaks, no mesmo arquivo; o painel funciona sem ele e, com ele instalado, o abre. Um valor definido num arquivo lido depois aparece travado, com o arquivo e a linha.",
     "*Mouse e touchpad*: a velocidade, a *Rolagem natural* e o modo *Canhoto*; com um touchpad, também *Tocar para clicar* e *Desligar ao digitar*. Mostra os valores que o Sway aplica agora.",
     "Teclado e mouse valem na hora e vão para `~/.config/sway/config.d/80-input.conf`, que vem antes do `99-local.conf`, que vale mais que ele.",
     "*Energia e bloqueio*: depois de quanto tempo bloquear a tela, apagá-la e suspender (na bateria), de *Nunca* a 60 minutos, valendo na hora; com o `power-profiles-daemon`, também o *Perfil de energia*.",
@@ -1897,8 +1901,7 @@ start = ""
     "*Região*: o idioma (no próximo login), a cidade da previsão do tempo e o país dos feriados; um campo vazio volta ao automático.",
     "*Sobre*: a distribuição, o kernel, o Sway, o processador, a memória, a placa de vídeo e o disco, com *Copiar informações* para relatar um problema (em inglês, sem o nome do aparelho).",
     "*Rede*, *Bluetooth* e *Som* aparecem quando o `nm-connection-editor` (do pacote `network-manager-gnome` no Debian e no Ubuntu), o Blueman ou o pavucontrol estão instalados, e os abrem.",
-    "*Sway* aparece quando o app Sway Tweaks (pacote `sway-tweaks`) está instalado, e o abre: bordas, espaçamentos, foco, mouse e layout das janelas do Sway.",
-    "`swaydesk-settings --panel keyboard` abre num painel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); com a janela aberta, troca o painel dela. `--about` imprime o texto do *Copiar informações* no terminal.",
+    "`swaydesk-settings --panel keyboard` abre num painel (`appearance`, `displays`, `windows`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); com a janela aberta, troca o painel dela. `--about` imprime o texto do *Copiar informações* no terminal.",
     "Na sessão do Swaydesk, no *Desktop*, as chaves da Dock, da grade de apps, da troca de janelas, do aviso na tela (OSD), da luz noturna, do papel de parede do dia e das áreas de trabalho separadas por monitor valem na hora, sem novo login, assim como os módulos da barra e o perfil de atalhos; só os avisos de atualização esperam o próximo login.",
   ]
   keys = "Na grade de apps, como **Configurações**"
@@ -1906,7 +1909,7 @@ start = ""
   start_text = "Nada a acrescentar à config do Sway: abra as **Configurações** pelo seu lançador, ou rode `swaydesk-settings`. `man swaydesk-settings` tem os detalhes."
   [components.en-us]
   name = "Settings"
-  text = "One window with a panel for each part of the desktop in a sidebar: **Appearance**, **Displays**, **Keyboard**, **Mouse and touchpad**, **Power and lock**, **Desktop**, **Default apps**, **Region** and **About**. Each panel writes only its own keys, in the same files you'd edit by hand, and keeps your comments."
+  text = "One window with a panel for each part of the desktop in a sidebar: **Desktop**, **Appearance**, **Displays**, **Windows**, **Keyboard**, **Mouse and touchpad**, **Power and lock**, **Default apps**, **Region** and **About**. Each panel writes only its own keys, in the same files you'd edit by hand, and keeps your comments. The window opens on the **Desktop** panel."
   more_alts = [
     "The Keyboard panel, with two layouts in the order Super+Space switches them",
     "The Default apps panel, with the browser, mail and the viewers for each kind of file",
@@ -1918,7 +1921,8 @@ start = ""
   shot_caption = "The Desktop panel: the session's components and the bar's modules"
   features = [
     "*Appearance* and *Displays* are the pages of the [Desktop Theme](/en-us/components/theme/) and [Displays](/en-us/components/displays/) apps, which stay apps of their own, each with its own package; each panel shows up only with its app installed.",
-    "*Keyboard*: the layouts and their order, the *Switch key*, the repeat delay and rate, and *Num Lock on* at login; *Use the system keyboard* goes back to the keyboard set at install. The login screen always uses the system one.",
+    "*Keyboard*: the layouts and their order, the *Switch key*, what *Caps Lock* does, the *Compose key*, the repeat delay and rate, and *Num Lock on* at login; *Use the system keyboard* goes back to the keyboard set at install. The login screen always uses the system one.",
+    "*Windows*: automatic tiling, borders, gaps, the opacity of the apps' windows, focus that follows the mouse, and the key that moves and resizes windows with it. These are Sway Tweaks' values, in the same file; the panel works without that app and, when it's installed, opens it. A value set by a file read later shows locked, with the file and the line.",
     "*Mouse and touchpad*: the speed, *Natural scrolling* and *Left-handed*; with a touchpad, also *Tap to click* and *Disable while typing*. It shows the values Sway applies now.",
     "Keyboard and mouse changes apply at once and go into `~/.config/sway/config.d/80-input.conf`, which comes before `99-local.conf`, which wins over it.",
     "*Power and lock*: how long before the screen locks, turns off and the computer suspends (on battery), from *Never* to 60 minutes, applied at once; with `power-profiles-daemon`, also the *Power profile*.",
@@ -1927,8 +1931,7 @@ start = ""
     "*Region*: the language (at the next login), the weather city and the holidays country; an empty field goes back to automatic.",
     "*About*: the distribution, kernel, Sway, processor, memory, graphics and disk, with *Copy info* for a bug report (in English, without the device name).",
     "*Network*, *Bluetooth* and *Sound* show up when `nm-connection-editor` (in the `network-manager-gnome` package on Debian and Ubuntu), Blueman or pavucontrol are installed, and open them.",
-    "*Sway* shows up when the Sway Tweaks app (package `sway-tweaks`) is installed, and opens it: Sway's window borders, gaps, focus, mouse and layout.",
-    "`swaydesk-settings --panel keyboard` opens on a panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); with the window open, it switches that window's panel. `--about` prints the *Copy info* text in the terminal.",
+    "`swaydesk-settings --panel keyboard` opens on a panel (`appearance`, `displays`, `windows`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); with the window open, it switches that window's panel. `--about` prints the *Copy info* text in the terminal.",
     "In the Swaydesk session, in *Desktop*, the switches for the Dock, the app grid, the window switcher, the on-screen indicator (OSD), the night light, the wallpaper of the day and the separate workspaces on each monitor apply at once, without logging in again, as do the bar’s modules and the shortcut profile; only the update notifications wait for the next login.",
   ]
   keys = "In the app grid, as **Settings**"
@@ -1936,7 +1939,7 @@ start = ""
   start_text = "Nothing to add to the Sway config: open **Settings** from your launcher, or run `swaydesk-settings`. `man swaydesk-settings` has the details."
   [components.es]
   name = "Configuración"
-  text = "Una sola ventana, con un panel para cada parte del escritorio en una barra lateral: **Apariencia**, **Pantallas**, **Teclado**, **Ratón y panel táctil**, **Energía y bloqueo**, **Escritorio**, **Aplicaciones predeterminadas**, **Región** y **Acerca de**. Cada panel escribe solo sus propias claves, en los mismos archivos que editarías a mano, y conserva tus comentarios."
+  text = "Una sola ventana, con un panel para cada parte del escritorio en una barra lateral: **Escritorio**, **Apariencia**, **Pantallas**, **Ventanas**, **Teclado**, **Ratón y panel táctil**, **Energía y bloqueo**, **Aplicaciones predeterminadas**, **Región** y **Acerca de**. Cada panel escribe solo sus propias claves, en los mismos archivos que editarías a mano, y conserva tus comentarios. La ventana se abre en el panel **Escritorio**."
   more_alts = [
     "El panel Teclado, con dos distribuciones en el orden en que Super+Espacio las alterna",
     "El panel Aplicaciones predeterminadas, con el navegador, el correo y los visores de cada tipo de archivo",
@@ -1948,7 +1951,8 @@ start = ""
   shot_caption = "El panel Escritorio: los componentes de la sesión y los módulos de la barra"
   features = [
     "*Apariencia* y *Pantallas* son las páginas de las aplicaciones [Tema del escritorio](/es/components/theme/) y [Pantallas](/es/components/displays/), que siguen siendo aplicaciones propias, cada una con su paquete; cada panel aparece solo con su aplicación instalada.",
-    "*Teclado*: las distribuciones y su orden, la *Tecla de cambio*, el retardo y la velocidad de repetición y *Bloq Num activado* al iniciar sesión; *Usar el teclado del sistema* vuelve al teclado de la instalación. La pantalla de inicio de sesión siempre usa el del sistema.",
+    "*Teclado*: las distribuciones y su orden, la *Tecla de cambio*, lo que hace *Bloq Mayús*, la *Tecla Compose*, el retardo y la velocidad de repetición y *Bloq Num activado* al iniciar sesión; *Usar el teclado del sistema* vuelve al teclado de la instalación. La pantalla de inicio de sesión siempre usa el del sistema.",
+    "*Ventanas*: la organización automática, los bordes, los espacios, la opacidad de las ventanas de las aplicaciones, el foco que sigue al ratón y la tecla que mueve y redimensiona con él. Son los valores de Sway Tweaks, en el mismo archivo; el panel funciona sin esa aplicación y, si está instalada, la abre. Un valor definido en un archivo leído después aparece bloqueado, con el archivo y la línea.",
     "*Ratón y panel táctil*: la velocidad, el *Desplazamiento natural* y el modo *Zurdo*; con un panel táctil, también *Tocar para hacer clic* y *Desactivar al escribir*. Muestra los valores que Sway aplica ahora.",
     "Los cambios de teclado y ratón se aplican al instante y van a `~/.config/sway/config.d/80-input.conf`, que viene antes de `99-local.conf`, que tiene prioridad sobre él.",
     "*Energía y bloqueo*: cuánto tiempo antes de bloquear la pantalla, apagarla y suspender (con batería), de *Nunca* a 60 minutos, aplicado al instante; con `power-profiles-daemon`, también el *Perfil de energía*.",
@@ -1957,8 +1961,7 @@ start = ""
     "*Región*: el idioma (en el próximo inicio de sesión), la ciudad del tiempo y el país de los festivos; un campo vacío vuelve a lo automático.",
     "*Acerca de*: la distribución, el kernel, Sway, el procesador, la memoria, la tarjeta gráfica y el disco, con *Copiar información* para informar de un problema (en inglés, sin el nombre del equipo).",
     "*Red*, *Bluetooth* y *Sonido* aparecen cuando `nm-connection-editor` (del paquete `network-manager-gnome` en Debian y Ubuntu), Blueman o pavucontrol están instalados, y los abren.",
-    "*Sway* aparece cuando la aplicación Sway Tweaks (paquete `sway-tweaks`) está instalada, y la abre: bordes, espacios, foco, ratón y diseño de las ventanas de Sway.",
-    "`swaydesk-settings --panel keyboard` abre en un panel (`appearance`, `displays`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); con la ventana abierta, cambia su panel. `--about` imprime el texto de *Copiar información* en la terminal.",
+    "`swaydesk-settings --panel keyboard` abre en un panel (`appearance`, `displays`, `windows`, `keyboard`, `mouse`, `power`, `desktop`, `default-apps`, `region`, `about`); con la ventana abierta, cambia su panel. `--about` imprime el texto de *Copiar información* en la terminal.",
     "En la sesión de Swaydesk, en *Escritorio*, los interruptores del Dock, de la cuadrícula de apps, del cambio de ventanas, del indicador en pantalla (OSD), de la luz nocturna, del fondo de pantalla del día y de los espacios de trabajo separados en cada monitor valen al instante, sin volver a entrar, igual que los módulos de la barra y el perfil de atajos; solo los avisos de actualización esperan al próximo inicio de sesión.",
   ]
   keys = "En la cuadrícula de aplicaciones, como **Configuración**"
@@ -1991,7 +1994,9 @@ start = ""
     "Um clique mostra o tema numa prévia grande da área de trabalho; *Aplicar*, `Enter` ou um clique duplo o aplica.",
     "*Claro*, *Misto* e *Escuro* ficam ao lado da prévia, em miniatura. No *Claro*, a barra, a dock e os popups também são claros; no *Misto*, as janelas são claras e eles, escuros.",
     "*Ícones* e *Cursor* mostram amostras do que vai valer.",
-    "*Tamanho do cursor* oferece os tamanhos que o tema do cursor tem e aplica na hora, sem *Aplicar*.",
+    "Tudo no app espera o *Aplicar*, inclusive o tamanho do cursor, os componentes, os apps externos e os efeitos do SwayFX.",
+    "Com o WezTerm ligado em *Apps externos*, as abas dele também seguem o tema; a barra de abas padrão do WezTerm precisa de uma linha a mais no seu `wezterm.lua`, que o app mostra.",
+    "*Tamanho do cursor* oferece os tamanhos que o tema do cursor tem.",
     "*Cor de destaque* é uma fileira de cores; *Mais cores* mostra as outras e uma *Cor personalizada* (seletor ou código). Com os ícones Papirus, as pastas ficam na mesma cor, ou na mais próxima.",
     "Uma cor de destaque nova chega às bordas das janelas, à barra, à dock e aos outros componentes sem recarregar o Sway: a tela não pisca, nem quando o papel do dia traz outra cor.",
     "Ao lado de *Usar a cor do papel de parede*, um ponto mostra a cor que ele escolheria agora.",
@@ -2001,7 +2006,7 @@ start = ""
     "As janelas abertas do Swaydesk, este app incluído, trocam de modo na hora.",
     "O modo em uso aparece marcado na cor de destaque.",
     "*Componentes*: *Cantos retos* deixa retos os cantos dos componentes do Swaydesk (os apps GTK de fora ficam como estão), e *Mesma opacidade para todos os componentes*, com *Opacidade (%)* de 80 a 100, deixa só o fundo translúcido; texto e ícones continuam opacos.",
-    "Cada mudança de *Componentes* vale na hora, sem *Aplicar*. No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
+    "No SwayFX, com o blur das camadas, o fundo translúcido desfoca o que está atrás.",
     "Com um tema escuro, a barra, a dock, a grade de apps, os popups, as notificações e a tela de bloqueio usam a cor de janela do tema; no *Claro*, todos menos o bloqueio usam o fundo do tema claro. No *Misto*, e quando o tema não tem uma cor que sirva, eles ficam em cinza escuro. O bloqueio e a tela de login são sempre escuros.",
   ]
   keys = "Na grade de apps"
@@ -2018,7 +2023,9 @@ start = ""
     "A click shows the theme in a large preview of the desktop; *Apply*, `Enter` or a double click applies it.",
     "*Light*, *Mixed* and *Dark* sit beside the preview, as thumbnails. In *Light*, the bar, the dock and the popups are light too; in *Mixed*, windows are light and those are dark.",
     "*Icons* and *Cursor* show samples of what you'll get.",
-    "*Cursor size* offers the sizes the cursor theme has and applies at once, without *Apply*.",
+    "Everything in the app waits for *Apply*, including the cursor size, the components, the outside apps and the SwayFX effects.",
+    "With WezTerm turned on in *Outside apps*, its tabs follow the theme too; WezTerm's default tab bar needs one more line in your `wezterm.lua`, which the app shows.",
+    "*Cursor size* offers the sizes the cursor theme has.",
     "*Accent color* is one row of colors; *More colors* shows the others and a *Custom color* (picker or code). With Papirus icons, the folders take the same color, or the closest one.",
     "A new accent color reaches the window borders, the bar, the dock and the other components without reloading Sway: the screen doesn't flicker, not even when the daily wallpaper brings a new color.",
     "Next to *Use the wallpaper's color*, a dot shows the color it would pick now.",
@@ -2028,7 +2035,7 @@ start = ""
     "Open Swaydesk windows, this app included, switch modes right away.",
     "The mode in use is shown selected in the accent color.",
     "*Components*: *Square corners* makes the corners of the Swaydesk components square (outside GTK apps stay as they are), and *Same opacity for all the components*, with *Opacity (%)* from 80 to 100, makes only the background translucent; text and icons stay opaque.",
-    "Each *Components* change applies at once, without *Apply*. On SwayFX, with layer blur, the translucent background blurs what's behind it.",
+    "On SwayFX, with layer blur, the translucent background blurs what's behind it.",
     "With a dark theme, the bar, the dock, the app grid, the popups, the notifications and the lock screen use the theme's window color; in *Light*, all but the lock screen use the light theme's background. In *Mixed*, and when the theme has no usable color, they are dark grey. The lock and login screens are always dark.",
   ]
   keys = "In the app grid"
@@ -2043,9 +2050,11 @@ start = ""
   features = [
     "Los temas vienen en tarjetas con miniatura, una por familia (Mint-Y, Mint-L, Mint-X, Adwaita, adw-gtk3, Yaru) y luego los demás, con búsqueda; *Ver todos* muestra el resto.",
     "Un clic muestra el tema en una vista previa grande del escritorio; *Aplicar*, `Enter` o un doble clic lo aplica.",
-    "*Claro*, *Mixto* y *Oscuro* están al lado de la vista previa, en miniatura. En *Claro*, la barra, la dock y las ventanas emergentes también son claras; en *Mixto*, las ventanas son claras y esas, oscuras.",
+    "*Claro*, *Mixto* y *Oscuro* están al lado de la vista previa, en miniatura. En *Claro*, la barra, el dock y las ventanas emergentes también son claras; en *Mixto*, las ventanas son claras y esas, oscuras.",
     "*Iconos* y *Cursor* muestran ejemplos de lo que tendrás.",
-    "*Tamaño del cursor* ofrece los tamaños que tiene el tema del cursor y se aplica al momento, sin *Aplicar*.",
+    "Todo en la aplicación espera a *Aplicar*, incluidos el tamaño del cursor, los componentes, las aplicaciones externas y los efectos de SwayFX.",
+    "Con WezTerm activado en *Aplicaciones externas*, sus pestañas también siguen el tema; la barra de pestañas predeterminada de WezTerm necesita una línea más en tu `wezterm.lua`, que la aplicación muestra.",
+    "*Tamaño del cursor* ofrece los tamaños que tiene el tema del cursor.",
     "*Color de acento* es una fila de colores; *Más colores* muestra los demás y un *Color personalizado* (selector o código). Con los iconos Papirus, las carpetas toman el mismo color, o el más cercano.",
     "Un color de acento nuevo llega a los bordes de las ventanas, la barra, el dock y los demás componentes sin recargar Sway: la pantalla no parpadea, ni siquiera cuando el fondo del día trae otro color.",
     "Junto a *Usar el color del fondo de pantalla*, un punto muestra el color que elegiría ahora.",
@@ -2055,7 +2064,7 @@ start = ""
     "Las ventanas abiertas de Swaydesk, esta aplicación incluida, cambian de modo al momento.",
     "El modo en uso aparece marcado en el color de acento.",
     "*Componentes*: *Esquinas rectas* deja rectas las esquinas de los componentes de Swaydesk (las apps GTK de fuera quedan como están), y *Misma opacidad para todos los componentes*, con *Opacidad (%)* de 80 a 100, deja translúcido solo el fondo; el texto y los iconos siguen opacos.",
-    "Cada cambio de *Componentes* vale al instante, sin *Aplicar*. En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
+    "En SwayFX, con el desenfoque de capas, el fondo translúcido desenfoca lo que hay detrás.",
     "Con un tema oscuro, la barra, el dock, la cuadrícula de apps, las ventanas emergentes, las notificaciones y la pantalla de bloqueo usan el color de ventana del tema; en *Claro*, todos menos el bloqueo usan el fondo del tema claro. En *Mixto*, y cuando el tema no tiene un color que sirva, quedan en gris oscuro. El bloqueo y la pantalla de inicio de sesión son siempre oscuros.",
   ]
   keys = "En la cuadrícula de aplicaciones"
@@ -2427,8 +2436,8 @@ start = ""
   text = "Aplica o tema GTK, os ícones e a cor de destaque pela linha de comando (`swaydesk-theme`) e grava, do `~/.config/swaydesk/config.toml`, os arquivos que o Sway, a barra e os apps leem: depois de editá-lo à mão, rode `swaydesk-desktop-config apply`."
   features = [
     "`swaydesk-theme list`, `current`, `families` e `colors` mostram os temas instalados, o em uso e as cores de pasta do Papirus.",
-    "`swaydesk-theme set` ou `pick` (família; `light`, `mixed` ou `dark`; cor) troca o tema, com `--accent`, `--folders` e `--icons` opcionais.",
-    "`swaydesk-theme components light` deixa claros a barra, a dock e os popups; `dark` volta.",
+    "`swaydesk-theme pick` (família; `light`, `mixed` ou `dark`; cor) e `set` (nome de um tema GTK, com `--accent` e `--folders` opcionais) trocam o tema; os dois aceitam `--icons`.",
+    "`swaydesk-theme components light` deixa claros a barra, a dock e os popups quando o tema é claro; `dark` volta.",
     "`swaydesk-theme icons` e `cursor` trocam só o tema de ícones ou o tamanho do cursor (de 16 a 96).",
     "`swaydesk-theme accent-auto` aplica a cor do Papirus mais próxima da do papel de parede; `--print` só diz qual é.",
     "O `accent_auto` fica ligado quando vale true, ou quando está ausente e existe um arquivo de papel de parede.",
@@ -2449,8 +2458,8 @@ start = ""
   text = "Sets the GTK theme, the icons and the accent color from the terminal (`swaydesk-theme`), and writes the files Sway, the bar and the apps read from `~/.config/swaydesk/config.toml`: run `swaydesk-desktop-config apply` after editing it by hand."
   features = [
     "`swaydesk-theme list`, `current`, `families` and `colors` show the installed themes, the one in use and the Papirus folder colors.",
-    "`swaydesk-theme set` or `pick` (family; `light`, `mixed` or `dark`; color) switches the theme, with optional `--accent`, `--folders` and `--icons`.",
-    "`swaydesk-theme components light` makes the bar, dock and popups light; `dark` turns them back.",
+    "`swaydesk-theme pick` (family; `light`, `mixed` or `dark`; color) and `set` (a GTK theme name, with optional `--accent` and `--folders`) switch the theme; both take `--icons`.",
+    "`swaydesk-theme components light` makes the bar, dock and popups light when the theme is light; `dark` turns them back.",
     "`swaydesk-theme icons` and `cursor` change only the icon theme or the cursor size (16 to 96).",
     "`swaydesk-theme accent-auto` applies the wallpaper's nearest Papirus color; `--print` only names it.",
     "`accent_auto` is on when set to true, or when it's absent and there's a wallpaper file.",
@@ -2471,8 +2480,8 @@ start = ""
   text = "Aplica el tema GTK, los iconos y el color de acento desde la línea de comandos (`swaydesk-theme`) y escribe, desde `~/.config/swaydesk/config.toml`, los archivos que leen Sway, la barra y las aplicaciones: después de editarlo a mano, ejecuta `swaydesk-desktop-config apply`."
   features = [
     "`swaydesk-theme list`, `current`, `families` y `colors` muestran los temas instalados, el que está en uso y los colores de carpeta de Papirus.",
-    "`swaydesk-theme set` o `pick` (familia; `light`, `mixed` o `dark`; color) cambia el tema, con `--accent`, `--folders` e `--icons` opcionales.",
-    "`swaydesk-theme components light` pone claros la barra, el dock y las ventanas emergentes; `dark` los devuelve.",
+    "`swaydesk-theme pick` (familia; `light`, `mixed` o `dark`; color) y `set` (nombre de un tema GTK, con `--accent` y `--folders` opcionales) cambian el tema; los dos aceptan `--icons`.",
+    "`swaydesk-theme components light` pone claros la barra, el dock y las ventanas emergentes cuando el tema es claro; `dark` los devuelve.",
     "`swaydesk-theme icons` y `cursor` cambian solo el tema de iconos o el tamaño del cursor (de 16 a 96).",
     "`swaydesk-theme accent-auto` aplica el color de Papirus más cercano al del fondo de pantalla; `--print` solo dice cuál es.",
     "`accent_auto` está activado cuando vale true, o cuando falta y existe un archivo de fondo de pantalla.",
