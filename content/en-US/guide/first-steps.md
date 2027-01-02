@@ -15,14 +15,14 @@ If you already use a login screen, such as GNOME's (GDM), KDE's (SDDM) or Mint's
 - **SDDM:** use the session menu in the bottom left corner;
 - **LightDM:** use the session icon or menu (on Mint, next to your name; in other themes, on the top panel).
 
-Pick **Sway Desktop** and enter your password. The login screen remembers the choice for next time. If you also see a session called just **Sway**, that one comes from the Sway package and has none of Swaydesk: use **Sway Desktop**.
+Pick **Swaydesk** and enter your password. The login screen remembers the choice for next time. If you also see a session called just **Sway**, that one comes from the Sway package and has none of Swaydesk: use **Swaydesk**.
 
 ### The Swaydesk login screen
 
 Swaydesk also has a login screen of its own, the `swaydesk-greeter` package, with the same look as the lock screen. With GDM, SDDM or LightDM it's optional. Without a display manager, as on a minimal or server install, the system starts in a text console, and this is what gives you a graphical login. What it does:
 
 - it lists the accounts on the machine with their pictures, plus **Other user…** to type a name;
-- it remembers the last account and each person's session, with **Sway Desktop** at the top of the list;
+- it remembers the last account and each person's session, with **Swaydesk** at the top of the list;
 - after the password, it asks whatever else the system needs, such as a code or a new password when the old one has expired;
 - it uses the system keyboard layout and language, and has suspend, restart and shut down buttons.
 

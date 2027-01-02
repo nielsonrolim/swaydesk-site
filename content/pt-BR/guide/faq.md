@@ -11,9 +11,9 @@ description: Problemas conhecidos e o que fazer em cada um.
 
 Entre na sua outra sessão (GNOME, KDE ou a que você tiver) e veja o erro em `~/.local/state/sway/sway.log`. O log da tentativa anterior fica em `sway.log.old`, ao lado.
 
-### Na tela de login aparecem "Sway" e "Sway Desktop". Qual escolher?
+### Na tela de login aparecem "Sway" e "Swaydesk". Qual escolher?
 
-**Sway Desktop**. A sessão **Sway** vem do pacote do Sway e abre o Sway puro, sem o ambiente que o Swaydesk prepara.
+**Swaydesk**. A sessão **Sway** vem do pacote do Sway e abre o Sway puro, sem o ambiente que o Swaydesk prepara.
 
 ### Como volto para a tela de login que eu usava antes?
 

@@ -31,7 +31,7 @@ swaydesk-theme cursor 32                 # the cursor size; with no number, the 
 
 The colors are the Papirus folder colors; `swaydesk-theme colors` lists them all.
 
-The cursor size is in the app too, in the **Cursor** card, beside the icons, which shows only the sizes your cursor theme has. A choice applies at once, without **Apply**: GTK 4 and Qt 6 apps follow right away, and older ones (GTK 3, Qt 5, Electron and X11 apps) when you open them again. A `seat` line of your own in `~/.config/sway/config.d/99-local.conf` wins, and comes back at the next reload or login.
+The cursor size is in the app too, in the **Cursor** card, beside the icons, which shows only the sizes your cursor theme has. As with the rest of the app, the choice takes effect on **Apply**; from the terminal it applies at once: GTK 4 and Qt 6 apps follow right away, and older ones (GTK 3, Qt 5, Electron and X11 apps) when you open them again. A `seat` line of your own in `~/.config/sway/config.d/99-local.conf` wins, and comes back at the next reload or login.
 
 ## Light, Mixed and Dark
 

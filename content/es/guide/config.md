@@ -31,7 +31,7 @@ swaydesk-theme cursor 32                 # el tamaño del cursor; sin número, l
 
 Los colores son los de las carpetas de Papirus; `swaydesk-theme colors` los muestra todos.
 
-El tamaño del cursor también está en la aplicación, en la tarjeta **Cursor**, al lado de los iconos, que solo muestra los tamaños que tiene el tema del cursor. La elección se aplica al instante, sin **Aplicar**: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/99-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
+El tamaño del cursor también está en la aplicación, en la tarjeta **Cursor**, al lado de los iconos, que solo muestra los tamaños que tiene el tema del cursor. Como el resto de la aplicación, la elección vale después de **Aplicar**; desde la terminal, al instante: las aplicaciones GTK 4 y Qt 6 cambian enseguida, y las más antiguas (GTK 3, Qt 5, Electron y las aplicaciones X11) cuando las vuelves a abrir. Una línea `seat` tuya en `~/.config/sway/config.d/99-local.conf` tiene prioridad y vuelve en la próxima recarga o inicio de sesión.
 
 ## Claro, Mixto y Oscuro
 
@@ -43,7 +43,7 @@ La aplicación **Tema del escritorio** tiene tres modos:
 | Mixto | claras | oscuras |
 | Oscuro | oscuras | oscuras |
 
-Un tema que solo tiene la versión clara o solo la oscura ofrece únicamente los modos posibles. La pantalla de bloqueo y la de inicio de sesión siguen oscuras. En Claro, la barra, la dock y las ventanas emergentes usan el fondo del tema; si no se puede leer en los archivos del tema, se quedan en gris oscuro.
+Un tema que solo tiene la versión clara o solo la oscura ofrece únicamente los modos posibles. La pantalla de bloqueo y la de inicio de sesión siguen oscuras. En Claro, la barra, el dock y las ventanas emergentes usan el fondo del tema; si no se puede leer en los archivos del tema, se quedan en gris oscuro.
 
 Después de actualizar desde una versión anterior a la 0.2.5, cierra la sesión y vuelve a entrar antes de usar el Claro.
 
@@ -53,7 +53,7 @@ Desde una terminal:
 swaydesk-theme pick Adwaita light teal   # ventanas, barra, dock y emergentes claras
 swaydesk-theme pick Adwaita mixed teal   # ventanas claras; barra, dock y emergentes oscuras
 swaydesk-theme pick Adwaita dark teal    # todo oscuro
-swaydesk-theme components light          # solo la barra, la dock y las emergentes; dark vuelve
+swaydesk-theme components light          # solo la barra, el dock y las emergentes; dark vuelve
 ```
 
 La clave en `config.toml` es `light_components = true` (Claro). Sin ella, un tema claro da Mixto.
