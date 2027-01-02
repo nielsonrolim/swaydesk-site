@@ -149,7 +149,7 @@ A tela de login do Swaydesk é opcional se você já tem uma (GDM, SDDM, LightDM
 | `swaydesk-greeter` | A tela de login do Swaydesk, sobre o greetd: opcional com outro gerenciador de login, necessária para entrar no modo gráfico sem um |
 | `swaydesk-archive-keyring` | Só Debian, Ubuntu e Mint: a chave e o repositório, sempre em dia |
 
-Os pacotes estão na versão 0.2.5, estável: veja as [notas do lançamento](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.5) e o [histórico de mudanças](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). As versões novas chegam como atualizações: no Debian e no Ubuntu pelo `sudo apt upgrade`, pelo `sudo apt full-upgrade` ou pela loja de apps (GNOME Software), não pelo `apt-get upgrade`, que segura os pacotes que uma versão nova acrescenta; no Arch por um `sudo pacman -Syu` completo.
+Os pacotes estão na versão 0.2.6, estável: veja as [notas do lançamento](https://github.com/nielsonrolim/swaydesk/releases/tag/v0.2.6) e o [histórico de mudanças](https://github.com/nielsonrolim/swaydesk/blob/main/CHANGELOG.md). As versões novas chegam como atualizações: no Debian e no Ubuntu pelo `sudo apt upgrade`, pelo `sudo apt full-upgrade` ou pela loja de apps (GNOME Software), não pelo `apt-get upgrade`, que segura os pacotes que uma versão nova acrescenta; no Arch por um `sudo pacman -Syu` completo.
 
 **Se você está na 0.2.3 ou numa versão anterior, atualize:** a 0.2.4 corrige um problema em que menus e popups do Swaydesk podiam receber o que você digitava na tela de bloqueio, inclusive a senha. Saia e entre de novo depois de atualizar.
 
